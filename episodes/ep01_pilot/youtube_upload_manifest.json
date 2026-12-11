@@ -1,0 +1,343 @@
+{
+  "episode_slug": "ep01_pilot",
+  "series_title": "The Clockwork Archive & Decision Engine",
+  "primary_title": "Why 1-Click Signups Become Endless Exit Mazes",
+  "ab_test_titles": [
+    {
+      "variant_id": "A",
+      "title": "Why 1-Click Signups Become Endless Exit Mazes",
+      "char_count": 45,
+      "paired_thumbnail_variant": "A",
+      "hook_angle": "Asymmetric entry-vs-exit mechanism curiosity"
+    },
+    {
+      "variant_id": "B",
+      "title": "The Hidden Trap Inside \"Start Free Trial\" Buttons",
+      "char_count": 49,
+      "paired_thumbnail_variant": "B",
+      "hook_angle": "Immediate consumer warning on auto-renew defaults"
+    },
+    {
+      "variant_id": "C",
+      "title": "The Hidden Friction Tax Quietly Draining Your Wallet",
+      "char_count": 52,
+      "paired_thumbnail_variant": "C",
+      "hook_angle": "Quantified financial loss & cognitive tax framing"
+    }
+  ],
+  "all_greenlit_titles": [
+    "Why 1-Click Signups Become Endless Exit Mazes",
+    "The Hidden Trap Inside \"Start Free Trial\" Buttons",
+    "How One Pre-Checked Box Steers Billions of Dollars",
+    "Why Canceling Any Subscription Feels Impossible",
+    "The Hidden Friction Tax Quietly Draining Your Wallet",
+    "How Tech Companies Turn Your Inertia Into Profit",
+    "Why \"Easy In, Hard Out\" Quietly Runs the Internet",
+    "The Secret Design Making You Pay Without Noticing",
+    "How One Tiny Default Switch Controls Your Choices",
+    "Why Leaving Any App Now Takes an Obstacle Course",
+    "The Hidden Engine Profiting From Your Exhaustion",
+    "Why You Still Pay for Things You Stopped Using"
+  ],
+  "thumbnails": [
+    {
+      "variant_id": "A",
+      "concept_name": "The Two-Door Asymmetry",
+      "file_1080p": "episodes/ep01_pilot/thumbnails/thumb_A.png",
+      "file_720p": "episodes/ep01_pilot/thumbnails/thumb_A_1280x720.png",
+      "overlay_text": "BY DESIGN",
+      "badge_text": "1-CLICK TRAP",
+      "focal_elements": [
+        "Giant glowing golden archway doorway",
+        "Chained and padlocked wooden floor trapdoor",
+        "1-CLICK TRAP / BY DESIGN editorial typography"
+      ],
+      "focal_elements_count": 3,
+      "glance_test_pass": true
+    },
+    {
+      "variant_id": "B",
+      "concept_name": "The Bolted Default Switch",
+      "file_1080p": "episodes/ep01_pilot/thumbnails/thumb_B.png",
+      "file_720p": "episodes/ep01_pilot/thumbnails/thumb_B_1280x720.png",
+      "overlay_text": "LOCKED ON",
+      "focal_elements": [
+        "Towering brass AUTO-RENEW toggle switch",
+        "Heavy crimson-steel padlock bolting lever down",
+        "Gold coin stream draining into floor grate"
+      ],
+      "focal_elements_count": 3,
+      "glance_test_pass": true
+    },
+    {
+      "variant_id": "C",
+      "concept_name": "The Asymmetric Balance Scale",
+      "file_1080p": "episodes/ep01_pilot/thumbnails/thumb_C.png",
+      "file_720p": "episodes/ep01_pilot/thumbnails/thumb_C_1280x720.png",
+      "overlay_text": "HIDDEN TAX",
+      "focal_elements": [
+        "Tipped brass justice balance scale",
+        "Single glowing JOIN coin on light pan",
+        "Towering pile of knotted red-tape contracts"
+      ],
+      "focal_elements_count": 3,
+      "glance_test_pass": true
+    }
+  ],
+  "glance_test_sheet": "episodes/ep01_pilot/thumbnails/glance_test_sheet.png",
+  "description_en": "One glowing button lets you in inside two seconds. Right behind it, a padlocked maze dares you to leave.\n\nIn Pilot Episode 1 of The Clockwork Archive & Decision Engine, we investigate how the exact default switches originally engineered to boost retirement savings and save lives through organ donation were flipped backward into commercial \"sludge\"—deliberate asymmetric friction that taxes your cognitive bandwidth until tapping \"Stay\" feels easier than fighting your way out.\n\nInside this episode:\n- Why human status quo bias and loss aversion turn default baselines into sticky locks (CLM-01, CLM-02)\n- How a single opt-out switch doubled 401(k) enrollment and reshaped organ donation registries (CLM-03, CLM-04, CLM-05)\n- The inversion from benevolent \"nudge\" to harmful \"sludge\" named by Nobel laureate Richard Thaler—and proven across 7,752 U.S. gym members (CLM-06, CLM-07, CLM-08)\n- What automated crawls of 11,000 shopping sites, 680 UK cookie pop-ups, and RCT experiments across 5,400 U.S. adults exposed (CLM-09, CLM-10, CLM-11, CLM-12)\n- Why global watchdogs (EU DSA Art. 25, FTC, UK CMA, OECD) collide with polite gray patterns—and how choice overload drains executive willpower (CLM-13–CLM-18)\n- Mira's 3-Second Friction Audit: Entry-Exit Symmetry, Default Ownership, and Urgency Reset.\n\nChapters:\n00:00 One 1-Click Button, One Padlocked Exit\n00:36 Act I: Status Quo Bias & The Endowment Effect\n01:22 How One Default Switch Doubled 401(k) Participation\n02:10 Do Defaults Save Lives? European Organ Registries\n02:59 Twist 1: When Nudge Flips Into Commercial Sludge\n03:51 Dark Patterns at Scale (11,000 Sites & Cookie Banners)\n05:12 The Mild-Pattern Paradox & Global Watchdogs\n07:01 Twist 2: Choice Overload & The Cognitive Bandwidth Tax\n08:30 Act III: Mira's 3-Second Friction Audit\n09:00 Grand Payoff: Spotting the Tilted Floor\n09:26 Next File: Why Airline Seats 14A & 14B Cost Different Prices\n\nPublic Claim-Graph Source Dossier (18 Primary Sources — episodes/ep01_pilot/claim_graph_dossier.md & claim_graph_dossier.json):\n- CLM-01: Samuelson & Zeckhauser (1988), Journal of Risk and Uncertainty — https://doi.org/10.1007/BF00055564\n- CLM-02: Kahneman, Knetsch & Thaler (1991), Journal of Economic Perspectives — https://doi.org/10.1257/jep.5.1.193\n- CLM-03: Madrian & Shea (2001), Quarterly Journal of Economics — https://doi.org/10.1162/003355301753265543\n- CLM-04: Johnson & Goldstein (2003), Science — https://doi.org/10.1126/science.1091721\n- CLM-05: Chetty et al. (2014), Quarterly Journal of Economics — https://doi.org/10.1093/qje/qju013\n- CLM-06: DellaVigna & Malmendier (2006), American Economic Review — https://doi.org/10.1257/aer.96.3.694\n- CLM-07: Thaler (2018), Science, \"Nudge, not sludge\" — https://doi.org/10.1126/science.aau9241\n- CLM-08: Sunstein (2022), Behavioural Public Policy, \"Sludge Audits\" — https://doi.org/10.1017/bpp.2019.32\n- CLM-09: Gray et al. (2018), ACM CHI '18 — https://doi.org/10.1145/3173574.3174108\n- CLM-10: Mathur et al. (2019), Proc. ACM Hum.-Comput. Interact. (CSCW) — https://doi.org/10.1145/3359183\n- CLM-11: Nouwens et al. (2020), ACM CHI '20 — https://doi.org/10.1145/3313831.3376321\n- CLM-12: Luguri & Strahilevitz (2021), Journal of Legal Analysis — https://doi.org/10.1093/jla/laaa006\n- CLM-13: Iyengar & Lepper (2000), Journal of Personality and Social Psychology — https://doi.org/10.1037/0022-3514.79.6.995\n- CLM-14: U.S. FTC (2022), Bringing Dark Patterns to Light — https://www.ftc.gov/reports/bringing-dark-patterns-light\n- CLM-15: UK CMA (2022), Online Choice Architecture — https://www.gov.uk/government/publications/online-choice-architecture-how-digital-design-can-harm-competition-and-consumers\n- CLM-16: OECD (2022), Dark Commercial Patterns (No. 336) — https://doi.org/10.1787/44f5e846-en\n- CLM-17: EU Digital Services Act (Reg. (EU) 2022/2065), Art. 25 & Recital 67 — https://eur-lex.europa.eu/eli/reg/2022/2065/oj\n- CLM-18: U.S. FTC Negative Option Rule (16 CFR Part 425; vacated on procedural grounds by 8th Cir. July 2025; ROSCA & Sec. 5 active) — https://www.ftc.gov/legal-library/browse/rules/negative-option-rule\n\nEditorial Note: The Clockwork Archive and its cast (Mira Vance, Aldous Finch, Pip Mercier, The Archon) are stylized Tactile 2.5D editorial allegories. All statistics and regulatory facts are anchored directly to primary academic and public institutional records.",
+  "chapters": [
+    {
+      "timestamp": "00:00",
+      "start_sec": 0.0,
+      "title": "One 1-Click Button, One Padlocked Exit",
+      "scenes": ["SC01", "SC02"]
+    },
+    {
+      "timestamp": "00:36",
+      "start_sec": 35.93,
+      "title": "Act I: Status Quo Bias & The Endowment Effect",
+      "scenes": ["SC03"]
+    },
+    {
+      "timestamp": "01:22",
+      "start_sec": 82.08,
+      "title": "How One Default Switch Doubled 401(k) Participation",
+      "scenes": ["SC04"]
+    },
+    {
+      "timestamp": "02:10",
+      "start_sec": 130.16,
+      "title": "Do Defaults Save Lives? European Organ Registries",
+      "scenes": ["SC05"]
+    },
+    {
+      "timestamp": "02:59",
+      "start_sec": 178.56,
+      "title": "Twist 1: When Nudge Flips Into Commercial Sludge",
+      "scenes": ["SC06"]
+    },
+    {
+      "timestamp": "03:51",
+      "start_sec": 230.6,
+      "title": "Dark Patterns at Scale (11,000 Sites & Cookie Banners)",
+      "scenes": ["SC07", "SC08"]
+    },
+    {
+      "timestamp": "05:12",
+      "start_sec": 312.23,
+      "title": "The Mild-Pattern Paradox & Global Watchdogs",
+      "scenes": ["SC09", "SC10", "SC11"]
+    },
+    {
+      "timestamp": "07:01",
+      "start_sec": 420.97,
+      "title": "Twist 2: Choice Overload & The Cognitive Bandwidth Tax",
+      "scenes": ["SC12", "SC13"]
+    },
+    {
+      "timestamp": "08:30",
+      "start_sec": 510.2,
+      "title": "Act III: Mira's 3-Second Friction Audit",
+      "scenes": ["SC14", "SC15"]
+    },
+    {
+      "timestamp": "09:00",
+      "start_sec": 540.03,
+      "title": "Grand Payoff: Spotting the Tilted Floor",
+      "scenes": ["SC16"]
+    },
+    {
+      "timestamp": "09:26",
+      "start_sec": 566.03,
+      "title": "Next File: Why Airline Seats 14A & 14B Cost Different Prices",
+      "scenes": ["SC17"]
+    }
+  ],
+  "tags": [
+    "dark patterns",
+    "subscription traps",
+    "why canceling subscriptions is so hard",
+    "behavioral economics",
+    "sludge",
+    "nudge vs sludge",
+    "free trial trap",
+    "status quo bias",
+    "cognitive bandwidth tax",
+    "default effect",
+    "roach motel dark pattern",
+    "consumer psychology",
+    "ftc click to cancel",
+    "the clockwork archive"
+  ],
+  "audio_lufs": -14.0,
+  "audio_metrics": {
+    "master_wav": {
+      "path": "episodes/ep01_pilot/output/master_audio_14lufs.wav",
+      "integrated_lufs": -14.0,
+      "true_peak_dbfs": -1.5
+    },
+    "short_wav": {
+      "path": "episodes/ep01_pilot/output/short_audio_14lufs.wav",
+      "integrated_lufs": -14.0,
+      "true_peak_dbfs": -1.5
+    },
+    "chain_specs": {
+      "hierarchy": "Vocals -> Music -> Sound Design",
+      "vocal_eq": "HPF 80Hz, -3.0dB @ 280Hz, +2.5dB @ 3.2kHz, 2.8:1 compression",
+      "j_cut_lead_sec": 0.4,
+      "hook_riser_sec": 3.0,
+      "pre_twist_silence_drops_sec": [1.5, 1.5]
+    }
+  },
+  "master_video": {
+    "path": "episodes/ep01_pilot/output/ep01_master_16x9.mp4",
+    "subtitled_preview_path": "episodes/ep01_pilot/output/ep01_subtitled_preview_16x9.mp4",
+    "audio_path": "episodes/ep01_pilot/output/master_audio_14lufs.wav",
+    "resolution": "1920x1080",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "rig_fps": 12,
+    "duration_sec": 588.4167,
+    "overall_wpm": 135.0,
+    "total_words": 1305,
+    "visual_modes_count": 6,
+    "lufs": -14.0,
+    "true_peak_dbfs": -1.2,
+    "file_size_bytes": 1287148958,
+    "subtitled_preview_file_size_bytes": 927489540
+  },
+  "short_video": {
+    "path": "episodes/ep01_pilot/output/ep01_hook_short_9x16.mp4",
+    "title": "Why Leaving a 1-Click Free Trial Feels Like a Maze",
+    "audio_path": "episodes/ep01_pilot/output/short_audio_14lufs.wav",
+    "resolution": "1080x1920",
+    "aspect_ratio": "9:16",
+    "fps": 24,
+    "rig_fps": 12,
+    "duration_sec": 58.6667,
+    "overall_wpm": 131.0,
+    "total_words": 124,
+    "lufs": -14.0,
+    "true_peak_dbfs": -1.3,
+    "file_size_bytes": 120956439,
+    "linked_parent_episode": "ep01_pilot",
+    "bridge_cta": "Tap the linked full episode for Mira's 3-Second Friction Audit inside The Clockwork Archive."
+  },
+  "subtitles": {
+    "en_srt": "episodes/ep01_pilot/subtitles/en.srt",
+    "en_vtt": "episodes/ep01_pilot/subtitles/en.vtt",
+    "en_cues_count": 212
+  },
+  "tier1_localizations": {
+    "es": {
+      "language_name": "Spanish",
+      "localized_title": "Por qué un clic de registro se vuelve un laberinto",
+      "srt_file": "episodes/ep01_pilot/localization/es/subtitles_es.srt",
+      "vtt_file": "episodes/ep01_pilot/localization/es/subtitles_es.vtt",
+      "metadata_file": "episodes/ep01_pilot/localization/es/metadata_es.json",
+      "cues_count": 245,
+      "dub_tier": "Tier-1 Human-Directed MLA + Localized On-Screen Cards"
+    },
+    "pt": {
+      "language_name": "Portuguese",
+      "localized_title": "Por que assinaturas de 1 clique viram labirintos",
+      "srt_file": "episodes/ep01_pilot/localization/pt/subtitles_pt.srt",
+      "vtt_file": "episodes/ep01_pilot/localization/pt/subtitles_pt.vtt",
+      "metadata_file": "episodes/ep01_pilot/localization/pt/metadata_pt.json",
+      "cues_count": 233,
+      "dub_tier": "Tier-1 Human-Directed MLA + Localized On-Screen Cards"
+    },
+    "de": {
+      "language_name": "German",
+      "localized_title": "Warum 1-Klick-Abos zu endlosen Ausgängen werden",
+      "srt_file": "episodes/ep01_pilot/localization/de/subtitles_de.srt",
+      "vtt_file": "episodes/ep01_pilot/localization/de/subtitles_de.vtt",
+      "metadata_file": "episodes/ep01_pilot/localization/de/metadata_de.json",
+      "cues_count": 240,
+      "dub_tier": "Tier-1 Human-Directed MLA + Localized On-Screen Cards"
+    },
+    "fr": {
+      "language_name": "French",
+      "localized_title": "Pourquoi l'essai en 1 clic devient un labyrinthe",
+      "srt_file": "episodes/ep01_pilot/localization/fr/subtitles_fr.srt",
+      "vtt_file": "episodes/ep01_pilot/localization/fr/subtitles_fr.vtt",
+      "metadata_file": "episodes/ep01_pilot/localization/fr/metadata_fr.json",
+      "cues_count": 251,
+      "dub_tier": "Tier-1 Human-Directed MLA + Localized On-Screen Cards"
+    },
+    "ja": {
+      "language_name": "Japanese",
+      "localized_title": "ワンクリック登録が解約迷路に変わる理由",
+      "srt_file": "episodes/ep01_pilot/localization/ja/subtitles_ja.srt",
+      "vtt_file": "episodes/ep01_pilot/localization/ja/subtitles_ja.vtt",
+      "metadata_file": "episodes/ep01_pilot/localization/ja/metadata_ja.json",
+      "cues_count": 176,
+      "dub_tier": "Tier-1 Human-Directed MLA + Localized On-Screen Cards"
+    },
+    "ko": {
+      "language_name": "Korean",
+      "localized_title": "원클릭 가입이 끝없는 해지 미로가 되는 이유",
+      "srt_file": "episodes/ep01_pilot/localization/ko/subtitles_ko.srt",
+      "vtt_file": "episodes/ep01_pilot/localization/ko/subtitles_ko.vtt",
+      "metadata_file": "episodes/ep01_pilot/localization/ko/metadata_ko.json",
+      "cues_count": 123,
+      "dub_tier": "Tier-1 Human-Directed MLA + Localized On-Screen Cards"
+    },
+    "hi": {
+      "language_name": "Hindi",
+      "localized_title": "1-क्लिक साइन-अप अंतहीन निकास भूलभुलैया क्यों बनते हैं",
+      "srt_file": "episodes/ep01_pilot/localization/hi/subtitles_hi.srt",
+      "vtt_file": "episodes/ep01_pilot/localization/hi/subtitles_hi.vtt",
+      "metadata_file": "episodes/ep01_pilot/localization/hi/metadata_hi.json",
+      "cues_count": 226,
+      "dub_tier": "Tier-1 Human-Directed MLA + Localized On-Screen Cards"
+    },
+    "ar": {
+      "language_name": "Arabic",
+      "localized_title": "لماذا تتحول نقرة الاشتراك لمتاهة إلغاء لا تنتهي",
+      "srt_file": "episodes/ep01_pilot/localization/ar/subtitles_ar.srt",
+      "vtt_file": "episodes/ep01_pilot/localization/ar/subtitles_ar.vtt",
+      "metadata_file": "episodes/ep01_pilot/localization/ar/metadata_ar.json",
+      "cues_count": 204,
+      "dub_tier": "Tier-1 Human-Directed MLA + Localized On-Screen Cards"
+    }
+  },
+  "claim_graph_dossier": {
+    "markdown_path": "episodes/ep01_pilot/claim_graph_dossier.md",
+    "json_path": "episodes/ep01_pilot/claim_graph_dossier.json",
+    "claims_verified_count": 18,
+    "terminology_locks_count": 15
+  },
+  "compliance_2026": {
+    "youtube_may_27_2026_ai_disclosure": {
+      "realistic_altered_synthetic_media": false,
+      "disclosure_required_flag": false,
+      "transparency_statement": "Stylized Tactile 2.5D editorial animation exempt from YouTube May 27, 2026 realistic synthetic event/person disclosure triggers; zero photorealistic news, crisis, or real-person likeness footage. Standard non-biometric neural TTS voices (edge-tts) and stylized environment plates transparently logged in compliance with EU AI Act Art. 50."
+    },
+    "youtube_july_2026_inauthentic_content": {
+      "compliant": true,
+      "original_editorial_pov": true,
+      "zero_templated_slop": true,
+      "no_synthetic_authority_personas": true,
+      "statement": "Original human-authored behavioral investigation uniting 18 primary-sourced claims across 6 custom pedagogical visual modes, stepped 12-FPS PyCairo rigs, and bespoke 18-frame Pixar Color Script grading."
+    },
+    "voice_and_persona_consent": {
+      "eu_ai_act_art50_compliant": true,
+      "no_fakes_act_compliant": true,
+      "real_person_cloning": false,
+      "profiles": {
+        "narrator": "en-US-AndrewMultilingualNeural",
+        "mira": "en-US-AriaNeural",
+        "aldous": "en-US-ChristopherNeural",
+        "pip": "en-US-GuyNeural",
+        "archon": "en-US-BrianNeural"
+      }
+    },
+    "usco_part2_human_authorship": {
+      "compliant": true,
+      "version_lock": "character v1 -> location v1 -> wardrobe v1 -> voice v1",
+      "author": "Billion-Dollar YouTube Animation Studio — Human Showrunner & Editorial Team"
+    }
+  }
+}

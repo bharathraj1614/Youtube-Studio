@@ -1,0 +1,21 @@
+{
+  "language_code": "de",
+  "language_name": "German",
+  "localized_title": "Warum 1-Klick-Abos zu endlosen Ausgängen werden",
+  "localized_description": "Ein leuchtender Knopf für ein „Gratis-Abo per 1 Klick“ lässt dich in zwei Sekunden hinein. Doch beim Kündigen warten versteckte Menüs, Schuld-Buttons, Pausen-Angebote und endloses Hin und Her.\n\nIn der Pilotfolge von Das Uhrwerk-Archiv & die Entscheidungsmaschine decken wir auf, wie Default-Schalter, die einst Leben und Renten retten sollten, zu kommerziellem „Sludge“ umgedreht wurden – asymmetrische Reibung, die deine kognitive Bandbreite erschöpft, bis „Bleiben“ leichter wirkt als Gehen.\n\nWas du in dieser Analyse erfährst:\n- Wie Status-quo-Verzerrung und Besitztumseffekt unseren Alltag steuern (CLM-01, CLM-02)\n- Warum ein einziger Standard-Schalter 401(k)-Sparquoten und Organspende-Zustimmung vervielfacht hat (CLM-03, CLM-04, CLM-05)\n- Die Wende von Nudge zu Sludge nach Nobelpreisträger Richard Thaler und 7.752 Fitnessstudio-Verträgen (CLM-06, CLM-07, CLM-08)\n- Was Forschende auf 11.000 Shopping-Sites, in 680 UK-Cookie-Bannern und Studien mit über 5.000 Erwachsenen fanden (CLM-09 bis CLM-12)\n- Warum Gesetze (EU DSA Art. 25, FTC, CMA, OECD) an Grauzonen-Mustern und Überforderung stoßen (CLM-13 bis CLM-18)\n- Miras 3-Sekunden-Reibungscheck vor dem nächsten Klick.\n\nGeprüfte Primärquellen (Claim-Graph Dossier CLM-01–CLM-18): Samuelson & Zeckhauser (1988), Kahneman, Knetsch & Thaler (1991), Madrian & Shea (2001), Johnson & Goldstein (2003), Chetty et al. (2014), DellaVigna & Malmendier (2006), Thaler (2018), Sunstein (2022), Gray et al. (2018), Mathur et al. (2019), Nouwens et al. (2020), Luguri & Strahilevitz (2021), Iyengar & Lepper (2000), FTC (2022/2024), UK CMA (2022), OECD (2022), EU DSA Art. 25.\n\nRedaktioneller Hinweis: Das Uhrwerk-Archiv und seine Figuren sind stilisierte 2,5D-Allegorien; alle empirischen Daten basieren auf Peer-Review-Studien und amtlichen Berichten.\n\nKapitel:\n00:00 Ein 1-Klick-Eingang, ein verriegelter Ausgang\n00:36 Die stille Macht der Standard-Schalter\n02:59 Wendung 1: Wenn Nudge zu kommerziellem Sludge wird\n05:12 Das Paradox milder Muster und globale Gesetze\n07:01 Wendung 2: Überforderung und die kognitive Bandbreitensteuer\n08:30 Der 3-Sekunden-Reibungscheck\n09:00 Warum deine Willenskraft nicht das Problem ist\n09:26 Nächste Akte: Warum jeder Sitz im Flugzeug anders kostet",
+  "localized_tags": [
+    "dark patterns",
+    "abo kuendigen",
+    "verhaltensoekonomie",
+    "probeabo falle",
+    "sludge",
+    "status quo bias",
+    "verbraucherschutz",
+    "kaufpsychologie",
+    "ux manipulation",
+    "uhrwerk archiv"
+  ],
+  "dub_tier": "Tier-1 Human-Directed MLA + Localized On-Screen Cards",
+  "srt_file": "episodes/ep01_pilot/localization/de/subtitles_de.srt",
+  "vtt_file": "episodes/ep01_pilot/localization/de/subtitles_de.vtt"
+}

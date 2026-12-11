@@ -1,0 +1,21 @@
+{
+  "language_code": "ja",
+  "language_name": "Japanese",
+  "localized_title": "ワンクリック登録が解約迷路に変わる理由",
+  "localized_description": "「1クリック無料体験」のボタンは2秒で通れるのに、いざ解約しようとすると隠されたメニュー、罪悪感をあおる選択肢、引き止め画面の迷路が立ちはだかります。\n\n『時計仕掛けのアーカイブ＆意思決定エンジン』パイロット第1話では、本来は人命や老後資金を守るために設計されたデフォルト（初期設定）の仕組みが、いかにして商業的な「スラッジ（摩擦の泥沼）」へと反転したのかを徹底解明します。\n\n本エピソードの見どころ：\n- 現状維持バイアスと保有効果が日常の選択を縛る仕組み（CLM-01・CLM-02）\n- たった1つの初期設定の切り替えで401(k)加入率や臓器提供の同意率が劇的に跳ね上がった実例（CLM-03〜05）\n- ノーベル賞経済学者リチャード・セイラーが名付けた「ナッジ」から「スラッジ」への反転とジム会員7,752人の実態調査（CLM-06〜08）\n- ショッピングサイト11,000件、英国Cookie同意画面680件、成人5,000人超の実験が暴いたダークパターン（CLM-09〜12）\n- EUデジタルサービス法25条やFTC・CMA・OECDの規制と認知帯域幅への課税（CLM-13〜18）\n- クリック前に罠を見抜くミラ式「3秒フリクション監査」。\n\n検証済み一次情報源（Claim-Graph CLM-01〜CLM-18）：Samuelson & Zeckhauser (1988), Kahneman, Knetsch & Thaler (1991), Madrian & Shea (2001), Johnson & Goldstein (2003), Chetty et al. (2014), DellaVigna & Malmendier (2006), Thaler (2018), Sunstein (2022), Gray et al. (2018), Mathur et al. (2019), Nouwens et al. (2020), Luguri & Strahilevitz (2021), Iyengar & Lepper (2000), FTC (2022/2024), UK CMA (2022), OECD (2022), EU DSA Art. 25。\n\n編集注記：本シリーズの世界観と登場人物は2.5Dアニメーションによる寓意表現であり、すべての数値データは査読付き研究および公的規制文書に基づいています。\n\nチャプター:\n00:00 1クリックの入口、南京錠のかかった出口\n00:36 デフォルト（初期設定）の隠れた力\n02:59 転換点1：ナッジが商業スラッジに反転する瞬間\n05:12 穏やかな罠の逆説と世界各国の規制\n07:01 転換点2：選択の過負荷と認知帯域幅への課税\n08:30 3秒フリクション監査\n09:00 意志力のせいにするのをやめる方法\n09:26 次のファイル：飛行機の座席ごとに運賃が違う理由",
+  "localized_tags": [
+    "ダークパターン",
+    "サブスク解約",
+    "行動経済学",
+    "無料体験の罠",
+    "スラッジ",
+    "現状維持バイアス",
+    "消費者保護",
+    "ナッジ理論",
+    "UXデザイン",
+    "時計仕掛けのアーカイブ"
+  ],
+  "dub_tier": "Tier-1 Human-Directed MLA + Localized On-Screen Cards",
+  "srt_file": "episodes/ep01_pilot/localization/ja/subtitles_ja.srt",
+  "vtt_file": "episodes/ep01_pilot/localization/ja/subtitles_ja.vtt"
+}

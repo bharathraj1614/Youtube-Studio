@@ -1,0 +1,931 @@
+1
+00:00:00,000 --> 00:00:03,091
+Um botão brilhante deixa você entrar em dois
+
+2
+00:00:03,091 --> 00:00:05,761
+segundos. Logo atrás, um labirinto com
+
+3
+00:00:05,761 --> 00:00:07,728
+cadeado desafia você a sair.
+
+4
+00:00:07,928 --> 00:00:10,655
+Espera aí: se entrar levou um fôlego, por
+
+5
+00:00:10,655 --> 00:00:13,448
+que sair parece escalar um cofre trancado?
+
+6
+00:00:13,648 --> 00:00:15,709
+Você provavelmente culpou sua própria
+
+7
+00:00:15,709 --> 00:00:17,771
+memória por cada assinatura esquecida
+
+8
+00:00:17,771 --> 00:00:19,999
+drenando sua carteira em silêncio. Fique
+
+9
+00:00:19,999 --> 00:00:21,949
+nove minutos e você vai decifrar as
+
+10
+00:00:21,949 --> 00:00:24,345
+engrenagens que puxam seu polegar e flagrar
+
+11
+00:00:24,345 --> 00:00:26,128
+cada armadilha em três segundos.
+
+12
+00:00:26,128 --> 00:00:28,347
+Primeiro, como uma pequena chave padrão
+
+13
+00:00:28,347 --> 00:00:30,681
+salvou milhões de vidas. Depois, a virada
+
+14
+00:00:30,681 --> 00:00:33,128
+que a transformou em arma. Por fim, por que
+
+15
+00:00:33,128 --> 00:00:35,632
+mentes afiadas ainda ficam presas lá dentro.
+
+16
+00:00:35,932 --> 00:00:38,537
+Estava escrito teste grátis. Como eu ia
+
+17
+00:00:38,537 --> 00:00:40,540
+adivinhar que o chão despenca?
+
+18
+00:00:40,740 --> 00:00:43,095
+Ninguém empurrou você, Pip. Os humanos
+
+19
+00:00:43,095 --> 00:00:45,513
+simplesmente congelam quando um sistema
+
+20
+00:00:45,513 --> 00:00:47,868
+escolhe sua linha de base, e depois se
+
+21
+00:00:47,868 --> 00:00:49,356
+culpam por nunca saírem.
+
+22
+00:00:49,456 --> 00:00:51,503
+Em mil novecentos e oitenta e oito,
+
+23
+00:00:51,503 --> 00:00:53,843
+Samuelson e Zeckhauser testaram escolhas
+
+24
+00:00:53,843 --> 00:00:56,417
+controladas junto a registros reais de saúde
+
+25
+00:00:56,417 --> 00:00:58,991
+e aposentadoria de Harvard. Chamaram isso de
+
+26
+00:00:58,991 --> 00:01:01,272
+viés de status quo: mesmo quando trocar
+
+27
+00:01:01,272 --> 00:01:03,787
+custa zero, as pessoas mantêm o padrão e se
+
+28
+00:01:03,787 --> 00:01:06,010
+agarram ainda mais quando as opções se
+
+29
+00:01:06,010 --> 00:01:06,712
+multiplicam.
+
+30
+00:01:06,912 --> 00:01:09,814
+Três anos depois, Kahneman, Knetsch e Thaler
+
+31
+00:01:09,814 --> 00:01:12,649
+provaram o motivo usando simples canecas de
+
+32
+00:01:12,649 --> 00:01:15,551
+café. Quem recebeu uma caneca exigiu quase o
+
+33
+00:01:15,551 --> 00:01:18,255
+dobro do que compradores pagariam, porque
+
+34
+00:01:18,255 --> 00:01:20,761
+depois que algo vira seu, mudar parece
+
+35
+00:01:20,761 --> 00:01:22,080
+perder alguma coisa.
+
+36
+00:01:22,080 --> 00:01:24,698
+Os primeiros arquitetos não inclinaram o
+
+37
+00:01:24,698 --> 00:01:26,858
+piso para prender ninguém. Eles o
+
+38
+00:01:26,858 --> 00:01:29,607
+construíram para salvar futuros, começando
+
+39
+00:01:29,607 --> 00:01:32,225
+pela aposentadoria em uma grande empresa
+
+40
+00:01:32,225 --> 00:01:32,880
+americana.
+
+41
+00:01:32,980 --> 00:01:36,023
+Quando novos funcionários precisavam optar
+
+42
+00:01:36,023 --> 00:01:39,138
+manualmente, apenas 37,4 por cento aderiram
+
+43
+00:01:39,138 --> 00:01:42,326
+ao plano 401(k). Virar uma chave para adesão
+
+44
+00:01:42,326 --> 00:01:44,862
+automática com saída opcional fez a
+
+45
+00:01:44,862 --> 00:01:48,049
+participação disparar para 85,9 por cento, e
+
+46
+00:01:48,049 --> 00:01:51,237
+a maioria ficou passivamente no fundo padrão
+
+47
+00:01:51,237 --> 00:01:52,324
+de 3 por cento.
+
+48
+00:01:52,524 --> 00:01:55,095
+Anos depois, a equipe de Raj Chetty auditou
+
+49
+00:01:55,095 --> 00:01:57,667
+registros fiscais e previdenciários de mais
+
+50
+00:01:57,667 --> 00:02:00,298
+de quatro milhões de cidadãos dinamarqueses.
+
+51
+00:02:00,298 --> 00:02:02,929
+Cerca de 85 por cento agiram como poupadores
+
+52
+00:02:02,929 --> 00:02:05,500
+passivos seguindo os padrões da empresa sem
+
+53
+00:02:05,500 --> 00:02:08,071
+mexer em nada, enquanto apenas 15 por cento
+
+54
+00:02:08,071 --> 00:02:10,164
+ajustaram ativamente por subsídios.
+
+55
+00:02:10,164 --> 00:02:13,006
+Padrões automáticos até salvaram vidas. No
+
+56
+00:02:13,006 --> 00:02:15,781
+experimento online de Johnson e Goldstein
+
+57
+00:02:15,781 --> 00:02:18,353
+com 161 voluntários, mudar a doação de
+
+58
+00:02:18,353 --> 00:02:21,060
+órgãos de uma caixa optativa para padrão
+
+59
+00:02:21,060 --> 00:02:23,970
+presumido elevou o consentimento de 42 para
+
+60
+00:02:23,970 --> 00:02:26,609
+82 por cento, quase igualando os 79 por
+
+61
+00:02:26,609 --> 00:02:29,316
+cento de uma escolha neutra obrigatória.
+
+62
+00:02:29,516 --> 00:02:32,281
+Junto às regras nacionais de veto familiar,
+
+63
+00:02:32,281 --> 00:02:34,661
+os registros europeus espelharam essa
+
+64
+00:02:34,661 --> 00:02:37,169
+divisão: países de adesão manual como a
+
+65
+00:02:37,169 --> 00:02:39,806
+Dinamarca com 4,25 por cento e a Alemanha
+
+66
+00:02:39,806 --> 00:02:42,636
+com 12 por cento ficaram bem atrás de Suécia
+
+67
+00:02:42,636 --> 00:02:45,208
+com 85,9, França com 99,91 e Áustria com
+
+68
+00:02:45,208 --> 00:02:47,588
+99,98 por cento no modelo automático.
+
+69
+00:02:47,788 --> 00:02:50,266
+Cada porta travada nesta ala começou a vida
+
+70
+00:02:50,266 --> 00:02:52,513
+como um atalho que todo mundo aplaudiu.
+
+71
+00:02:52,513 --> 00:02:54,645
+Agora imagine o que acontece no exato
+
+72
+00:02:54,645 --> 00:02:56,950
+segundo em que alguém inverte essa chave
+
+73
+00:02:56,950 --> 00:02:58,564
+benevolente de ponta-cabeça.
+
+74
+00:03:00,064 --> 00:03:02,749
+Em dois mil e dezoito, o Nobel Richard
+
+75
+00:03:02,749 --> 00:03:05,717
+Thaler batizou esse gêmeo sombrio de lodo,
+
+76
+00:03:05,717 --> 00:03:06,424
+ou sludge.
+
+77
+00:03:06,724 --> 00:03:09,563
+Travas de segurança úteis protegem você; o
+
+78
+00:03:09,563 --> 00:03:12,401
+lodo faz o exato oposto. Enquanto um nudge
+
+79
+00:03:12,401 --> 00:03:15,240
+mantém a saída sem esforço, o lodo empilha
+
+80
+00:03:15,240 --> 00:03:17,537
+reembolsos pelo correio, cláusulas
+
+81
+00:03:17,537 --> 00:03:20,173
+enterradas e muros difíceis de cancelar
+
+82
+00:03:20,173 --> 00:03:22,944
+apenas para desencorajar saídas e taxar o
+
+83
+00:03:22,944 --> 00:03:23,620
+seu tempo.
+
+84
+00:03:23,820 --> 00:03:27,500
+Veja três academias americanas acompanhadas
+
+85
+00:03:27,500 --> 00:03:31,179
+em 7.752 alunos. Quem ficou preso em planos
+
+86
+00:03:31,179 --> 00:03:34,944
+mensais com renovação automática acima de 70
+
+87
+00:03:34,944 --> 00:03:38,710
+dólares foi em média 4,3 vezes, pagando mais
+
+88
+00:03:38,710 --> 00:03:42,475
+de 17 dólares por treino apesar da diária de
+
+89
+00:03:42,475 --> 00:03:46,069
+10. Mais de 80 por cento pagaram a mais e,
+
+90
+00:03:46,069 --> 00:03:49,834
+após parar, levaram 2,31 meses inteiros para
+
+91
+00:03:49,834 --> 00:03:50,604
+cancelar.
+
+92
+00:03:50,604 --> 00:03:53,160
+O software transformou aquela papelada de
+
+93
+00:03:53,160 --> 00:03:55,280
+academia em relojoaria industrial.
+
+94
+00:03:55,280 --> 00:03:57,400
+Pesquisadores de UX mapearam cinco
+
+95
+00:03:57,400 --> 00:03:59,707
+estratégias de padrões sombrios, como
+
+96
+00:03:59,707 --> 00:04:02,388
+ocultar custos, ação forçada, insistência e
+
+97
+00:04:02,388 --> 00:04:05,131
+obstrução: o infame Roach Motel, onde entrar
+
+98
+00:04:05,131 --> 00:04:07,500
+leva um toque e sair bate em concreto.
+
+99
+00:04:07,600 --> 00:04:11,496
+Rastreando 11.000 sites de compras em 53.000
+
+100
+00:04:11,496 --> 00:04:15,038
+páginas de produto, cientistas flagraram
+
+101
+00:04:15,038 --> 00:04:18,933
+1.818 padrões sombrios em 1.254 lojas, cerca
+
+102
+00:04:18,933 --> 00:04:22,829
+de 11,1 por cento, incluindo 140 cronômetros
+
+103
+00:04:22,829 --> 00:04:26,194
+falsos que reiniciam após o zero e 234
+
+104
+00:04:26,194 --> 00:04:29,736
+avisos enganosos de escassez, tudo antes
+
+105
+00:04:29,736 --> 00:04:32,392
+mesmo do cancelamento começar.
+
+106
+00:04:32,492 --> 00:04:35,540
+Em 680 pop-ups de cookies no Reino Unido,
+
+107
+00:04:35,540 --> 00:04:38,514
+apenas 11,8 por cento deram peso igual a
+
+108
+00:04:38,514 --> 00:04:41,636
+aceitar e rejeitar. Só de enterrar o botão
+
+109
+00:04:41,636 --> 00:04:44,089
+Rejeitar tudo um clique abaixo, o
+
+110
+00:04:44,089 --> 00:04:46,840
+consentimento subiu de 22 a 23 pontos
+
+111
+00:04:46,840 --> 00:04:47,732
+percentuais.
+
+112
+00:04:47,732 --> 00:04:49,628
+Ninguém forçou sua assinatura, Pip. Nós
+
+113
+00:04:49,628 --> 00:04:51,134
+nunca trancamos a porta; apenas
+
+114
+00:04:51,134 --> 00:04:53,127
+transformamos o ficar no caminho de menor
+
+115
+00:04:53,127 --> 00:04:53,516
+esforço.
+
+116
+00:04:53,716 --> 00:04:56,132
+Pior mágico do mundo! Você esconde o
+
+117
+00:04:56,132 --> 00:04:59,017
+alçapão, drena nossas carteiras e ainda nos
+
+118
+00:04:59,017 --> 00:05:00,292
+culpa por aplaudir!
+
+119
+00:05:00,492 --> 00:05:02,497
+Eis o que deixou os investigadores
+
+120
+00:05:02,497 --> 00:05:04,856
+boquiabertos: se as pessoas odeiam tanto
+
+121
+00:05:04,856 --> 00:05:07,392
+esses labirintos e relógios falsos, por que
+
+122
+00:05:07,392 --> 00:05:09,928
+os consumidores não se revoltaram e por que
+
+123
+00:05:09,928 --> 00:05:12,228
+leis rigorosas ainda não os eliminaram?
+
+124
+00:05:12,228 --> 00:05:15,166
+Os juristas Jamie Luguri e Lior Strahilevitz
+
+125
+00:05:15,166 --> 00:05:17,971
+testaram isso em dois grandes experimentos
+
+126
+00:05:17,971 --> 00:05:20,910
+nos Estados Unidos somando mais de cinco mil
+
+127
+00:05:20,910 --> 00:05:21,444
+adultos.
+
+128
+00:05:21,544 --> 00:05:24,514
+Diante de um plano duvidoso de proteção de
+
+129
+00:05:24,514 --> 00:05:27,414
+dados apresentado de forma limpa, só 11,3
+
+130
+00:05:27,414 --> 00:05:30,101
+por cento assinaram. Inserindo truques
+
+131
+00:05:30,101 --> 00:05:32,364
+suaves como caixas pré-marcadas,
+
+132
+00:05:32,364 --> 00:05:35,122
+enquadramento sutil e culpa induzida, a
+
+133
+00:05:35,122 --> 00:05:38,163
+adesão mais que dobrou para 25,8 por cento.
+
+134
+00:05:38,163 --> 00:05:40,992
+Armadilhas agressivas levaram a 41,9 por
+
+135
+00:05:40,992 --> 00:05:41,416
+cento.
+
+136
+00:05:41,616 --> 00:05:43,695
+Agora olhe para o termômetro da raiva:
+
+137
+00:05:43,695 --> 00:05:45,828
+barreiras agressivas provocaram revolta
+
+138
+00:05:45,828 --> 00:05:48,180
+feroz dos usuários, enquanto truques suaves
+
+139
+00:05:48,180 --> 00:05:49,985
+quase não geraram atrito, guiando
+
+140
+00:05:49,985 --> 00:05:52,118
+desproporcionalmente consumidores menos
+
+141
+00:05:52,118 --> 00:05:54,142
+escolarizados sem despertar uma única
+
+142
+00:05:54,142 --> 00:05:54,744
+reclamação.
+
+143
+00:05:54,744 --> 00:05:58,406
+Mesmo assim, reguladores se mobilizaram pelo
+
+144
+00:05:58,406 --> 00:06:01,734
+mundo. O relatório da FTC apontou quatro
+
+145
+00:06:01,734 --> 00:06:05,313
+táticas manipulativas, como taxas gotejadas
+
+146
+00:06:05,313 --> 00:06:08,725
+e continuidade forçada, sob a Seção 5 e a
+
+147
+00:06:08,725 --> 00:06:11,970
+lei ROSCA. A CMA britânica catalogou 21
+
+148
+00:06:11,970 --> 00:06:15,465
+truques de arquitetura de escolha e a OCDE
+
+149
+00:06:15,465 --> 00:06:16,464
+mapeou sete.
+
+150
+00:06:16,564 --> 00:06:19,184
+Em fevereiro de dois mil e vinte e quatro, o
+
+151
+00:06:19,184 --> 00:06:21,567
+Artigo 25 da Lei de Serviços Digitais da
+
+152
+00:06:21,567 --> 00:06:23,949
+Europa proibiu plataformas de importunar
+
+153
+00:06:23,949 --> 00:06:26,510
+usuários, distorcer o destaque de botões ou
+
+154
+00:06:26,510 --> 00:06:28,952
+tornar o cancelamento mais difícil do que
+
+155
+00:06:28,952 --> 00:06:29,428
+assinar.
+
+156
+00:06:29,428 --> 00:06:32,010
+Em outubro de dois mil e vinte e quatro,
+
+157
+00:06:32,010 --> 00:06:34,786
+após mais de 16.000 comentários públicos, a
+
+158
+00:06:34,786 --> 00:06:37,045
+FTC finalizou sua regra Clique para
+
+159
+00:06:37,045 --> 00:06:39,563
+Cancelar. Porém, em julho de dois mil e
+
+160
+00:06:39,563 --> 00:06:42,210
+vinte e cinco, o Oitavo Circuito a anulou
+
+161
+00:06:42,210 --> 00:06:44,405
+por vícios processuais, deixando a
+
+162
+00:06:44,405 --> 00:06:47,180
+fiscalização americana apoiada na ROSCA, na
+
+163
+00:06:47,180 --> 00:06:48,988
+Seção 5 e em leis estaduais.
+
+164
+00:06:49,188 --> 00:06:52,622
+Enquanto isso, interfaces migram rápido para
+
+165
+00:06:52,622 --> 00:06:55,821
+padrões cinzentos polidos bem na borda da
+
+166
+00:06:55,821 --> 00:06:59,099
+lei, deixando até gente atenta clicando em
+
+167
+00:06:59,099 --> 00:07:00,972
+Permanecer à meia-noite.
+
+168
+00:07:02,472 --> 00:07:05,108
+Eis a reviravolta que ninguém avisa: ter
+
+169
+00:07:05,108 --> 00:07:07,942
+consciência não é força de vontade infinita
+
+170
+00:07:07,942 --> 00:07:10,513
+quando a interface cobra imposto do seu
+
+171
+00:07:10,513 --> 00:07:11,040
+cérebro.
+
+172
+00:07:11,240 --> 00:07:14,548
+Os psicólogos Iyengar e Lepper revelaram o
+
+173
+00:07:14,548 --> 00:07:18,014
+porquê em uma mesa de geleias gourmet. Vinte
+
+174
+00:07:18,014 --> 00:07:21,322
+e quatro sabores atraíram 60 por cento dos
+
+175
+00:07:21,322 --> 00:07:24,788
+passantes, 145 de 242 pessoas, contra 40 por
+
+176
+00:07:24,788 --> 00:07:28,254
+cento diante de seis potes. Mas 30 por cento
+
+177
+00:07:28,254 --> 00:07:31,326
+diante de seis opções compraram geleia,
+
+178
+00:07:31,326 --> 00:07:34,713
+contra apenas 3 por cento diante de vinte e
+
+179
+00:07:34,713 --> 00:07:35,264
+quatro.
+
+180
+00:07:35,464 --> 00:07:38,442
+Cass Sunstein chama esse pedágio oculto de
+
+181
+00:07:38,442 --> 00:07:41,490
+imposto sobre a largura de banda cognitiva.
+
+182
+00:07:41,490 --> 00:07:44,326
+Multiplique planos de pausa, descontos e
+
+183
+00:07:44,326 --> 00:07:47,091
+menus confusos, e sua bateria executiva
+
+184
+00:07:47,091 --> 00:07:49,786
+zera: então você toca em Ficar só para
+
+185
+00:07:49,786 --> 00:07:50,920
+escapar da sala.
+
+186
+00:07:50,920 --> 00:07:53,290
+Mentes sobrecarregadas agradecem uma fricção
+
+187
+00:07:53,290 --> 00:07:55,445
+estruturada, Mira. Nossas camadas apenas
+
+188
+00:07:55,445 --> 00:07:57,708
+poupam clientes indecisos de erros caros e
+
+189
+00:07:57,708 --> 00:07:58,408
+precipitados.
+
+190
+00:07:58,508 --> 00:08:00,855
+Não! Você está colhendo exatamente a
+
+191
+00:08:00,855 --> 00:08:03,397
+exaustão que fabricou! Esconda um botão
+
+192
+00:08:03,397 --> 00:08:06,135
+Rejeitar e o consentimento salta 22 pontos
+
+193
+00:08:06,135 --> 00:08:08,612
+enquanto você culpa a preguiça humana.
+
+194
+00:08:08,812 --> 00:08:11,251
+E é por isso que a máquina do Archon só
+
+195
+00:08:11,251 --> 00:08:13,816
+racha no instante em que um cliente comum
+
+196
+00:08:13,816 --> 00:08:15,817
+traduz a planta antes de clicar,
+
+197
+00:08:15,817 --> 00:08:18,381
+transformando confusão em visão de raio-X
+
+198
+00:08:18,381 --> 00:08:19,132
+instantânea.
+
+199
+00:08:19,132 --> 00:08:21,681
+Você não pode reescrever os menus do Vale do
+
+200
+00:08:21,681 --> 00:08:23,708
+Silício e não precisa esperar pelos
+
+201
+00:08:23,708 --> 00:08:25,967
+tribunais. Só precisa de três checagens
+
+202
+00:08:25,967 --> 00:08:28,400
+rápidas antes de o polegar se mover, antes
+
+203
+00:08:28,400 --> 00:08:30,196
+que a fadiga de decisão comece.
+
+204
+00:08:30,196 --> 00:08:32,898
+Checagem um: simetria entre entrada e saída.
+
+205
+00:08:32,898 --> 00:08:35,478
+Antes de iniciar qualquer teste, verifique
+
+206
+00:08:35,478 --> 00:08:38,057
+onde mora o botão Cancelar. Se entrar leva
+
+207
+00:08:38,057 --> 00:08:40,575
+um toque e sair se esconde atrás de filas
+
+208
+00:08:40,575 --> 00:08:42,970
+telefônicas ou menus aninhados, trate a
+
+209
+00:08:42,970 --> 00:08:44,260
+porta como armadilha.
+
+210
+00:08:44,360 --> 00:08:47,197
+Checagem dois: dono do padrão. Se eu não
+
+211
+00:08:47,197 --> 00:08:50,317
+fizer nada no mês que vem, quem fica com meu
+
+212
+00:08:50,317 --> 00:08:52,870
+dinheiro? Checagem três: reinício de
+
+213
+00:08:52,870 --> 00:08:55,848
+urgência. Abra uma aba anônima limpa; se o
+
+214
+00:08:55,848 --> 00:08:58,968
+relógio expirando voltar para dez minutos, o
+
+215
+00:08:58,968 --> 00:09:00,032
+pânico é falso.
+
+216
+00:09:00,432 --> 00:09:02,912
+Então, da próxima vez que um clique fácil
+
+217
+00:09:02,912 --> 00:09:05,573
+jogar você em um labirinto sem fim de saída,
+
+218
+00:09:05,573 --> 00:09:07,872
+pare de culpar a sua força de vontade.
+
+219
+00:09:08,072 --> 00:09:10,833
+A humanidade criou chaves padrão para
+
+220
+00:09:10,833 --> 00:09:14,116
+resgatar aposentadorias e vidas humanas, e o
+
+221
+00:09:14,116 --> 00:09:17,325
+comércio parafusou a porta de saída só para
+
+222
+00:09:17,325 --> 00:09:20,608
+taxar seu cansaço. Quando você enxerga essas
+
+223
+00:09:20,608 --> 00:09:23,743
+engrenagens inclinadas sob o piso, nenhuma
+
+224
+00:09:23,743 --> 00:09:25,832
+sala prende você duas vezes.
+
+225
+00:09:26,032 --> 00:09:28,407
+O atrito só controla quanto custa sair.
+
+226
+00:09:28,407 --> 00:09:30,782
+Espere até conhecer o motor dinâmico de
+
+227
+00:09:30,782 --> 00:09:33,401
+tarifas que decide quanto você paga só para
+
+228
+00:09:33,401 --> 00:09:35,654
+se sentar, começando por por que dois
+
+229
+00:09:35,654 --> 00:09:37,724
+estranhos lado a lado nas fileiras
+
+230
+00:09:37,724 --> 00:09:40,343
+quatorze-A e quatorze-B pagaram valores tão
+
+231
+00:09:40,343 --> 00:09:43,022
+diferentes, e por que esse mesmo software de
+
+232
+00:09:43,022 --> 00:09:45,580
+preços está chegando direto ao corredor do
+
+233
+00:09:45,580 --> 00:09:48,016
+seu mercado. Abra esse arquivo bem aqui.

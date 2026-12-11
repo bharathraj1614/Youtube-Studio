@@ -1,0 +1,196 @@
+{
+  "studio_bible_doc": {
+    "doc_id": "1iEOSnvj_L3YTFr1x6KBQbkW6_6N50IQBBBATGZ30zuA",
+    "url": "https://docs.google.com/document/d/1iEOSnvj_L3YTFr1x6KBQbkW6_6N50IQBBBATGZ30zuA/edit",
+    "tabs": {
+      "Tab 1: Series Core & Worldview": "t.0",
+      "Tab 2: Cast Decision Engines": "t.5b8wzrs4du35",
+      "Tab 3: Visual DNA & Model Sheets": "t.ueioudres42f",
+      "Tab 4: Pixar Color Script": "t.xxwjioafjks1",
+      "Tab 5: Consistency Governance": "t.2fmpoxbdj2a4",
+      "Tab 6: Legal IP & Merch Gate": "t.s6d9trjtzmyf",
+      "Tab 7: Reference Library": "t.r7terutf8tw6"
+    }
+  },
+  "episode_drive_package": {
+    "folder_id": "1U-x1KhVjd13d7fSLINL5rA6s0zneKc1u",
+    "folder_url": "https://drive.google.com/drive/folders/1U-x1KhVjd13d7fSLINL5rA6s0zneKc1u",
+    "subfolders": {
+      "01_Videos_Masters": "1o_smGysABcKrlVpPljWsxAJWS12zPH1D",
+      "02_Thumbnails_Test_And_Compare": "11QSa6FusjAufZ3V7G4kIOTYnXS5N928y",
+      "03_Subtitles_And_Localization": "1Ml_74XxYWtS_FuOPZDfElB0aL_EBzVWm",
+      "04_Scripts_Dossier_And_Manifest": "1PDEs6CAyQURMuKn-Rs7WlbfS9fxF-6eY"
+    },
+    "uploaded_count": 42,
+    "files": [
+      {
+        "name": "ep01_master_16x9.mp4",
+        "id": "1GNCrBquhh4JCBto7aURje2Sd7BLVvAdv"
+      },
+      {
+        "name": "ep01_subtitled_preview_16x9.mp4",
+        "id": "1xTZUvf67fmnI9q1ygghyYjYUSWoLP4EQ"
+      },
+      {
+        "name": "ep01_hook_short_9x16.mp4",
+        "id": "1oiCbApm9DoyR_vK6Bt8YnjdfmllK-DSL"
+      },
+      {
+        "name": "thumb_A.png",
+        "id": "1svZ10GsbD-XHlLLpS4sMXJU9cYCY0qi6"
+      },
+      {
+        "name": "thumb_B.png",
+        "id": "1ecbP3dcpw211t8nVyF4UTuEK4_HOMu2X"
+      },
+      {
+        "name": "thumb_C.png",
+        "id": "12NS587NfyVdGMahVbW9iuDexEPKEdy8j"
+      },
+      {
+        "name": "glance_test_sheet.png",
+        "id": "13WmYgPLOIocTj3XqIqCPu7MsjKz9z3Pr"
+      },
+      {
+        "name": "color_script_18frames.png",
+        "id": "1fNa3QJxqz938Ipu5voDvT1uohv0l69pt"
+      },
+      {
+        "name": "en.srt",
+        "id": "1ahfBkZ9m-o-LL_m_GdcFeswJH5JgEAwD"
+      },
+      {
+        "name": "en.vtt",
+        "id": "1ZRJMSBia369hfF4MLogwHurfNX80OCKW"
+      },
+      {
+        "name": "metadata_ar.json",
+        "id": "1P8AEaOCXL_Ayghn6_FuMyr2uH8ZrFRcv"
+      },
+      {
+        "name": "subtitles_ar.srt",
+        "id": "1PYW2NWBZ-xVNQOdQ7OBiBLxCmFJhSaay"
+      },
+      {
+        "name": "subtitles_ar.vtt",
+        "id": "1BVOpelAc906sZ9wFyeAkZ1rtyk3KzDFr"
+      },
+      {
+        "name": "metadata_de.json",
+        "id": "14OsZ8wW-NcnFfw79Z5dhHYGEMxy8nhIt"
+      },
+      {
+        "name": "subtitles_de.srt",
+        "id": "1QsErod-XWA957ofhCfOtqoN91ztYCqmt"
+      },
+      {
+        "name": "subtitles_de.vtt",
+        "id": "1uv6VyWgf-plsqJs6PVbRwyn-lsWEStXR"
+      },
+      {
+        "name": "metadata_es.json",
+        "id": "1u5UD8erfxz9dAh5VcKeZpSUTDg_Es78i"
+      },
+      {
+        "name": "subtitles_es.srt",
+        "id": "1eGruAZbGyZXpSM7Qg1nACZU45iSVhlWc"
+      },
+      {
+        "name": "subtitles_es.vtt",
+        "id": "1K1EqwSwzvv3TvzTLxdu6Skw1u027pKkU"
+      },
+      {
+        "name": "metadata_fr.json",
+        "id": "1dMst1kWC2ekH_TVtvtBKAKr0igLVk7e7"
+      },
+      {
+        "name": "subtitles_fr.srt",
+        "id": "1AxxhtksM0Op84uU6P18Kpdop7qO4Gasb"
+      },
+      {
+        "name": "subtitles_fr.vtt",
+        "id": "13Jc8SLNHUzPwEmXnAGDvUokBpr7OP6Nh"
+      },
+      {
+        "name": "metadata_hi.json",
+        "id": "1pTf6zgduJKw2rO5cD_1XyH5uPLp5zTDV"
+      },
+      {
+        "name": "subtitles_hi.srt",
+        "id": "1as5GsuQnFu_78fF0i058Yi-BrLGolu9r"
+      },
+      {
+        "name": "subtitles_hi.vtt",
+        "id": "1dOplHhk_qFMOh_OBdlHjmerP8Byqi-32"
+      },
+      {
+        "name": "metadata_ja.json",
+        "id": "1oQpAqH7vr9XJ78ErYZCu_sgD9vunlzTV"
+      },
+      {
+        "name": "subtitles_ja.srt",
+        "id": "11_QW7OFDNWs9OUqeNbH3pmbZGVl8VoV8"
+      },
+      {
+        "name": "subtitles_ja.vtt",
+        "id": "1dRnd5z9Jrc4sq07xC6Kvaoh7jF62cijM"
+      },
+      {
+        "name": "metadata_ko.json",
+        "id": "16Cp5cWVW088n7rc6DZZZhfzIkG22ElOO"
+      },
+      {
+        "name": "subtitles_ko.srt",
+        "id": "1mfr3g_qWHcRifWad9_cFZ8goS2UiwH6n"
+      },
+      {
+        "name": "subtitles_ko.vtt",
+        "id": "1SKYBLTlJcHrWT91v37jzPZADBMaXxFC1"
+      },
+      {
+        "name": "metadata_pt.json",
+        "id": "1A6T180MyjLqAFLEn5cV4cmZgDC7NGpP-"
+      },
+      {
+        "name": "subtitles_pt.srt",
+        "id": "10Mji8R51lMHCeoCKy6gyip-w4sab5Jtd"
+      },
+      {
+        "name": "subtitles_pt.vtt",
+        "id": "1NF0ubIYZsVzOat4xExuCLJSdWVxV6V78"
+      },
+      {
+        "name": "funnel_100_10_1.md",
+        "id": "1b8wKp_KQ7ChwaO8dkDSmQffRWKL4iIUE"
+      },
+      {
+        "name": "greenlight_scorecard.json",
+        "id": "1KAyjLJ8W2oN5FdT8-qIaLUevhBmIy8IZ"
+      },
+      {
+        "name": "claim_graph_dossier.md",
+        "id": "13j050NbK66iqXT9RsDkkVigENdtHD_BU"
+      },
+      {
+        "name": "claim_graph_dossier.json",
+        "id": "1ehtoxxct_Ri27-WsFR_HCQ1glhSv-Pa_"
+      },
+      {
+        "name": "av_script_two_column.md",
+        "id": "1xKEPrmc5gSwDRYKC25wKk_xhILV-_Npg"
+      },
+      {
+        "name": "youtube_upload_manifest.json",
+        "id": "1q-T4cXqTYAk_HWviU7Xx5Dy5s0bMEgsg"
+      },
+      {
+        "name": "post_upload_diagnostic_playbook.md",
+        "id": "1oPMS8k_iCs8gkR5qf3h01v7FDXBbUX5H"
+      },
+      {
+        "name": "qa_signoff_report.md",
+        "id": "175cR4nTbJlZcDbSwRfUdidOfOchbsY01"
+      }
+    ]
+  }
+}

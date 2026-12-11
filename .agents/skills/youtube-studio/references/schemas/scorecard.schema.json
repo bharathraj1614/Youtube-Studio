@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GreenlightScorecard",
+  "type": "object",
+  "required": [
+    "episode_slug",
+    "content_lane",
+    "portfolio_bucket",
+    "logline",
+    "ccn_breakdown",
+    "titles",
+    "thumbnail_concepts",
+    "click_triggers_stacked",
+    "week1_view_prediction",
+    "criteria_scores",
+    "total_score",
+    "kill_flags",
+    "greenlight_approved"
+  ],
+  "properties": {
+    "episode_slug": { "type": "string", "minLength": 3 },
+    "content_lane": { "type": "string", "minLength": 5 },
+    "portfolio_bucket": { "type": "string", "enum": ["core_proven", "controlled_experiment"] },
+    "logline": { "type": "string", "minLength": 15 },
+    "ccn_breakdown": {
+      "type": "object",
+      "required": ["core", "casual", "new"],
+      "properties": {
+        "core": { "type": "string", "minLength": 10 },
+        "casual": { "type": "string", "minLength": 10 },
+        "new": { "type": "string", "minLength": 10 }
+      }
+    },
+    "titles": {
+      "type": "array",
+      "minItems": 10,
+      "items": { "type": "string", "minLength": 15, "maxLength": 75 }
+    },
+    "thumbnail_concepts": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["variant_id", "concept_name", "focal_elements", "focal_elements_count", "overlay_text", "glance_test_pass"],
+        "properties": {
+          "variant_id": { "type": "string", "enum": ["A", "B", "C"] },
+          "concept_name": { "type": "string" },
+          "focal_elements": { "type": "array", "maxItems": 3, "items": { "type": "string" } },
+          "focal_elements_count": { "type": "integer", "minimum": 1, "maximum": 3 },
+          "overlay_text": { "type": "string" },
+          "glance_test_pass": { "type": "boolean" }
+        }
+      }
+    },
+    "click_triggers_stacked": {
+      "type": "array",
+      "minItems": 2,
+      "items": { "type": "string", "enum": ["Curiosity", "Desire", "Fear"] }
+    },
+    "week1_view_prediction": { "type": "integer", "minimum": 1000 },
+    "criteria_scores": {
+      "type": "object",
+      "required": [
+        "packaging_clarity",
+        "tam_ccn_breadth",
+        "click_trigger_legitbait",
+        "original_editorial_angle",
+        "visual_storytelling_necessity",
+        "epistemic_claim_graph",
+        "evergreen_mla_appeal",
+        "ip_merch_integration"
+      ],
+      "properties": {
+        "packaging_clarity": { "type": "number", "minimum": 0, "maximum": 20 },
+        "tam_ccn_breadth": { "type": "number", "minimum": 0, "maximum": 15 },
+        "click_trigger_legitbait": { "type": "number", "minimum": 0, "maximum": 15 },
+        "original_editorial_angle": { "type": "number", "minimum": 0, "maximum": 15 },
+        "visual_storytelling_necessity": { "type": "number", "minimum": 0, "maximum": 10 },
+        "epistemic_claim_graph": { "type": "number", "minimum": 0, "maximum": 10 },
+        "evergreen_mla_appeal": { "type": "number", "minimum": 0, "maximum": 10 },
+        "ip_merch_integration": { "type": "number", "minimum": 0, "maximum": 5 }
+      }
+    },
+    "total_score": { "type": "number", "minimum": 80, "maximum": 100 },
+    "kill_flags": { "type": "array", "maxItems": 0, "items": { "type": "string" } },
+    "greenlight_approved": { "type": "boolean", "const": true }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StudioAssetLocks",
+  "type": "object",
+  "required": [
+    "series_title",
+    "style_bible_tokens",
+    "outer_contour_hex",
+    "characters",
+    "relationship_matrix",
+    "episode_locks",
+    "rejection_log"
+  ],
+  "properties": {
+    "series_title": { "type": "string" },
+    "style_bible_tokens": { "type": "array", "minItems": 5, "maxItems": 7, "items": { "type": "string" } },
+    "outer_contour_hex": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+    "characters": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "archetype",
+          "one_sentence_core",
+          "driving_desire",
+          "fatal_flaw",
+          "pressure_response",
+          "signature_quote",
+          "shape_language",
+          "asymmetric_anchors",
+          "locked_hex_palette",
+          "always_never_rules",
+          "stress_test_7axis_passed",
+          "plushie_shelf_gate_passed",
+          "voice_compliance"
+        ]
+      }
+    },
+    "relationship_matrix": { "type": "object" },
+    "episode_locks": { "type": "object" },
+    "rejection_log": { "type": "array", "minItems": 1 }
+  }
+}

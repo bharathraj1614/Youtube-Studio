@@ -1,0 +1,21 @@
+{
+  "language_code": "fr",
+  "language_name": "French",
+  "localized_title": "Pourquoi l'essai en 1 clic devient un labyrinthe",
+  "localized_description": "Un bouton lumineux « Essai gratuit en 1 clic » vous fait entrer en deux secondes. Mais au moment de résilier, surgit un parcours du combattant rempli de menus cachés et de culpabilisation.\n\nDans cet épisode pilote de L'Archive Horlogère & le Moteur de Décision, nous révélons comment les options par défaut conçues pour sauver des vies et protéger les retraites ont été retournées en « sludge » commercial : une friction asymétrique qui épuise votre bande passante cognitive jusqu'à ce que cliquer sur « Rester » semble plus facile que de partir.\n\nAu programme :\n- Comment le biais du statu quo et l'effet de dotation verrouillent nos choix (CLM-01, CLM-02)\n- Pourquoi basculer une case par défaut a doublé l'épargne retraite 401(k) et propulsé le don d'organes (CLM-03, CLM-04, CLM-05)\n- Le basculement du « nudge » au « sludge » nommé par le prix Nobel Richard Thaler et prouvé sur 7 752 membres de salles de sport (CLM-06, CLM-07, CLM-08)\n- Ce qu'ont révélé 11 000 sites marchands, 680 bannières cookies et des essais sur plus de 5 000 adultes (CLM-09 à CLM-12)\n- Pourquoi les lois (DSA art. 25, FTC, CMA, OCDE) se heurtent aux motifs gris et à la surcharge mentale (CLM-13 à CLM-18)\n- L'Audit de Friction en 3 Secondes de Mira pour repérer les pièges avant de cliquer.\n\nSources primaires vérifiées (Dossier Claim-Graph CLM-01–CLM-18) : Samuelson & Zeckhauser (1988), Kahneman, Knetsch & Thaler (1991), Madrian & Shea (2001), Johnson & Goldstein (2003), Chetty et al. (2014), DellaVigna & Malmendier (2006), Thaler (2018), Sunstein (2022), Gray et al. (2018), Mathur et al. (2019), Nouwens et al. (2020), Luguri & Strahilevitz (2021), Iyengar & Lepper (2000), FTC (2022/2024), UK CMA (2022), OCDE (2022), Règlement UE DSA art. 25.\n\nNote éditoriale : L'Archive Horlogère et ses personnages sont des allégories animées en 2.5D ; chaque fait chiffré repose sur des revues scientifiques à comité de lecture et des actes réglementaires officiels.\n\nChapitres :\n00:00 Une entrée en 1 clic, une sortie cadenassée\n00:36 Le pouvoir caché des options par défaut\n02:59 Coup de théâtre 1 : Quand le nudge bascule en sludge\n05:12 Le paradoxe des pièges doux et les lois mondiales\n07:01 Coup de théâtre 2 : Surcharge mentale et bande passante cognitive\n08:30 L'Audit de Friction en 3 Secondes\n09:00 Ne plus blâmer sa propre volonté\n09:26 Dossier suivant : Pourquoi chaque siège d'avion a un prix différent",
+  "localized_tags": [
+    "dark patterns",
+    "resilier abonnement",
+    "economie comportementale",
+    "essai gratuit piege",
+    "sludge",
+    "biais de statu quo",
+    "protection consommateur",
+    "psychologie cognitive",
+    "ux manipulation",
+    "archive horlogere"
+  ],
+  "dub_tier": "Tier-1 Human-Directed MLA + Localized On-Screen Cards",
+  "srt_file": "episodes/ep01_pilot/localization/fr/subtitles_fr.srt",
+  "vtt_file": "episodes/ep01_pilot/localization/fr/subtitles_fr.vtt"
+}

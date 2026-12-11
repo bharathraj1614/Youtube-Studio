@@ -1,0 +1,82 @@
+{
+  "episode_slug": "ep01_pilot",
+  "content_lane": "Narrative Edutainment & Systemic Mysteries",
+  "portfolio_bucket": "core_proven",
+  "logline": "When a glowing 1-Click Free Trial button drops an ordinary shopper inside a subterranean maze of jammed exit levers, they uncover how the same default mechanics designed to save lives were flipped backward into a billion-dollar friction tax.",
+  "ccn_breakdown": {
+    "core": "Establishes the Clockwork Archive and Decision Engine core premise by visualizing Defaults and Friction as interlocking physical gears that return across Season 1.",
+    "casual": "Answers a universal everyday frustration—why signing up takes 1 click while canceling takes an exhausting maze—using crisp Curiosity and Fear stakes.",
+    "new": "Fully self-contained pilot mystery requiring zero prior channel lore, terminology homework, or character backstory."
+  },
+  "titles": [
+    "Why 1-Click Signups Become Endless Exit Mazes",
+    "The Hidden Trap Inside \"Start Free Trial\" Buttons",
+    "How One Pre-Checked Box Steers Billions of Dollars",
+    "Why Canceling Any Subscription Feels Impossible",
+    "The Hidden Friction Tax Quietly Draining Your Wallet",
+    "How Tech Companies Turn Your Inertia Into Profit",
+    "Why \"Easy In, Hard Out\" Quietly Runs the Internet",
+    "The Secret Design Making You Pay Without Noticing",
+    "How One Tiny Default Switch Controls Your Choices",
+    "Why Leaving Any App Now Takes an Obstacle Course",
+    "The Hidden Engine Profiting From Your Exhaustion",
+    "Why You Still Pay for Things You Stopped Using"
+  ],
+  "thumbnail_concepts": [
+    {
+      "variant_id": "A",
+      "concept_name": "The Two-Door Asymmetry",
+      "focal_elements": [
+        "Giant glowing amber 1-CLICK archway",
+        "Tiny padlocked EXIT maze tunnel",
+        "Struggling 2.5D character pulling jammed lever"
+      ],
+      "focal_elements_count": 3,
+      "overlay_text": "BY DESIGN",
+      "glance_test_pass": true
+    },
+    {
+      "variant_id": "B",
+      "concept_name": "The Bolted Default Switch",
+      "focal_elements": [
+        "Towering brass AUTO-RENEW ON toggle switch",
+        "Heavy steel padlock bolting lever down",
+        "Gold coin stream draining into floor grate"
+      ],
+      "focal_elements_count": 3,
+      "overlay_text": "LOCKED ON",
+      "glance_test_pass": true
+    },
+    {
+      "variant_id": "C",
+      "concept_name": "The Asymmetric Balance Scale",
+      "focal_elements": [
+        "Tipped brass justice balance scale",
+        "Single glowing JOIN button",
+        "Towering pile of knotted red-tape contracts"
+      ],
+      "focal_elements_count": 3,
+      "overlay_text": "HIDDEN TAX",
+      "glance_test_pass": true
+    }
+  ],
+  "click_triggers_stacked": [
+    "Curiosity",
+    "Fear",
+    "Desire"
+  ],
+  "week1_view_prediction": 240000,
+  "criteria_scores": {
+    "packaging_clarity": 18,
+    "tam_ccn_breadth": 14,
+    "click_trigger_legitbait": 14,
+    "original_editorial_angle": 13,
+    "visual_storytelling_necessity": 9,
+    "epistemic_claim_graph": 10,
+    "evergreen_mla_appeal": 9,
+    "ip_merch_integration": 4
+  },
+  "total_score": 91,
+  "kill_flags": [],
+  "greenlight_approved": true
+}

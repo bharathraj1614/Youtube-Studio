@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TwoColumnAVScript",
+  "type": "object",
+  "required": [
+    "episode_slug",
+    "title",
+    "hook_blueprint",
+    "thumbnail_confirmed_in_first_5s",
+    "no_logo_bumper",
+    "signpost_end_sec",
+    "grand_payoff_summary",
+    "end_screen_bridge",
+    "scenes"
+  ],
+  "properties": {
+    "episode_slug": { "type": "string" },
+    "title": { "type": "string" },
+    "hook_blueprint": { "type": "string", "enum": ["Target-Transformation-Stakes", "Character-Concept-Stakes", "Hybrid-TTS-CCS"] },
+    "thumbnail_confirmed_in_first_5s": { "type": "boolean", "const": true },
+    "no_logo_bumper": { "type": "boolean", "const": true },
+    "signpost_end_sec": { "type": "number", "maximum": 48.0 },
+    "grand_payoff_summary": { "type": "string" },
+    "end_screen_bridge": { "type": "string" },
+    "scenes": {
+      "type": "array",
+      "minItems": 10,
+      "items": {
+        "type": "object",
+        "required": [
+          "scene_id",
+          "act",
+          "stp_loop_id",
+          "stp_phase",
+          "visual_mode",
+          "is_twist_point",
+          "pre_twist_silence_sec",
+          "pacing_mode",
+          "target_wpm",
+          "music_stem",
+          "foley_cues",
+          "color_script_frame",
+          "visual_direction",
+          "beats"
+        ],
+        "properties": {
+          "scene_id": { "type": "string" },
+          "act": { "type": "string", "enum": ["Hook", "Act1", "Act2", "Act3"] },
+          "stp_loop_id": { "type": "string" },
+          "stp_phase": { "type": "string", "enum": ["Hook", "Signpost", "Setup", "Tension", "MiniPayoff", "Twist", "GrandPayoff", "Bridge"] },
+          "visual_mode": {
+            "type": "string",
+            "enum": [
+              "character_performance",
+              "isometric_3d_diagram",
+              "animated_map_trajectory",
+              "evidence_board_dossier",
+              "kinetic_typography_data",
+              "atmospheric_title_card"
+            ]
+          },
+          "is_twist_point": { "type": "boolean" },
+          "pre_twist_silence_sec": { "type": "number", "minimum": 0.0, "maximum": 3.0 },
+          "pacing_mode": { "type": "string", "enum": ["accelerated", "standard", "decelerated"] },
+          "target_wpm": { "type": "number", "minimum": 120, "maximum": 170 },
+          "music_stem": { "type": "string", "enum": ["curiosity_pulse", "investigative_tension", "intimate_piano", "climactic_bloom", "silence"] },
+          "foley_cues": { "type": "array", "items": { "type": "string" } },
+          "color_script_frame": { "type": "integer", "minimum": 1, "maximum": 18 },
+          "visual_direction": { "type": "string" },
+          "visual_payload": { "type": "object" },
+          "beats": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["beat_id", "speaker", "narration", "ipre_tags", "claim_ids"],
+              "properties": {
+                "beat_id": { "type": "string" },
+                "speaker": { "type": "string" },
+                "narration": { "type": "string", "minLength": 5 },
+                "ipre_tags": { "type": "array", "minItems": 1, "items": { "type": "string", "enum": ["I", "P", "R", "E"] } },
+                "claim_ids": { "type": "array", "items": { "type": "string" } },
+                "pause_before_sec": { "type": "number", "minimum": 0.0, "maximum": 2.5 },
+                "pause_after_sec": { "type": "number", "minimum": 0.0, "maximum": 2.5 }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "episode_slug": "ep01_pilot_short",
+  "parent_episode_slug": "ep01_pilot",
+  "format": "9:16_hook_short",
+  "title": "Why Leaving a 1-Click Free Trial Feels Like a Maze",
+  "target_wpm": 172,
+  "bridge_cta": "Tap the linked full episode for Mira's 3-Second Friction Audit inside The Clockwork Archive.",
+  "scenes": [
+    {
+      "scene_id": "SH01",
+      "act": "Hook",
+      "stp_loop_id": "SHORT_HOOK",
+      "stp_phase": "Hook",
+      "visual_mode": "character_performance",
+      "is_twist_point": false,
+      "pre_twist_silence_sec": 0.0,
+      "pacing_mode": "short",
+      "target_wpm": 172,
+      "music_stem": "curiosity_pulse",
+      "foley_cues": ["switch_click"],
+      "color_script_frame": 1,
+      "visual_direction": "9:16 vertical split: towering amber '1-CLICK' archway above, tiny padlocked brass 'EXIT' corridor below. Mira braces between them as Pip's receipt tape coils past the frame.",
+      "visual_payload": {
+        "plate_file": "plate_short_vertical.jpg",
+        "characters": ["mira", "pip"],
+        "emotions": {
+          "mira": "confused",
+          "pip": "surprised"
+        },
+        "active_prop": "ledger_notebook_and_receipt_spool",
+        "callout_label": "2 SECONDS IN. MAZE OUT."
+      },
+      "beats": [
+        {
+          "beat_id": "SB01",
+          "speaker": "narrator",
+          "narration": "One glowing button lets you in inside two seconds. Why does canceling that exact trial trap you inside a maze?",
+          "ipre_tags": ["I", "E"],
+          "claim_ids": [],
+          "pause_before_sec": 0.0,
+          "pause_after_sec": 0.15
+        }
+      ]
+    },
+    {
+      "scene_id": "SH02",
+      "act": "Act1",
+      "stp_loop_id": "SHORT_BODY",
+      "stp_phase": "Setup",
+      "visual_mode": "isometric_3d_diagram",
+      "is_twist_point": false,
+      "pre_twist_silence_sec": 0.0,
+      "pacing_mode": "short",
+      "target_wpm": 172,
+      "music_stem": "investigative_tension",
+      "foley_cues": ["stamp_impact"],
+      "color_script_frame": 7,
+      "visual_direction": "Vertical stacked isometric diagram flipping a glowing Nudge chute upside down into a concrete Roach Motel Sludge funnel.",
+      "visual_payload": {
+        "plate_file": "plate_short_vertical.jpg",
+        "diagram_title": "ROACH MOTEL SLUDGE ENGINE",
+        "mechanism_title": "Easy Entry vs Concrete Exit",
+        "host_char": "aldous",
+        "nodes": [
+          {"label": "1-CLICK ENTRY", "metric": "ZERO FRICTION", "role": "entry_hook", "claim_id": "CLM-09"},
+          {"label": "ROACH MOTEL (CLM-09)", "metric": "EXIT BLOCKED", "role": "obstruction", "claim_id": "CLM-09"},
+          {"label": "ENGINEERED SLUDGE", "metric": "CLM-07", "role": "time_tax", "claim_id": "CLM-07"}
+        ],
+        "causal_edges": [
+          {"from": "1-CLICK ENTRY", "to": "ROACH MOTEL (CLM-09)", "flow_label": "asymmetric drop"},
+          {"from": "ROACH MOTEL (CLM-09)", "to": "ENGINEERED SLUDGE", "flow_label": "exit friction"}
+        ]
+      },
+      "beats": [
+        {
+          "beat_id": "SB02",
+          "speaker": "narrator",
+          "narration": "UX researchers call this a Roach Motel—easy entry, concrete exit. Nobel economists call that deliberate friction sludge.",
+          "ipre_tags": ["I", "R"],
+          "claim_ids": ["CLM-07", "CLM-09"],
+          "pause_before_sec": 0.0,
+          "pause_after_sec": 0.15
+        }
+      ]
+    },
+    {
+      "scene_id": "SH03",
+      "act": "Act1",
+      "stp_loop_id": "SHORT_BODY",
+      "stp_phase": "Tension",
+      "visual_mode": "evidence_board_dossier",
+      "is_twist_point": false,
+      "pre_twist_silence_sec": 0.0,
+      "pacing_mode": "short",
+      "target_wpm": 172,
+      "music_stem": "investigative_tension",
+      "foley_cues": ["paper_slide"],
+      "color_script_frame": 8,
+      "visual_direction": "9:16 stacked red-string evidence cards pinning DellaVigna & Malmendier's gym study and Gray et al. taxonomy.",
+      "visual_payload": {
+        "plate_file": "plate_short_vertical.jpg",
+        "board_title": "VERIFIED SLUDGE EVIDENCE",
+        "cards": [
+          {
+            "claim_id": "CLM-06",
+            "headline": "7,752 Gym Members",
+            "stat": ">80% Overpaid",
+            "source": "DellaVigna & Malmendier"
+          },
+          {
+            "claim_id": "CLM-06",
+            "headline": "Post-Quit Delay",
+            "stat": "2.31 Months Lag",
+            "source": "AER 2006"
+          },
+          {
+            "claim_id": "CLM-10",
+            "headline": "11K Shopping Sites",
+            "stat": "140 Fake Timers",
+            "source": "Mathur et al. 2019"
+          }
+        ],
+        "causal_links": [
+          {"from": "CLM-06", "to": "CLM-10", "label": "From gym inertia to automated timers"}
+        ]
+      },
+      "beats": [
+        {
+          "beat_id": "SB03",
+          "speaker": "narrator",
+          "narration": "Across 7,752 gym members, over 80 percent overpaid—and waited 2.31 full months after quitting just to cancel.",
+          "ipre_tags": ["I", "R"],
+          "claim_ids": ["CLM-06"],
+          "pause_before_sec": 0.0,
+          "pause_after_sec": 0.15
+        }
+      ]
+    },
+    {
+      "scene_id": "SH04",
+      "act": "Act2",
+      "stp_loop_id": "SHORT_BODY",
+      "stp_phase": "Tension",
+      "visual_mode": "kinetic_typography_data",
+      "is_twist_point": false,
+      "pre_twist_silence_sec": 0.0,
+      "pacing_mode": "short",
+      "target_wpm": 172,
+      "music_stem": "curiosity_pulse",
+      "foley_cues": ["chalk_draw"],
+      "color_script_frame": 10,
+      "visual_direction": "Vertical kinetic bars snapping upward: 11.3% clean consent vs 25.8% mild dark patterns.",
+      "visual_payload": {
+        "plate_file": "plate_short_vertical.jpg",
+        "headline": "MILD TRAPS DOUBLE CONSENT (CLM-12)",
+        "callout_counter": "2.28x MILD LIFT (CLM-12)",
+        "subtitle_safe": true,
+        "bars": [
+          {"label": "Clean Choice Control", "value": 11.3, "display": "11.3%"},
+          {"label": "Mild Dark Patterns", "value": 25.8, "display": "25.8%"}
+        ]
+      },
+      "beats": [
+        {
+          "beat_id": "SB04",
+          "speaker": "narrator",
+          "narration": "Controlled trials proved mild pre-checked tricks doubled unwanted sign-ups from 11.3 percent to 25.8 percent—without triggering anger.",
+          "ipre_tags": ["I", "R"],
+          "claim_ids": ["CLM-12"],
+          "pause_before_sec": 0.0,
+          "pause_after_sec": 0.15
+        }
+      ]
+    },
+    {
+      "scene_id": "SH05",
+      "act": "Act2",
+      "stp_loop_id": "SHORT_BODY",
+      "stp_phase": "MiniPayoff",
+      "visual_mode": "animated_map_trajectory",
+      "is_twist_point": false,
+      "pre_twist_silence_sec": 0.0,
+      "pacing_mode": "short",
+      "target_wpm": 172,
+      "music_stem": "investigative_tension",
+      "foley_cues": ["map_ping"],
+      "color_script_frame": 11,
+      "visual_direction": "Cartographic radar arc linking 11K shopping site crawl (140 resetting timers) and 680 UK cookie banners (+23pt lift).",
+      "visual_payload": {
+        "plate_file": "plate_short_vertical.jpg",
+        "map_title": "DARK PATTERNS AT SCALE",
+        "points": [
+          {"name": "11K SITES", "x": 0.28, "y": 0.44, "value": "140 Timers", "claim_id": "CLM-10"},
+          {"name": "UK TOP 10K", "x": 0.72, "y": 0.36, "value": "+23pt Lift", "claim_id": "CLM-11"}
+        ],
+        "trajectory_arcs": [
+          {"from": "11K SITES", "to": "UK TOP 10K", "flow_label": "Fake urgency + buried reject"}
+        ]
+      },
+      "beats": [
+        {
+          "beat_id": "SB05",
+          "speaker": "narrator",
+          "narration": "Crawlers caught 140 countdown clocks resetting past zero—and buried Reject buttons lifting consent up to 23 percentage points.",
+          "ipre_tags": ["I", "E"],
+          "claim_ids": ["CLM-10", "CLM-11"],
+          "pause_before_sec": 0.0,
+          "pause_after_sec": 0.25
+        }
+      ]
+    },
+    {
+      "scene_id": "SH06",
+      "act": "Act2",
+      "stp_loop_id": "SHORT_TWIST",
+      "stp_phase": "Twist",
+      "visual_mode": "character_performance",
+      "is_twist_point": true,
+      "pre_twist_silence_sec": 0.5,
+      "pacing_mode": "short",
+      "target_wpm": 172,
+      "music_stem": "climactic_bloom",
+      "foley_cues": ["switch_click"],
+      "color_script_frame": 13,
+      "visual_direction": "High-contrast 9:16 duel: Archon extending glass contract overhead while Mira cracks it with her amber ledger.",
+      "visual_payload": {
+        "plate_file": "plate_short_vertical.jpg",
+        "characters": ["mira", "archon"],
+        "emotions": {
+          "mira": "angry",
+          "archon": "neutral"
+        },
+        "active_prop": "amber_ledger_vs_glass_contract",
+        "callout_label": "BANDWIDTH TAX EXPOSED"
+      },
+      "beats": [
+        {
+          "beat_id": "SB06",
+          "speaker": "mira",
+          "narration": "You aren't forgetful. Interfaces bleed your mental battery flat until tapping Stay feels easier than fighting out.",
+          "ipre_tags": ["P", "E"],
+          "claim_ids": ["CLM-08", "CLM-13"],
+          "pause_before_sec": 0.0,
+          "pause_after_sec": 0.2
+        }
+      ]
+    },
+    {
+      "scene_id": "SH07",
+      "act": "Act3",
+      "stp_loop_id": "SHORT_BRIDGE",
+      "stp_phase": "Bridge",
+      "visual_mode": "atmospheric_title_card",
+      "is_twist_point": false,
+      "pre_twist_silence_sec": 0.0,
+      "pacing_mode": "short",
+      "target_wpm": 172,
+      "music_stem": "curiosity_pulse",
+      "foley_cues": ["stamp_impact"],
+      "color_script_frame": 17,
+      "visual_direction": "Dawn gold chapter frame pointing downward toward linked long-form pilot video inside the Clockwork Archive.",
+      "visual_payload": {
+        "plate_file": "plate_short_vertical.jpg",
+        "chapter_number": "FULL EP",
+        "act_cue": "0:50 • WATCH FULL PILOT",
+        "chapter_tag": "FULL INVESTIGATION BELOW",
+        "card_title": "THE 3-SECOND FRICTION AUDIT",
+        "card_subtitle": "Watch: Why 1-Click Signups Become Endless Exit Mazes"
+      },
+      "beats": [
+        {
+          "beat_id": "SB07",
+          "speaker": "narrator",
+          "narration": "There's a three-second check that snaps that lock open. Watch the full Clockwork Archive breakdown linked right below.",
+          "ipre_tags": ["P", "E"],
+          "claim_ids": [],
+          "pause_before_sec": 0.0,
+          "pause_after_sec": 0.3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "language_code": "pt",
+  "language_name": "Portuguese",
+  "localized_title": "Por que assinaturas de 1 clique viram labirintos",
+  "localized_description": "Um botão brilhante de «Teste grátis em 1 clique» deixa você entrar em dois segundos. Mas na hora de cancelar, surgem labirintos escondidos, botões de culpa e ofertas sem fim.\n\nNeste episódio piloto de O Arquivo Mecânico e o Motor de Decisões, investigamos como os padrões (defaults) criados originalmente para salvar vidas e aposentadorias foram invertidos em «lodo» (sludge) comercial: atrito assimétrico desenhado para drenar sua largura de banda cognitiva até clicar em «Continuar» parecer mais fácil do que sair.\n\nO que você vai descobrir:\n- Como o viés de status quo e o efeito dotação moldam nossas escolhas (CLM-01, CLM-02)\n- Por que inverter uma única chave padrão elevou planos 401(k) e doação de órgãos (CLM-03, CLM-04, CLM-05)\n- A virada de «nudge» para «sludge» cunhada pelo Nobel Richard Thaler e comprovada em 7.752 alunos de academia (CLM-06, CLM-07, CLM-08)\n- O que varreduras em 11.000 sites de compras, 680 banners de cookies e testes com mais de 5.000 adultos provaram (CLM-09 a CLM-12)\n- Por que leis como o DSA Art. 25, FTC, CMA e OCDE ainda enfrentam padrões cinzentos e sobrecarga cognitiva (CLM-13 a CLM-18)\n- A Auditoria de Atrito em 3 Segundos da Mira para identificar armadilhas antes de clicar.\n\nFontes primárias verificadas (Dossiê Claim-Graph CLM-01–CLM-18): Samuelson & Zeckhauser (1988), Kahneman, Knetsch & Thaler (1991), Madrian & Shea (2001), Johnson & Goldstein (2003), Chetty et al. (2014), DellaVigna & Malmendier (2006), Thaler (2018), Sunstein (2022), Gray et al. (2018), Mathur et al. (2019), Nouwens et al. (2020), Luguri & Strahilevitz (2021), Iyengar & Lepper (2000), FTC (2022/2024), UK CMA (2022), OCDE (2022), EU DSA Art. 25.\n\nNota editorial: O Arquivo Mecânico e seus personagens são alegorias animadas em 2.5D; todas as métricas empíricas seguem estudos revisados por pares e registros públicos oficiais.\n\nCapítulos:\n00:00 Uma entrada de 1 clique, uma saída com cadeado\n00:36 O poder oculto das chaves padrão\n02:59 Virada 1: Quando o «nudge» vira «sludge» comercial\n05:12 O paradoxo dos padrões leves e as leis globais\n07:01 Virada 2: Sobrecarga de escolhas e o imposto cognitivo\n08:30 Auditoria de Atrito em 3 Segundos\n09:00 Como parar de culpar a sua força de vontade\n09:26 Próximo arquivo: Por que cada assento do avião tem um preço",
+  "localized_tags": [
+    "padroes sombrios",
+    "cancelar assinatura",
+    "economia comportamental",
+    "teste gratis",
+    "design manipulativo",
+    "sludge",
+    "vies de status quo",
+    "direitos do consumidor",
+    "psicologia do consumo",
+    "arquivo mecanico"
+  ],
+  "dub_tier": "Tier-1 Human-Directed MLA + Localized On-Screen Cards",
+  "srt_file": "episodes/ep01_pilot/localization/pt/subtitles_pt.srt",
+  "vtt_file": "episodes/ep01_pilot/localization/pt/subtitles_pt.vtt"
+}

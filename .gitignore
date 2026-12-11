@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.wav
+*.mp3
+*.ogg
+*.onnx
+*.onnx.json
+episodes/**/output/*.mp4
+episodes/**/audio_beats/
+episodes/**/tmp/
+.DS_Store
+*.log

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "YouTubeUploadManifest",
+  "type": "object",
+  "required": [
+    "episode_slug",
+    "primary_title",
+    "ab_test_titles",
+    "thumbnails",
+    "description_en",
+    "chapters",
+    "tags",
+    "audio_lufs",
+    "master_video",
+    "short_video",
+    "subtitles",
+    "tier1_localizations"
+  ],
+  "properties": {
+    "episode_slug": { "type": "string" },
+    "primary_title": { "type": "string" },
+    "ab_test_titles": { "type": "array", "minItems": 3 },
+    "thumbnails": { "type": "array", "minItems": 3 },
+    "description_en": { "type": "string" },
+    "chapters": { "type": "array", "minItems": 5 },
+    "tags": { "type": "array", "minItems": 8 },
+    "audio_lufs": { "type": "number", "minimum": -14.8, "maximum": -13.2 },
+    "master_video": { "type": "object" },
+    "short_video": { "type": "object" },
+    "subtitles": { "type": "object" },
+    "tier1_localizations": { "type": "object" }
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "episode_slug": "ep01_pilot",
+  "frames": [
+    {
+      "frame_index": 1,
+      "beat_label": "1-Click Gate",
+      "dominant_hex": "#0E1726",
+      "secondary_hex": "#1D3557",
+      "accent_hex": "#38BDF8",
+      "temperature_k": 6600,
+      "saturation_scale": 1.02,
+      "emotional_intent": "Cool clinical indigo contrasting glowing amber 1-Click entry and padlocked exit—instant threshold intrigue and thumbnail proof."
+    },
+    {
+      "frame_index": 2,
+      "beat_label": "Hidden Gears",
+      "dominant_hex": "#0F192B",
+      "secondary_hex": "#1E3A5F",
+      "accent_hex": "#38BDF8",
+      "temperature_k": 6400,
+      "saturation_scale": 1.0,
+      "emotional_intent": "Deepening blueprint mystery as Mira questions why leaving takes climbing a locked vault and the nine-minute payoff promise locks in."
+    },
+    {
+      "frame_index": 3,
+      "beat_label": "Act I Roadmap",
+      "dominant_hex": "#111D30",
+      "secondary_hex": "#223E66",
+      "accent_hex": "#38BDF8",
+      "temperature_k": 6200,
+      "saturation_scale": 0.96,
+      "emotional_intent": "Crisp analytical slate and sky-cyan roadmap pins illuminating three narrative pillars before plunging into Act 1."
+    },
+    {
+      "frame_index": 4,
+      "beat_label": "Tilted Floor",
+      "dominant_hex": "#1E1B18",
+      "secondary_hex": "#4A3728",
+      "accent_hex": "#F59E0B",
+      "temperature_k": 3300,
+      "saturation_scale": 1.04,
+      "emotional_intent": "Warm tungsten mahogany study grounding Pip's impulsive free-trial tap and human status quo vulnerability."
+    },
+    {
+      "frame_index": 5,
+      "beat_label": "401(k) Rescue",
+      "dominant_hex": "#1D1B1A",
+      "secondary_hex": "#463529",
+      "accent_hex": "#F59E0B",
+      "temperature_k": 3500,
+      "saturation_scale": 1.08,
+      "emotional_intent": "Warm amber analytical optimism showing how benevolent opt-out defaults helped ordinary employees save for retirement."
+    },
+    {
+      "frame_index": 6,
+      "beat_label": "Organ Map",
+      "dominant_hex": "#1B1C1E",
+      "secondary_hex": "#3D3229",
+      "accent_hex": "#F59E0B",
+      "temperature_k": 3800,
+      "saturation_scale": 1.0,
+      "emotional_intent": "Amber warmth gently cooling toward slate as Aldous reveals lifesaving defaults and warns what happens when the switch flips backward."
+    },
+    {
+      "frame_index": 7,
+      "beat_label": "Twist 1 Sludge",
+      "dominant_hex": "#141821",
+      "secondary_hex": "#232A36",
+      "accent_hex": "#F97316",
+      "temperature_k": 5100,
+      "saturation_scale": 0.62,
+      "emotional_intent": "Abrupt saturation drop following 1.5s pre-twist silence, isolating coral-orange warning vectors on gym auto-renewal losses."
+    },
+    {
+      "frame_index": 8,
+      "beat_label": "Roach Board",
+      "dominant_hex": "#151820",
+      "secondary_hex": "#262B35",
+      "accent_hex": "#F97316",
+      "temperature_k": 4800,
+      "saturation_scale": 0.68,
+      "emotional_intent": "Austere archival slate framing pinned Claim-Graph evidence across 11K shopping websites and 680 UK cookie consent pop-ups."
+    },
+    {
+      "frame_index": 9,
+      "beat_label": "Archon Path",
+      "dominant_hex": "#14161F",
+      "secondary_hex": "#242834",
+      "accent_hex": "#F97316",
+      "temperature_k": 4700,
+      "saturation_scale": 0.72,
+      "emotional_intent": "Cold desaturated maze tension as Archon towers over tangled Pip, defending hidden friction as the path of least effort."
+    },
+    {
+      "frame_index": 10,
+      "beat_label": "Mild Traps",
+      "dominant_hex": "#13151D",
+      "secondary_hex": "#26282E",
+      "accent_hex": "#DC2626",
+      "temperature_k": 4800,
+      "saturation_scale": 0.64,
+      "emotional_intent": "Compressed charcoal gloom isolating crimson data bars showing how quiet mild tricks double unwanted acceptance without outrage."
+    },
+    {
+      "frame_index": 11,
+      "beat_label": "Law Vacatur",
+      "dominant_hex": "#12141B",
+      "secondary_hex": "#27272A",
+      "accent_hex": "#DC2626",
+      "temperature_k": 4600,
+      "saturation_scale": 0.56,
+      "emotional_intent": "Institutional red-tape claustrophobia tracing global regulatory rules colliding with the 2025 Click-to-Cancel procedural vacatur."
+    },
+    {
+      "frame_index": 12,
+      "beat_label": "Twist 2 Drain",
+      "dominant_hex": "#12141B",
+      "secondary_hex": "#27272A",
+      "accent_hex": "#DC2626",
+      "temperature_k": 4400,
+      "saturation_scale": 0.48,
+      "emotional_intent": "Minimum saturation abyss after 1.5s total silence; isolated crimson vector exposes how decision overload drains executive bandwidth."
+    },
+    {
+      "frame_index": 13,
+      "beat_label": "Archon v Mira",
+      "dominant_hex": "#11132A",
+      "secondary_hex": "#2A2442",
+      "accent_hex": "#FBBF24",
+      "temperature_k": 3900,
+      "saturation_scale": 1.14,
+      "emotional_intent": "High-contrast nocturnal indigo colliding with molten gold chiaroscuro as Mira confronts Archon and exposes harvested fatigue."
+    },
+    {
+      "frame_index": 14,
+      "beat_label": "Glass Cracks",
+      "dominant_hex": "#121530",
+      "secondary_hex": "#2E2647",
+      "accent_hex": "#FBBF24",
+      "temperature_k": 4300,
+      "saturation_scale": 1.2,
+      "emotional_intent": "Sharp molten-gold chiaroscuro flash as Mira fractures Archon's glass contract by translating the system before clicking."
+    },
+    {
+      "frame_index": 15,
+      "beat_label": "Act III X-Ray",
+      "dominant_hex": "#131733",
+      "secondary_hex": "#31294D",
+      "accent_hex": "#FBBF24",
+      "temperature_k": 5200,
+      "saturation_scale": 1.12,
+      "emotional_intent": "Luminous molten-gold rule slicing across deep indigo vault shadows to open Act 3 structural x-ray empowerment."
+    },
+    {
+      "frame_index": 16,
+      "beat_label": "3-Sec Audit",
+      "dominant_hex": "#162436",
+      "secondary_hex": "#334155",
+      "accent_hex": "#14B8A6",
+      "temperature_k": 5400,
+      "saturation_scale": 1.08,
+      "emotional_intent": "Expanded dawn-slate clarity accented with crisp turquoise illuminating Mira's three pre-click friction diagnostic checks."
+    },
+    {
+      "frame_index": 17,
+      "beat_label": "Payoff Dawn",
+      "dominant_hex": "#1B2A3D",
+      "secondary_hex": "#3B4C63",
+      "accent_hex": "#F59E0B",
+      "temperature_k": 5200,
+      "saturation_scale": 1.12,
+      "emotional_intent": "Warm morning sunlight and gold empowerment as the exit gate opens effortlessly beside Mira and an approving Aldous."
+    },
+    {
+      "frame_index": 18,
+      "beat_label": "Ep 2 Bridge",
+      "dominant_hex": "#162436",
+      "secondary_hex": "#334155",
+      "accent_hex": "#14B8A6",
+      "temperature_k": 5800,
+      "saturation_scale": 1.1,
+      "emotional_intent": "Clean analytical dawn slate with crisp teal curiosity spark pivoting directly into Episode 2's airline pricing mystery."
+    }
+  ]
+}
