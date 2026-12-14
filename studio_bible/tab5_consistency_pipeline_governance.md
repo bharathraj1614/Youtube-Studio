@@ -1,61 +1,63 @@
-# Tab 5: Cross-Episode Consistency & Hybrid Pipeline Governance
+# Tab 5: Cross-Episode Consistency & Hybrid 3D Pipeline Governance
 
-To preserve character fidelity, visual continuity, and regulatory compliance across **100+ episodes**, **The Clockwork Archive & Decision Engine** enforces the **Four-Layer Identity Storage Protocol** backed by `studio_bible/asset_locks.json`.
+To guarantee character likeness, unified lighting, and regulatory compliance across **100+ episodes**, **The Clockwork Archive & Decision Engine** enforces the **Four-Layer Identity Storage Protocol** anchored in `studio_bible/asset_locks.json`.
 
 ---
 
 ## 1. The Four-Layer Identity Storage Protocol
 
-1. **Layer 1 — Locked Text Spec & Zero-Drift Style Bible (6 Exact Tokens):**
+1. **Layer 1 — Locked Style Bible Tokens (6 Exact Tokens, Zero Drift):**
    - Canonical tokens locked verbatim in `asset_locks.json`:
-     1. `tactile-2.5d`
-     2. `editorial-cinema`
-     3. `charcoal-espresso-contour`
-     4. `cold-press-paper`
-     5. `on-twos-animation`
-     6. `halftone-cel-shadow`
-   - **Zero Synonym Drift:** Prompt engineers and directors must never swap `"charcoal-espresso-contour"` for `"black ink"` or `"halftone-cel-shadow"` for `"smooth gradient shading"`.
+     1. `stylized-3d-tactile-cinema`
+     2. `unified-3d-lighting`
+     3. `iconic-anthropomorphic-cast`
+     4. `charcoal-espresso-contour`
+     5. `50mm-rack-focus-depth`
+     6. `cold-press-paper-grade`
+   - **Zero Style Break Rule:** Every cast scene MUST be generated conditioned on `studio_bible/assets/char_ref_<id>.jpg` so fur, tailored suits, perspective, and contact shadows lock cleanly inside the 3D scene. Pasting flat 2D vectors over painterly backgrounds is **strictly forbidden**.
 
-2. **Layer 2 — Separated Character Ground Truth Pack vs. Environment Style Boards + Anchor Keyframes:**
-   - **Character Ground Truth Pack (`studio_bible/assets/`):** Vector turnarounds (`cast_lineup_turnarounds.png`), pure silhouette & grayscale proof (`pure_black_silhouette_grayscale_proof.png`), 6-state expression matrix (`expression_matrix_6states.png`), and plushie/badge gate (`plushie_shelf_gate_proof.png`).
-   - **Environment Style Boards (`episodes/<ep_slug>/assets/plates/`):** Architectural background plates rendered strictly **without characters** and overscanned `1.14x` for smooth `24 FPS` parallax drift behind foreground vector rigs.
+2. **Layer 2 — Master Character Reference Vault & 50mm Rack-Focus World Plates:**
+   - **Master Character Reference Sheets (`studio_bible/assets/`):** Studio portraits (`char_ref_reynard.jpg`, `char_ref_aldous.jpg`, `char_ref_pip.jpg`, `char_ref_aurelius.jpg`) paired with `cast_lineup_turnarounds.png`, `pure_black_silhouette_grayscale_proof.png`, `expression_matrix_6states.png`, and `plushie_shelf_gate_proof.png`.
+   - **Mode 1 Multi-Pose 3D Stills & Mode 2–6 Rack-Focus Bokeh Sets (`episodes/<ep_slug>/assets/plates/`):** Beat-level multi-pose stills (`sc01_pose_a/b/c`, `sc03_pose_a/b/c`, `sc08_pose_a/b`, `sc13_pose_a/b`, `sc16_pose_a/b/c`) paired with defocused 50mm set bokeh (`plate_3d_*.jpg`) for diagrams, maps, evidence cards, and title cards.
 
-3. **Layer 3 — Hard Identity Lock via Human-Authored Programmatic Vector Rigs:**
-   - Characters never hallucinate limb counts, proportions, or asymmetric pins across frames because `studio_engine/production/rig_2d_on_twos.py` deterministically draws every pose on twos (`12 FPS`, `pose_step = frame_idx // 2`) using `CHARCOAL_CONTOUR_HEX = "#231F20"` and `DEFAULT_CAST_PROFILES`.
+3. **Layer 3 — Hard Identity & Asymmetric Anchor Audits (`studio_bible_validator.py` + `compositor_25d.py`):**
+   - Visual modes use `_draw_3d_host_medallion` (circular brass-framed 3D portrait medallion in Mode 2 diagrams) rather than flat stick figures.
+   - `8-frame` cross-dissolves + `24 FPS` continuous parallax pan (`1.14x` overscan) keep beat transitions smooth while preserving character costume/species lock.
 
 4. **Layer 4 — Sequential Version Locks (`character vX -> location vX -> wardrobe vX -> voice vX`):**
-   - Every episode declares its explicit four-stage dependency chain inside `asset_locks.json -> episode_locks`:
-     - **`ep01_pilot`:** `character v1 -> location v1 -> wardrobe v1 -> voice v1`
-     - **`ep02_dynamic_pricing` (Reserved Template):** `character v1 -> location v2 -> wardrobe v1 -> voice v1`
-   - Changing any wardrobe prop or voice profile increments the downstream version token and triggers a mandatory `studio_bible_validator.py` + turnaround visual re-proof before rendering.
+   - Declared explicitly inside `asset_locks.json -> episode_locks`:
+     - **`ep01_pilot`:** `character v2 -> location v2 -> wardrobe v2 -> voice v2`
+     - **`ep02_dynamic_pricing`:** `character v2 -> location v3 -> wardrobe v2 -> voice v2`
+   - Any cast redesign increments versions sequentially and triggers full `studio_bible_validator.py` + sheet visual audits.
 
 ---
 
 ## 2. 7-Axis Character Stress-Test Matrix
 
-All 4 cast members (`mira`, `aldous`, `pip`, `archon`) must pass every axis prior to locking `stress_test_7axis_passed: true`:
+All 4 iconic Stylized-3D cast leads (`reynard`, `aldous`, `pip`, `aurelius`) pass every axis:
 
-| Axis | Stress Condition Verified | `mira` | `aldous` | `pip` | `archon` |
+| Axis | Stress Condition Verified | `reynard` (Fox) | `aldous` (Owl) | `pip` (Otter) | `aurelius` (White Lion) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1. Perspective & Scale** | Holds proportions from `0.62x` diagram-corner host to `1.35x` hero close-up | PASS (`0.96x`) | PASS (`1.05x`) | PASS (`0.84x`) | PASS (`1.15x`) |
-| **2. `160x90` Silhouette Compression** | Instant identification via `#231F20` outline alone at mobile thumbnail size | PASS (bob + trapezoid) | PASS (square vest + spectacles) | PASS (cowlick + trailing scarf) | PASS (tall diamond cowl + cloak) |
-| **3. 6-State Emotion Extremes** | Distinct brows, eyes & jaw geometry across `happy`, `sad`, `angry`, `surprised`, `confused`, `neutral` | PASS | PASS | PASS | PASS |
-| **4. Color Temperature Shifts (`2800K–6800K`)** | Skin/garment hue polarity stays clear across Act 1 cool blue & Act 2 warm/desaturated grades | PASS | PASS | PASS | PASS |
-| **5. Two-Character Staging** | Zero limb/caption clipping at `±0.23w` 16:9 and `±0.25w` 9:16 spacing above bottom `18%` safe zone | PASS | PASS | PASS | PASS |
-| **6. 5-Angle Asymmetric Anchor Survival** | Left hoop/pin (`mira`), left `#38BDF8` spectacle (`aldous`), left coral scarf (`pip`), right `#DC2626` dial (`archon`) remain consistent across turnarounds | PASS | PASS | PASS | PASS |
-| **7. On-Twos Lip-Sync & Prop Grip** | `12 FPS` pose stepping + `24 FPS` RMS mouth visemes (`0..1`) + stable right-hand prop mount | PASS (`ledger_notebook`) | PASS (`brass_chronometer`) | PASS (`receipt_spool`) | PASS (`glass_contract`) |
+| **1. Scale & Hierarchy** | Clear height polarity from compact `0.84x` Otter to towering `1.18x` Lion | PASS (`0.96x`) | PASS (`1.05x`) | PASS (`0.84x`) | PASS (`1.18x`) |
+| **2. `160x90` Silhouette Check** | Instant species + prop recognition at mobile thumbnail size (`thumb_A/B/C.png`) | PASS (fox ears + notebook) | PASS (tufted owl + spectacles) | PASS (round cheeks + scarf) | PASS (white lion mane + suit) |
+| **3. 6-State Expression Range** | Reads vividly across Curiosity, Coffee Warmth, Shock, Precision, Smugness & Determination | PASS | PASS | PASS | PASS |
+| **4. Color Temp Range (`3200K–6800K`)** | Warm fur tones hold cleanly across golden morning terrace, banker-lamp study, & cold steel vault | PASS | PASS | PASS | PASS |
+| **5. Multi-Character Contact Lighting** | Realistic floor shadows, rim-light bounce & desk occlusion between speaking characters | PASS | PASS | PASS | PASS |
+| **6. Asymmetric Early-Warning Anchors** | Left ear notch + watch pin (`reynard`), left `#38BDF8` lens (`aldous`), left coral scarf (`pip`), right `#DC2626` monocle (`aurelius`) | PASS | PASS | PASS | PASS |
+| **7. Distinct Neural Voice Signature** | Clear conversational vocal distinction across `en-US` profiles without impersonation | PASS (`EricNeural`) | PASS (`ChristopherNeural`) | PASS (`GuyNeural`) | PASS (`BrianNeural`) |
 
 ---
 
-## 3. Studio Rejection Log (Discarded Drafts & Guardrails)
+## 3. Studio Rejection Log (v0.1 through v2.0 Quality Gates)
 
 | Draft ID | Target Asset | Rejected Design / Parameter | Failure Mode Caught | Permanent Studio Rule Enforced |
 | :--- | :--- | :--- | :--- | :--- |
-| **`REJ-001`** | Global Contour Linework (`v0.1`) | Pure digital black `#000000` outer strokes & cast shadows | Looked flat, harsh, and synthetic on `1080p` TV panels; lacked cold-press editorial warmth | Locked `CHARCOAL_CONTOUR_HEX = "#231F20"` across rigs, diagrams, thumbnails, and validator gate |
-| **`REJ-002`** | `aldous` Eyewear Draft (`v0.2`) | Identical symmetric `#231F20` round glasses on both eyes | Failed Asymmetric Early-Warning Test; horizontal flips went unnoticed in early storyboards | Locked asymmetric `#38BDF8` notched left brass rim (`idx_e == 0`) vs right `#231F20` rim |
-| **`REJ-003`** | Scene Background Plates (`v0.3`) | Raster AI plates containing baked-in background characters | Caused double-exposure artifacts behind `12 FPS` vector rigs and broke `0.72` luminance separation | Enforced Layer 2 strict separation: plates are character-free environments only |
-| **`REJ-004`** | `pip` Silhouette Draft (`v0.4`) | Centered scarf + flat combed hair | Collapsed into generic short-coat silhouette against `mira` at `160x90` | Added double hair cowlick spikes + trailing left-shoulder `#F97316` coral scarf |
-| **`REJ-005`** | `archon` Palette Draft (`v0.5`) | Saturated bright crimson cloak across full torso (`#DC2626`) | Overpowered 60/30/10 frame hierarchy and clashed with Mode 4 evidence pin strings | Restricted cloak to deep obsidian violet `#1E1B2E` (`#12101D` shadow), reserving `#DC2626` strictly for the `right_glowing_ocular_dial` |
+| **`REJ-001`** | Global Contours (`v0.1`) | `#000000` pure black outlines | Harsh synthetic contrast on TV screens | Locked `#231F20` charcoal-espresso (`CHARCOAL_CONTOUR_HEX`) |
+| **`REJ-002`** | `aldous` Glasses (`v0.2`) | Symmetric dark spectacles | Undetected horizontal frame flips | Locked `#38BDF8` left lens rim (`notched_left_brass_spectacle`) |
+| **`REJ-003`** | Double Silhouettes (`v0.3`) | Unlinked raster characters over vector passes | Double-contour collision artifacts | Unified reference-conditioned 3D scene pass |
+| **`REJ-004`** | `pip` Silhouette (`v0.4`) | Generic tan coat without neck scarf | Merged silhouette at small sizes | Added chunky ribbed `#F97316` left coral wool scarf |
+| **`REJ-005`** | Antagonist Suit (`v0.5`) | Solid crimson cloak overpowering set light | Broke `60/30/10` balance | Locked cream-ivory double-breasted suit + `#DC2626` right monocle |
+| **`REJ-006`** | **`v1.0` Flat 2D Vector Overlays (`SC03` Screenshot Feedback)** | **Flat geometric PyCairo shapes pasted over `plate_archivist_study.jpg`** | **Looked unblended, lifeless, and cheaply pasted over detailed 3D architecture; lacked relatable emotional gravity** | **Replaced completely with Stylized-3D Fox/Owl/Otter/White-Lion reference-conditioned scene stills at `1.0x` natural light, 50mm rack-focus mode backgrounds, circular 3D host medallions, and zero `draw_character_pose` overlays** |
 
 ---
 
@@ -65,15 +67,8 @@ Compliant with **YouTube July 2026 Inauthentic Content Policy**, **May 27, 2026 
 
 | Speaker ID | Assigned Voice Profile (`tts_engine.py`) | Pacing Map & Calibration | Real-Person Likeness? | Authority Impersonation? | Consent & Licensing Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **`narrator`** | `en-US-AndrewMultilingualNeural` | `standard` (`+2%`), `decelerated` (`-9%`) on twists, `short` (`+12%`) | No (synthetic stock neural profile) | **No** (editorial host, cites primary Claim-Graph sources) | Verified commercial neural TTS license; `impersonates_real_expert: false` |
-| **`mira`** | `en-US-AriaNeural` | Expressive inquiry (`+2%` / `-9%`) | No | **No** (fictionalized `relatable_proxy`) | Consent/assignment logged in `asset_locks.json` (`consent_documented: true`) |
-| **`aldous`** | `en-US-ChristopherNeural` | Measured archival cadence (`-9%` to `+2%`) | No | **No** (fictional archivist citing public papers) | Consent/assignment logged in `asset_locks.json` (`consent_documented: true`) |
-| **`pip`** | `en-US-GuyNeural` | Crisp kinetic delivery (`+2%` to `+6%`) | No | **No** (fictional `chaotic_catalyst`) | Consent/assignment logged in `asset_locks.json` (`consent_documented: true`) |
-| **`archon`** | `en-US-BrianNeural` | Cool deliberate cadence (`-9%` to `+2%`) | No | **No** (fictional `systemic_antagonist`) | Consent/assignment logged in `asset_locks.json` (`consent_documented: true`) |
-
----
-
-## 5. Audio Mastering & Localization Governance
-
-- **Audio Mixing Chain (`audio_mastering.py`):** Sculpted VO (`highpass=80Hz`, `-3.0 dB` cut at `280Hz`, `+2.5 dB` presence boost at `3.2kHz`, `2.8:1` compression) -> smooth `0.25s` vocal ducking over 4 ownable modular stems (`curiosity_pulse`, `investigative_tension`, `intimate_piano`, `climactic_bloom`) -> `-25 LUFS` room tone + stereo Foley + `0.40s` J-cuts + `1.0–2.0s` total pre-twist silence -> two-pass `loudnorm` to **`-14.0 LUFS` integrated (`<= -1.0 dBTP`)**.
-- **Global Localization Lock:** Every episode exports `subtitles/en.srt`, `subtitles/en.vtt`, and 8 Tier-1 language tracks (`es`, `pt`, `de`, `fr`, `ja`, `ko`, `hi`, `ar`) audited by `package_qa_validator.py`.
+| **`narrator`** | `en-US-AndrewMultilingualNeural` | `standard` (`+2%`), `decelerated` (`-9%`), `short` (`+12%`) | No (stock neural profile) | **No** (editorial guide citing Claim-Graph IDs) | Documented & `impersonates_real_expert: false` |
+| **`reynard`** | `en-US-EricNeural` | Warm, conversational relatability (`+2%` / `-9%`) | No | **No** (fictional Red Fox investigator) | Logged in `asset_locks.json` (`consent_documented: true`) |
+| **`aldous`** | `en-US-ChristopherNeural` | Measured archival precision (`-9%` to `+2%`) | No | **No** (fictional Owl archivist) | Logged in `asset_locks.json` (`consent_documented: true`) |
+| **`pip`** | `en-US-GuyNeural` | Crisp energetic delivery (`+2%` to `+6%`) | No | **No** (fictional River Otter catalyst) | Logged in `asset_locks.json` (`consent_documented: true`) |
+| **`aurelius`** | `en-US-BrianNeural` | Smooth charismatic authority (`-9%` to `+2%`) | No | **No** (fictional Ivory White Lion mogul) | Logged in `asset_locks.json` (`consent_documented: true`) |

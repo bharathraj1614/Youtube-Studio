@@ -21,7 +21,7 @@
       "03_Subtitles_And_Localization": "1Ml_74XxYWtS_FuOPZDfElB0aL_EBzVWm",
       "04_Scripts_Dossier_And_Manifest": "1PDEs6CAyQURMuKn-Rs7WlbfS9fxF-6eY"
     },
-    "uploaded_count": 42,
+    "uploaded_count": 43,
     "files": [
       {
         "name": "ep01_master_16x9.mp4",
@@ -54,6 +54,10 @@
       {
         "name": "color_script_18frames.png",
         "id": "1fNa3QJxqz938Ipu5voDvT1uohv0l69pt"
+      },
+      {
+        "name": "cast_lineup_turnarounds.png",
+        "id": "1eAguhbV3T_nyt5eYEQgx6kXevSthfuzX"
       },
       {
         "name": "en.srt",

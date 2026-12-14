@@ -63,9 +63,9 @@ Always pass `Model: "inherit"` and `Workspace: "inherit"` when calling `invoke_s
    ```
    If either validator fails, return exact diagnostics to `retention-scriptwriter` or `epistemic-policy-auditor` to fix before visual production begins.
 
-### Wave 4 — Tactile 2.5D Editorial Plates, Color Script & Thumbnails (Coordinator + Visual Director)
-1. Generate scene & thumbnail hero plates (`generate_image`, `AspectRatio: "16:9"`, plus `"9:16"` for Short) into `episodes/<ep_slug>/assets/plates/`.
-2. Invoke `visual-color-director` to create `episodes/<ep_slug>/color_script_18frames.json`, render `color_script_18frames.png`, wire scene visual payloads, and composite A/B/C Test & Compare thumbnails + `glance_test_sheet.png`.
+### Wave 4 — Unified Stylized-3D Character Plates, Color Script & Thumbnails (Coordinator + Visual Director)
+1. Lock 4 Master Stylized-3D Character References (`char_ref_*.jpg`) and generate reference-conditioned multi-pose scene plates (`ImagePaths=[char_ref_...]`) + matching Stylized-3D environment sets & thumbnail hero plates (`generate_image`, `AspectRatio: "16:9"`, plus `"9:16"` for Short) into `episodes/<ep_slug>/assets/plates/`.
+2. Invoke `visual-color-director` to create `episodes/<ep_slug>/color_script_18frames.json`, render `color_script_18frames.png`, wire per-beat multi-pose `plate_file` & 6-mode visual payloads, and composite A/B/C Test & Compare thumbnails + `glance_test_sheet.png`.
 
 ### Wave 5 — Cinema Audio Mastering, 2.5D Rendering & Tier-1 Localization (Producer)
 1. Invoke `cinema-av-producer` to execute:

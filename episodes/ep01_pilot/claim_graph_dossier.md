@@ -1,7 +1,7 @@
 # Public Source Pack & 2026 Policy Audit — Pilot Episode 1 (`ep01_pilot`)
 
 **Working Title:** *Why 1-Click Signups Become Endless Exit Mazes* (Internal Concept `#001: The Friction Engine`)  
-**Series Universe:** *The Clockwork Archive & Decision Engine* (Tactile 2.5D Editorial Animation)  
+**Series Universe:** *The Clockwork Archive & Decision Engine* (Unified Stylized-3D Editorial Cinema)  
 **Epistemic & Policy Audit Date:** December 10, 2026  
 **Status:** **VERIFIED (`18` Primary Sources Locked | `0` Unverified Kill Flags)**
 
@@ -12,7 +12,7 @@
 Every statistical, historical, psychological, and legal claim in this episode is tied to a specific **Claim ID (`CLM-01`–`CLM-18`)** backed by peer-reviewed academic literature or official regulatory and statutory records. Like Kurzgesagt's public source packs, this document exists so any viewer, journalist, or researcher can inspect our exact sources, sample sizes, and boundary caveats directly.
 
 Two deliberate editorial boundaries apply throughout this episode:
-1. **Metaphor vs. Measurement:** Our visual world (**The Clockwork Archive & Decision Engine**—brass toggle switches, counterweight exit doors, pneumatic chutes) and cast (`Mira Vance`, `Aldous Finch`, `Pip Mercier`, `The Archon`) are **stylized editorial allegories**, not real institutions or real-world experts.
+1. **Metaphor vs. Measurement:** Our visual world (**The Clockwork Archive & Decision Engine**—brass toggle switches, counterweight exit doors, pneumatic chutes) and iconic anthropomorphic cast (`Reynard Vance` [Red Fox], `Aldous Finch` [Great Horned Owl], `Pip Mercier` [River Otter], `Lord Aurelius` [White-Suited Lion]) are **stylized editorial allegories**, not real institutions or real-world experts.
 2. **Practical Synthesis Clearly Labeled:** The **"3-Second Friction Audit"** taught in Act 3 is our studio's practical synthesis of empirical findings—explicitly framed as a viewer checklist rather than a standardized academic test.
 
 ---
@@ -184,19 +184,19 @@ The following popular online talking points were audited and **explicitly blocke
 - **No Synthetic Authority Personas:** No cast member impersonates a real doctor, lawyer, financial advisor, regulator, or academic. All animated characters are explicitly fictional allegories inside *The Clockwork Archive*, and narration maintains an open editorial documentary voice citing verifiable public records.
 
 ### 2. YouTube May 27, 2026 AI Disclosure Status (`COMPLIANT`)
-- **Exemption Status:** Stylized Tactile 2.5D editorial animation is exempt from the realistic altered/synthetic footage disclosure trigger because it contains **zero** photorealistic synthetic news clips, disaster scenes, or real-person likeness fabrications.
-- **Transparent Creator Metadata:** Where neural speech synthesis (`edge-tts` standard voices) or stylistic background plate generation assists production, transparent creator metadata is logged in the release manifest in alignment with **EU AI Act Article 50**.
+- **Exemption Status:** Stylized-3D anthropomorphic editorial animation is exempt from the realistic altered/synthetic footage disclosure trigger because it contains **zero** photorealistic synthetic news clips, disaster scenes, or real-person likeness fabrications.
+- **Transparent Creator Metadata:** Where neural speech synthesis (`edge-tts` standard voices) or stylized character reference conditioning assists production, transparent creator metadata is logged in the release manifest in alignment with **EU AI Act Article 50**.
 
 ### 3. Voice & Persona Consent Log (EU AI Act Art. 50 & U.S. NO FAKES Act Alignment)
 
 | Speaker Key | Character / Role | Voice Profile (`tts_engine.py`) | Consent & Likeness Status |
 |---|---|---|---|
 | `narrator` | Editorial Narrator | `en-US-AndrewMultilingualNeural` | Licensed standard cloud neural voice; zero real-person voice cloning or biometric likeness. |
-| `mira` | Mira Vance (Fictional Relatable Proxy) | `en-US-AriaNeural` | Licensed standard cloud neural voice; fictional original character rig. |
-| `aldous` | Aldous Finch (Fictional Seasoned Archivist) | `en-US-ChristopherNeural` | Licensed standard cloud neural voice; fictional original character rig. |
-| `pip` | Pip Mercier (Fictional Chaotic Catalyst) | `en-US-GuyNeural` | Licensed standard cloud neural voice; fictional original character rig. |
-| `archon` | The Archon (Fictional Systemic Antagonist) | `en-US-BrianNeural` | Licensed standard cloud neural voice; fictional original character rig. |
+| `reynard` | Reynard "Rey" Vance (Red Fox Proxy) | `en-US-EricNeural` | Licensed standard cloud neural voice; fictional Stylized-3D Red Fox character. |
+| `aldous` | Aldous Finch (Great Horned Owl) | `en-US-ChristopherNeural` | Licensed standard cloud neural voice; fictional Stylized-3D Owl Archivist character. |
+| `pip` | Pip Mercier (River Otter Catalyst) | `en-US-GuyNeural` | Licensed standard cloud neural voice; fictional Stylized-3D River Otter character. |
+| `aurelius` | Lord Aurelius (White-Suited Lion Mogul) | `en-US-BrianNeural` | Licensed standard cloud neural voice; fictional Stylized-3D White Lion antagonist. |
 
 ### 4. U.S. Copyright Office Part 2 (Jan 29, 2025) Human Authorship Registry
 - **Author / Claimant:** Billion-Dollar YouTube Animation Studio — Human Showrunner & Editorial Team
-- **Protectable Human Authorship Elements:** Original human ideation & packaging (`episodes/ep01_pilot/funnel_100_10_1.md`, `episodes/ep01_pilot/greenlight_scorecard.json`), verified research synthesis (`episodes/ep01_pilot/claim_graph_dossier.json`), human-directed Two-Column A/V script & timing blueprint (`episodes/ep01_pilot/av_script_two_column.md`), 18-frame emotional color script (`episodes/ep01_pilot/color_script_18frames.json`), deterministic PyCairo vector character rigs (`studio_engine/production/rig_2d_on_twos.py`), 6-mode procedural vector renderer (`studio_engine/production/visual_modes_renderer.py`), 2.5D multi-plane compositor (`studio_engine/production/compositor_25d.py`), and `-14.0 LUFS` audio mastering architecture (`studio_engine/production/audio_mastering.py`).
+- **Protectable Human Authorship Elements:** Original human ideation & packaging (`episodes/ep01_pilot/funnel_100_10_1.md`, `episodes/ep01_pilot/greenlight_scorecard.json`), verified research synthesis (`episodes/ep01_pilot/claim_graph_dossier.json`), human-directed Two-Column A/V script & timing blueprint (`episodes/ep01_pilot/av_script_two_column.md`), 18-frame emotional color script (`episodes/ep01_pilot/color_script_18frames.json`), custom Stylized-3D cast turnarounds & asset locks (`studio_bible/asset_locks.json`), 6-mode procedural vector renderer & 3D host medallions (`studio_engine/production/visual_modes_renderer.py`), 24-FPS camera parallax & cross-dissolve compositor (`studio_engine/production/compositor_25d.py`), and `-14.0 LUFS` audio mastering architecture (`studio_engine/production/audio_mastering.py`).

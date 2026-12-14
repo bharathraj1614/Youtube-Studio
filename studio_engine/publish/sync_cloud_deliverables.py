@@ -96,7 +96,7 @@ def publish_studio_bible_doc(
     existing_imgs = json.loads(_run(["gdocs", "readonly", "list-images", doc_id, "--json"])) or []
     existing_by_tab: dict[str, int] = {}
     for im in existing_imgs:
-        tid = im.get("tabId", "")
+        tid = im.get("tab_id") or im.get("tabId") or ""
         existing_by_tab[tid] = existing_by_tab.get(tid, 0) + 1
 
     tab3_id = tab_map["Tab 3: Visual DNA & Model Sheets"]
@@ -185,6 +185,68 @@ def upload_episode_drive_package(
     return {"folder_id": root_id, "folder_url": folder_url, "subfolders": subfolders, "uploaded_count": len(uploaded), "files": uploaded}
 
 
+def update_episode_drive_in_place(
+    ep_dir: Path,
+    manifest_json: Path,
+    bible_assets_dir: Path | None = None,
+) -> dict[str, Any]:
+    """Update modified v2 files in-place inside existing Google Drive folder preserving all shared File IDs/URLs."""
+    prev = json.loads(manifest_json.read_text(encoding="utf-8"))
+    ep_pkg = prev["episode_drive_package"]
+    id_by_name = {f["name"]: f["id"] for f in ep_pkg.get("files", [])}
+    subfolders = ep_pkg["subfolders"]
+
+    local_candidates: list[tuple[Path, str]] = []
+    for vname in ("ep01_master_16x9.mp4", "ep01_subtitled_preview_16x9.mp4", "ep01_hook_short_9x16.mp4"):
+        local_candidates.append((ep_dir / "output" / vname, subfolders["01_Videos_Masters"]))
+    for tname in ("thumb_A.png", "thumb_B.png", "thumb_C.png", "glance_test_sheet.png"):
+        local_candidates.append((ep_dir / "thumbnails" / tname, subfolders["02_Thumbnails_Test_And_Compare"]))
+    local_candidates.append((ep_dir / "color_script_18frames.png", subfolders["02_Thumbnails_Test_And_Compare"]))
+    if bible_assets_dir is not None and (bible_assets_dir / "cast_lineup_turnarounds.png").is_file():
+        local_candidates.append((bible_assets_dir / "cast_lineup_turnarounds.png", subfolders["02_Thumbnails_Test_And_Compare"]))
+
+    local_candidates.append((ep_dir / "subtitles" / "en.srt", subfolders["03_Subtitles_And_Localization"]))
+    local_candidates.append((ep_dir / "subtitles" / "en.vtt", subfolders["03_Subtitles_And_Localization"]))
+    loc_dir = ep_dir / "localization"
+    if loc_dir.is_dir():
+        for p in sorted(loc_dir.rglob("*")):
+            if p.suffix in (".srt", ".vtt", ".json") and p.name != "tier1_translations.json":
+                local_candidates.append((p, subfolders["03_Subtitles_And_Localization"]))
+
+    for doc_name in (
+        "funnel_100_10_1.md",
+        "greenlight_scorecard.json",
+        "claim_graph_dossier.md",
+        "claim_graph_dossier.json",
+        "av_script_two_column.md",
+        "youtube_upload_manifest.json",
+        "post_upload_diagnostic_playbook.md",
+        "qa_signoff_report.md",
+    ):
+        local_candidates.append((ep_dir / doc_name, subfolders["04_Scripts_Dossier_And_Manifest"]))
+
+    updated_files: list[dict[str, str]] = []
+    for local_p, parent_id in local_candidates:
+        if not local_p.is_file():
+            continue
+        existing_id = id_by_name.get(local_p.name)
+        if existing_id:
+            _run(["gdrive", "mutate", "update", existing_id, str(local_p)])
+            updated_files.append({"name": local_p.name, "id": existing_id, "mode": "updated_in_place"})
+        else:
+            res = _run(["gdrive", "mutate", "upload", str(local_p), "--parent", parent_id, "--json"])
+            new_id = _extract_id(res)
+            updated_files.append({"name": local_p.name, "id": new_id, "mode": "uploaded_new"})
+
+    return {
+        "folder_id": ep_pkg["folder_id"],
+        "folder_url": ep_pkg["folder_url"],
+        "subfolders": subfolders,
+        "uploaded_count": len(updated_files),
+        "files": [{"name": f["name"], "id": f["id"]} for f in updated_files],
+    }
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Publish 7-Tab Studio Bible Doc & Episode Package to Drive")
     parser.add_argument("episode_dir", type=Path)
@@ -192,6 +254,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--folder-name", default="YouTube Studio - Pilot Episode 1 Complete Package")
     parser.add_argument("--existing-doc-id", default=None, help="Reuse existing Google Doc ID")
     parser.add_argument("--existing-folder-id", default=None, help="Reuse existing Google Drive Folder ID")
+    parser.add_argument("--in-place-manifest", type=Path, default=None, help="Update Drive files in-place using IDs in cloud_publish_result.json")
     parser.add_argument("--skip-import", action="store_true", help="Skip re-importing markdown tabs")
     args = parser.parse_args(argv)
 
@@ -201,11 +264,14 @@ def main(argv: list[str] | None = None) -> int:
         existing_doc_id=args.existing_doc_id,
         skip_import=args.skip_import,
     )
-    drive_res = upload_episode_drive_package(
-        args.episode_dir,
-        args.folder_name,
-        existing_folder_id=args.existing_folder_id,
-    )
+    if args.in_place_manifest and args.in_place_manifest.is_file():
+        drive_res = update_episode_drive_in_place(args.episode_dir, args.in_place_manifest, bible_assets_dir=args.bible / "assets")
+    else:
+        drive_res = upload_episode_drive_package(
+            args.episode_dir,
+            args.folder_name,
+            existing_folder_id=args.existing_folder_id,
+        )
     out = {"studio_bible_doc": bible_res, "episode_drive_package": drive_res}
     print(json.dumps(out, indent=2))
     return 0

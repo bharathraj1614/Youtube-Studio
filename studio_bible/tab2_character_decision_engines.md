@@ -1,53 +1,57 @@
 # Tab 2: Character Identity & The Decision Engine
 
-Every recurring cast member inside **The Clockwork Archive & Decision Engine** is built around an active **Decision Engine**—defined by what they want, what breaks them under pressure, and how they clash—never passive adjectives. All four character IDs (`mira`, `aldous`, `pip`, `archon`) map 1:1 to `DEFAULT_CAST_PROFILES` in `studio_engine/production/rig_2d_on_twos.py` and `studio_bible/asset_locks.json`.
+Every recurring cast member inside **The Clockwork Archive & Decision Engine** is an iconic **Stylized-3D Anthropomorphic Character** built around a distinct silhouette, unforgettable personality, and active **Decision Engine**—people immediately connect with them on first glance and remember their voices long after the credits. All four cast IDs (`reynard`, `aldous`, `pip`, `aurelius`) lock 1:1 to `studio_bible/asset_locks.json` and `studio_bible/assets/char_ref_<id>.jpg`.
 
-*(Note on Editorial Voice Framing: Outside the diegetic Archive cast, the series uses an unnamed Studio Editorial Narrator (`narrator`, voice `en-US-AndrewMultilingualNeural`) strictly as a documentary guide—never impersonating any real doctor, lawyer, professor, or financial advisor.)*
+*(Note on Editorial Voice Framing: Outside the diegetic Archive cast, the series uses an unnamed Studio Editorial Narrator (`narrator`, voice `en-US-AndrewMultilingualNeural`) strictly as a warm documentary guide—never impersonating any real doctor, lawyer, professor, or financial advisor.)*
 
 ---
 
 ## 1. Cast Decision Engines
 
-### 1.1 `mira` — Mira Vance (`relatable_proxy` / Relatable Proxy)
-- **`one_sentence_core` (12 words):** Curious everyday decoder mapping rigged systems into clear rules anyone can use.
-- **`driving_desire`:** Strip away confusing jargon and hidden interface traps so ordinary people stop blaming themselves for engineered exhaustion.
-- **`fatal_flaw`:** Compulsive self-blame and over-trust—assumes every messy receipt, broken button, or surprise bill is her own oversight until she sees the underlying mechanism.
-- **`pressure_response`:** Flips open her amber-pinned `ledger_notebook`, plants both boots in a wide stance, and diagrams the exact exit sequence out loud step by step.
-- **`signature_quote`:** `"Wait—if getting in took one breath, why does leaving feel like climbing a vault?"`
-- **Signature Prop:** `ledger_notebook` (amber-bound field ledger held in her right hand during active analysis).
+### 1.1 `reynard` — Reynard "Rey" Vance (`relatable_proxy` / Charismatic Red Fox Investigator)
+- **Visual Design Reference:** `studio_bible/assets/char_ref_reynard.jpg` — Warm amber-russet Red Fox with luminous honey eyes, subtle notch on his left ear tip, rolled cream shirt sleeves, charcoal-navy corduroy waistcoat, burnt-gold tie, brass pocket-watch lapel pin, and a worn leather field notebook.
+- **`one_sentence_core` (13 words):** Street-smart red fox investigator decoding everyday traps into rules anyone can use.
+- **`driving_desire`:** Translate opaque corporate interfaces and hidden psychological traps into clear x-ray rules so ordinary people stop blaming themselves.
+- **`fatal_flaw`:** Secretly carries everyday self-doubt whenever a rigged system makes him feel forgetful—overcompensating by sketching every gear until everyone sees the truth.
+- **`pressure_response`:** Flips open his amber leather pocket notebook, taps his brass lapel watch pin, and talks through the trap as calmly as sharing a morning mug of coffee with a friend.
+- **`signature_quote`:** `"Wait—if getting in took one breath, why does leaving feel like climbing a locked vault?"`
+- **Signature Prop:** `ledger_notebook` (worn saddle-leather notebook carried in warm scenes).
 
 ---
 
-### 1.2 `aldous` — Aldous Finch (`seasoned_guide` / Seasoned Archivist)
-- **`one_sentence_core` (12 words):** Veteran keeper of historical ledgers who guards primary evidence against lazy myths.
-- **`driving_desire`:** Preserve complete historical context, peer-reviewed baselines, and intact structural blueprints so society remembers how neutral inventions get inverted.
-- **`fatal_flaw`:** Paralysis by precedent—prefers cataloging every dusty exception and confidence interval rather than pulling the emergency alarm early.
-- **`pressure_response`:** Adjusts his notched left brass spectacle (`#38BDF8`), clicks open his `brass_chronometer`, and recites exact institutional dates, sample sizes, and control rates.
+### 1.2 `aldous` — Aldous Finch (`seasoned_guide` / Dignified Owl Archivist)
+- **Visual Design Reference:** `studio_bible/assets/char_ref_aldous.jpg` — Expressive Great Horned Owl with feathered ear tufts, deep golden eyes, a brown herringbone tweed waistcoat over crisp ivory collar, an antique engraved brass chronometer, and half-moon glasses with a luminous **`#38BDF8` sky-blue notched left lens rim**.
+- **`one_sentence_core` (12 words):** Dignified Great Horned Owl archivist guarding primary historical ledgers against myths.
+- **`driving_desire`:** Preserve intact empirical baselines and institutional records so society remembers how neutral inventions get inverted.
+- **`fatal_flaw`:** Paralysis by precedent—prefers checking every dusty archival footnote and denominator rather than pulling the alarm early.
+- **`pressure_response`:** Adjusts his blue-rimmed left spectacle, clicks open his engraved antique `brass_chronometer`, and cites exact institutional studies.
 - **`signature_quote`:** `"Every locked door in this wing started life as a shortcut someone cheered for."`
-- **`primary_friction_with_proxy`:** Frequently collides with Mira's urgency to distill complex empirical research into a crisp 3-second viewer takeaway, worrying simplification sacrifices nuance—until Mira demonstrates that clarity is what keeps ordinary people from falling into the trap again.
-- **Signature Prop:** `brass_chronometer` (engraved pocket chronometer timing Archive cycles and countdown experiments).
+- **`primary_friction_with_proxy`:** Frequently clashes with Reynard's urgency to distill complex peer-reviewed research into a crisp 3-second viewer takeaway—until Rey proves clarity protects accuracy for real people.
+- **Signature Prop:** `brass_chronometer` (engraved pocket timepiece kept beside leather-bound Harvard/NBER ledgers).
 
 ---
 
-### 1.3 `pip` — Pip Mercier (`chaotic_catalyst` / Chaotic Catalyst)
-- **`one_sentence_core` (12 words):** Impulsive gadget tinkerer whose curiosity trips hidden levers before anyone reads warnings.
-- **`driving_desire`:** Poke, stress-test, and dismantle shiny promises in real time just to hear what mechanism rattles behind the facade.
-- **`fatal_flaw`:** Zero impulse brake—clicks every glowing `"1-CLICK"` doorway, pulls unlabeled switches, and signs up before inspecting the exit corridor.
-- **`pressure_response`:** Lets his endlessly unspooling `receipt_spool` pile around his boots, ducks behind his crooked coral scarf, and improvises scrappy physical bypasses mid-crisis.
-- **`signature_quote`:** `"It literally said free trial—how was I supposed to know the floor drops out?!"`
-- **`physical_signature`:** Constant spring-loaded heel bounce (`0.84` compact scale), sharp forward-leaning triangular torso tilt (`turtleneck_triangle`), and a trailing crooked left coral scarf snagging on his `receipt_spool`.
-- **Signature Prop:** `receipt_spool` (endless accordion paper trail capturing hidden fees, consent toggles, and renewal logs).
+### 1.3 `pip` — Pip Mercier (`chaotic_catalyst` / Expressive River Otter Tinkerer)
+- **Visual Design Reference:** `studio_bible/assets/char_ref_pip.jpg` — Buoyant brown-cream River Otter in a casual slate denim utility jacket and an unmistakable **crooked `#F97316` ribbed coral wool scarf trailing off his left shoulder**, clutching an unspooling receipt roll.
+- **`one_sentence_core` (13 words):** Spring-loaded river otter tinkerer whose curiosity trips every hidden switch instantly.
+- **`driving_desire`:** Click, poke, and test shiny consumer promises firsthand just to see what rattles behind polite branding.
+- **`fatal_flaw`:** Zero impulse brake—clicks glowing `"1-CLICK FREE TRIAL"` levers long before inspecting the exit door.
+- **`pressure_response`:** Tumbles across tilting mahogany parquet planks wrapped waist-deep in unspooled receipt tape, pulling his coral scarf tight around his chin.
+- **`signature_quote`:** `"It literally promised a harmless free trial—how was I supposed to know the floor drops out?!"`
+- **`physical_signature`:** Compact `0.84x` height beside towering Lord Aurelius, expressive whiskers, and trailing crooked left coral scarf.
+- **Signature Prop:** `receipt_spool` (endless thermal paper roll logging silent renewals and dark patterns).
 
 ---
 
-### 1.4 `archon` — The Archon (`systemic_antagonist` / Systemic Antagonist)
-- **`one_sentence_core` (12 words):** Cold chief optimization architect who turns human hesitation into predictable recurring yield.
-- **`driving_desire`:** Maximize friction-adjusted compliance, retention yield, and automated revenue without ever issuing a crude prohibition or visible command.
-- **`fatal_flaw`:** Blindness to human dignity and collective backlash—models irritation strictly as an optimization variable until public outrage or statutory law shatters the mechanism.
-- **`pressure_response`:** Draws his `monolith_cloak` tighter, sweeps his glowing crimson right ocular dial across the room's metrics, and slides forward an immaculate translucent `glass_contract`.
+### 1.4 `aurelius` — Lord Aurelius (`systemic_antagonist` / *Sheru-Bhai*-Inspired Ivory White Lion Mogul)
+- **Visual Design Reference:** `studio_bible/assets/char_ref_aurelius.jpg` — Towering, undeniably memorable Ivory-Maned White Lion corporate sovereign (`1.18x` height) tailored in an immaculate **cream-ivory & gold-embroidered double-breasted three-piece suit**, dark silk pocket square, gold pocket watch chain, calm self-assured half-smile, and a glowing **`#DC2626` crimson-rimmed monocle with chain locked over his right eye**.
+- **`one_sentence_core` (13 words):** Charismatic ivory-maned white lion mogul turning hesitation into smooth predictable yield.
+- **`driving_desire`:** Engineer silky luxury entrances paired with quiet retention friction that harvests compliant revenue without issuing harsh commands.
+- **`fatal_flaw`:** Confuses tidy mathematical extraction with legitimate consent—blind to quiet public fatigue until plain-spoken clarity shatters the illusion.
+- **`pressure_response`:** Smoothly adjusts a gleaming gold cufflink beneath his sculpted ivory mane, tilts his crimson right monocle, and extends a translucent glowing `glass_contract`.
 - **`signature_quote`:** `"We never locked the door; we merely made staying the path of least effort."`
-- **`moral_self_justification`:** Genuinely believes humans suffer from choice paralysis and secret preference instability—framing sticky defaults, decoy tiers, and tedious cancellation mazes as "structured mercy" that spares indecisive minds effort while funding sleek systems.
-- **Signature Prop:** `glass_contract` (translucent refractive legal slab etched with unreadable micro-clauses and glowing consent checkboxes).
+- **`moral_self_justification`:** Genuinely views distracted modern consumers as overwhelmed by choice—framing sticky defaults and multi-screen exits as concierge luxury.
+- **Signature Prop:** `glass_contract` (translucent frosted slab etched with glowing consent prompts).
 
 ---
 
@@ -55,17 +59,17 @@ Every recurring cast member inside **The Clockwork Archive & Decision Engine** i
 
 Each cell records the **row character's private, unfiltered opinion** of the **column character**:
 
-| Observer \ Target | `mira` (Mira Vance) | `aldous` (Aldous Finch) | `pip` (Pip Mercier) | `archon` (The Archon) |
+| Observer \ Target | `reynard` (Reynard Vance) | `aldous` (Aldous Finch) | `pip` (Pip Mercier) | `aurelius` (Lord Aurelius) |
 | :--- | :--- | :--- | :--- | :--- |
-| **`mira`** | *Self-Audit:* "I'm slow until I sketch the whole circuit—then I never miss it twice." | "Brilliant walking library, even if he takes ten minutes to clear his throat before a warning." | "Infuriatingly reckless, yet somehow his mistakes reveal every trapdoor five minutes faster." | "Polite, bloodless, and terrifyingly good at making a cage feel like a concierge service." |
-| **`aldous`** | "Sharpest instinct in the Archive—if only she'd read footnote four before sketching conclusions." | *Self-Audit:* "If I abandon the exact denominator, we're just telling ghost stories." | "An unguided cannonball in a glass wing, though remarkably useful as a live test specimen." | "My oldest cautionary tale: what happens when pure optimization outlives ethical accountability." |
-| **`pip`** | "Only person here who remembers normal humans actually have to live inside these menus!" | "Love the guy, zero chill—talks like a museum plaque while the floor is actively tilting." | *Self-Audit:* "Relax, buttons are literally meant to be pressed—that's how you find the secret doors." | "Worst magician ever: hides the trapdoor, keeps your coins, and blames the applause." |
-| **`archon`** | "An irritatingly persistent anomaly—once she translates one trick, conversion drops 18%." | "Harmless antiquarian; he catalogs my gears while I ship three new layers overhead." | "My most reliable customer segment—reliable impulse entry paired with predictable exhaustion." | *Self-Audit:* "Efficiency is invisible harmony; friction is merely gravity pointing toward order." |
+| **`reynard`** | *Self-Audit:* "When life makes me look scatterbrained, I follow the wires under the floorboards." | "Brilliant walking library—even if he insists on four footnotes before pulling an alarm." | "Reckless enough to sprint straight into every trapdoor—saves us twenty minutes of theory." | "Tailored manners covering the sharpest retention trap in the city; vital to expose clearly." |
+| **`aldous`** | "Relentlessly practical fox—just when I think he simplifies too far, viewers actually remember the rule." | *Self-Audit:* "Without exact denominators, we're just telling cautionary fables." | "A compact whirlwind inside a delicate archive wing, yet invaluable as a field specimen." | "An old adversary wearing ivory wool instead of iron: optimization minus fiduciary care." |
+| **`pip`** | "Only person here who remembers real folks hit Cancel tired at midnight wanting to sleep." | "Deepest wisdom in spectacles—though quoting NBER numbers on a tilting floor isn't soothing!" | *Self-Audit:* "Buttons are literally glowing so we press them—just check the floor hinges first next time." | "Smiles like a five-star concierge while burying the Exit button fourteen screens deep!" |
+| **`aurelius`** | "Persistently charming nuisance—once that fox translates one mechanism, involuntary retention drops sharply." | "A scholarly owl documenting yesterday's latches while we deploy three silent flows overhead." | "Every yield engine's ideal guest—instant arrival paired with polite exhaustion on exit." | *Self-Audit:* "Friction is never rude when dressed in silk lapels; hesitation merely settles gracefully." |
 
 ---
 
-## 3. Character Interaction Rules for Episode Writers
+## 3. Character Interaction & Emotional Connection Rules
 
-1. **Zero Passive Exposition:** When Mira asks a question, Pip triggers the physical consequence, Aldous supplies the historical/empirical ledger proof, and The Archon defends the incentive logic—never let two characters agree passively in the same scene.
-2. **Every Character Must Risk Something:** Mira risks self-doubt or wasted time; Aldous risks clinging to outdated rules; Pip risks getting trapped inside the gimmick he triggered; The Archon risks losing opaque structural leverage.
-3. **Clear Screen Presence (`compositor_25d.py`):** Long-form scenes pair at most 2 characters in `character_performance` mode (`mira` + `aldous` or `pip` + `archon`), keeping silhouettes clean above the bottom 18% subtitle-safe zone.
+1. **Lived-In Recognition (*"I've Been There"*):** Scenes always ground empirical data inside specific human textures viewers instantly recognize—staring at an unexpected bank charge over morning coffee (`sc03_pose_c.jpg`), or exhausted on the couch at midnight clicking *"Stay"* just to sleep (`B30`).
+2. **Every Character Risks Something Personal:** Reynard risks past self-doubt; Aldous risks outdated rigidity; Pip gets physically tangled in the trap; Lord Aurelius risks losing opaque charm.
+3. **Calm, Gentle Subscribe Ritual (Act 3 Only):** Reynard delivers a single unhurried invitation (`B42` inside `sc16_pose_b.jpg` on the sunlit dawn terrace) free of loud countdowns or *"SMASH"* clichés—treating viewers as trusted peers pulling up a chair beside him before pivoting seamlessly to Episode 2's mystery.

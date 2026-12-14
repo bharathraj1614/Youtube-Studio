@@ -17,9 +17,11 @@ import numpy as np
 
 SPEAKER_VOICE_MAP = {
     "narrator": "en-US-AndrewMultilingualNeural",
-    "mira": "en-US-AriaNeural",
+    "reynard": "en-US-EricNeural",
     "aldous": "en-US-ChristopherNeural",
     "pip": "en-US-GuyNeural",
+    "aurelius": "en-US-BrianNeural",
+    "mira": "en-US-AriaNeural",
     "archon": "en-US-BrianNeural",
 }
 

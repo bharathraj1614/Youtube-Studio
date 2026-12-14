@@ -5,8 +5,8 @@
   "thumbnail_confirmed_in_first_5s": true,
   "no_logo_bumper": true,
   "signpost_end_sec": 37.0,
-  "grand_payoff_summary": "A 1-click signup that turns into an endless exit maze isn't a flaw in your memory—commercial designers inverted the benevolent default switches built to save lives and retirement funds into asymmetric 'sludge' that taxes your cognitive bandwidth until quitting feels harder than paying. With Mira's 3-Second Friction Audit (Entry-Exit Symmetry, Default Ownership, and Urgency Reset), viewers immediately spot engineered friction before clicking.",
-  "end_screen_bridge": "Friction only controls what it costs to leave—wait until you see the invisible yield engine deciding what you pay just to sit down, starting with why two strangers in airplane seats 14A and 14B paid wildly different fares.",
+  "grand_payoff_summary": "A 1-click signup that turns into an endless exit maze isn't a flaw in your memory\u2014commercial designers inverted the benevolent default switches built to save lives and retirement funds into asymmetric 'sludge' that taxes your cognitive bandwidth until quitting feels harder than paying. With Reynard's 3-Second Friction Audit (Entry-Exit Symmetry, Default Ownership, and Urgency Reset), viewers replace self-blame with instant clarity\u2014followed by Reynard's gentle Act 3 community invitation.",
+  "end_screen_bridge": "Friction only controls what it costs to leave\u2014wait until you see the invisible yield engine deciding what you pay just to sit down, starting with why two strangers in airplane seats 14A and 14B paid wildly different fares.",
   "scenes": [
     {
       "scene_id": "SC01",
@@ -19,17 +19,23 @@
       "pacing_mode": "standard",
       "target_wpm": 152,
       "music_stem": "curiosity_pulse",
-      "foley_cues": ["switch_click", "stamp_impact"],
+      "foley_cues": [
+        "switch_click",
+        "stamp_impact"
+      ],
       "color_script_frame": 1,
-      "visual_direction": "0-5s THUMBNAIL CONFIRMATION: Drop in media res inside the Clockwork Archive. Towering glowing amber '1-CLICK' archway stands wide open on left; tiny padlocked brass 'EXIT' maze tunnel looms on right. Mira braces between them holding her ledger notebook as Pip's receipt tape coils tightly around his boots.",
+      "visual_direction": "0-5s THUMBNAIL CONFIRMATION: Drop in media res inside the 3D Clockwork Vault. Blazing amber 1-CLICK archway pours sunlight on left; padlocked iron EXIT bars loom on right. Reynard the Fox notes clues in his leather ledger beside Pip the coral-scarf Otter tangled in receipts.",
       "visual_payload": {
-        "plate_file": "plate_hook_archway.jpg",
-        "characters": ["mira", "pip"],
+        "plate_file": "sc01_pose_a.jpg",
+        "characters": [
+          "reynard",
+          "pip"
+        ],
         "emotions": {
-          "mira": "confused",
+          "reynard": "confused",
           "pip": "surprised"
         },
-        "active_prop": "ledger_notebook_and_receipt_spool",
+        "active_prop": "leather_ledger_and_receipt_spool",
         "callout_label": "1-CLICK ENTRY vs. PADLOCKED EXIT"
       },
       "beats": [
@@ -37,28 +43,41 @@
           "beat_id": "B01",
           "speaker": "narrator",
           "narration": "One glowing button lets you in inside two seconds. Right behind it, a padlocked maze dares you to leave.",
-          "ipre_tags": ["I", "E"],
+          "ipre_tags": [
+            "I",
+            "E"
+          ],
           "claim_ids": [],
           "pause_before_sec": 0.0,
-          "pause_after_sec": 0.2
+          "pause_after_sec": 0.2,
+          "plate_file": "sc01_pose_a.jpg"
         },
         {
           "beat_id": "B02",
-          "speaker": "mira",
-          "narration": "Wait—if getting in took one breath, why does leaving feel like climbing a locked vault?",
-          "ipre_tags": ["P", "E"],
+          "speaker": "reynard",
+          "narration": "Wait\u2014if getting in took one breath, why does leaving feel like climbing a locked vault?",
+          "ipre_tags": [
+            "P",
+            "E"
+          ],
           "claim_ids": [],
           "pause_before_sec": 0.0,
-          "pause_after_sec": 0.2
+          "pause_after_sec": 0.2,
+          "plate_file": "sc01_pose_b.jpg"
         },
         {
           "beat_id": "B03",
           "speaker": "narrator",
-          "narration": "You probably blamed your own sloppy memory for every forgotten trial quietly draining your wallet. Stay nine minutes, and you'll decode the gears pulling your thumb—and spot every trap in three seconds.",
-          "ipre_tags": ["P", "R", "E"],
+          "narration": "You've probably stared at a surprise renewal charge over morning coffee and quietly blamed your own scattered memory. Stay nine minutes to see the gears underneath\u2014and spot every trap in three seconds.",
+          "ipre_tags": [
+            "P",
+            "R",
+            "E"
+          ],
           "claim_ids": [],
           "pause_before_sec": 0.0,
-          "pause_after_sec": 0.0
+          "pause_after_sec": 0.0,
+          "plate_file": "sc01_pose_c.jpg"
         }
       ]
     },
@@ -73,23 +92,27 @@
       "pacing_mode": "accelerated",
       "target_wpm": 156,
       "music_stem": "curiosity_pulse",
-      "foley_cues": ["paper_slide"],
+      "foley_cues": [
+        "paper_slide"
+      ],
       "color_script_frame": 3,
       "visual_direction": "5-second macro structural signpost title card over blueprint gears: three crisp chapter pins illuminating left-to-right before plunging directly into Act 1.",
       "visual_payload": {
-        "plate_file": "plate_clockwork_mechanism.jpg",
+        "plate_file": "plate_3d_clockwork_hall.jpg",
         "chapter_number": "01",
-        "act_cue": "0:27 • MACRO SIGNPOST",
-        "chapter_tag": "ACT I • THE ARCHITECTURE OF INERTIA",
+        "act_cue": "0:27 \u2022 MACRO SIGNPOST",
+        "chapter_tag": "ACT I \u2022 THE ARCHITECTURE OF INERTIA",
         "card_title": "WHY EASY DOORS BECAME CAGES",
-        "card_subtitle": "01. The Benevolent Switch  •  02. The Flip  •  03. The Bandwidth Tax"
+        "card_subtitle": "01. The Benevolent Switch  \u2022  02. The Flip  \u2022  03. The Bandwidth Tax"
       },
       "beats": [
         {
           "beat_id": "B04",
           "speaker": "narrator",
           "narration": "First, how one tiny default switch saved millions of lives. Next, the flip that weaponized it. Finally, why sharp minds still get caught inside.",
-          "ipre_tags": ["P"],
+          "ipre_tags": [
+            "P"
+          ],
           "claim_ids": [],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.3
@@ -107,12 +130,18 @@
       "pacing_mode": "standard",
       "target_wpm": 151,
       "music_stem": "intimate_piano",
-      "foley_cues": ["switch_click", "paper_slide"],
+      "foley_cues": [
+        "switch_click",
+        "paper_slide"
+      ],
       "color_script_frame": 4,
-      "visual_direction": "Warm tungsten Archive alcove. Pip slaps an unlabeled 'FREE TRIAL' lever; the brass floor tilts beneath his boots while his receipt spool unravels. Aldous taps his notched left brass spectacle and pulls open an archival 1988 Harvard ledger.",
+      "visual_direction": "Unified 3D mahogany Clockwork Archive study illuminated by emerald banker lamps: Pip stumbles in receipt tape across parquet floors as Aldous the Owl adjusts his blue-notched spectacle at the mahogany desk, then cuts to Reynard cradling a warm ceramic coffee mug for the mug-ownership proof.",
       "visual_payload": {
-        "plate_file": "plate_archivist_study.jpg",
-        "characters": ["pip", "aldous"],
+        "plate_file": "sc03_pose_a.jpg",
+        "characters": [
+          "pip",
+          "aldous"
+        ],
         "emotions": {
           "pip": "surprised",
           "aldous": "neutral"
@@ -124,38 +153,59 @@
         {
           "beat_id": "B05",
           "speaker": "pip",
-          "narration": "It literally said free trial—how was I supposed to know the floor drops out?",
-          "ipre_tags": ["R", "E"],
+          "narration": "It literally promised a harmless free trial\u2014how was I supposed to know the floor drops out?",
+          "ipre_tags": [
+            "R",
+            "E"
+          ],
           "claim_ids": [],
           "pause_before_sec": 0.0,
-          "pause_after_sec": 0.2
+          "pause_after_sec": 0.2,
+          "plate_file": "sc03_pose_a.jpg"
         },
         {
           "beat_id": "B06",
           "speaker": "aldous",
-          "narration": "Nobody pushed you, Pip. Humans just freeze once a system picks their baseline—and then blame themselves for never leaving.",
-          "ipre_tags": ["I", "P"],
-          "claim_ids": ["CLM-01"],
+          "narration": "Nobody pushed you, Pip. Humans just freeze once a system picks their baseline\u2014and then blame themselves for never leaving.",
+          "ipre_tags": [
+            "I",
+            "P"
+          ],
+          "claim_ids": [
+            "CLM-01"
+          ],
           "pause_before_sec": 0.0,
-          "pause_after_sec": 0.1
+          "pause_after_sec": 0.1,
+          "plate_file": "sc03_pose_b.jpg"
         },
         {
           "beat_id": "B07",
           "speaker": "narrator",
-          "narration": "In nineteen eighty-eight, Samuelson and Zeckhauser tested controlled choice puzzles alongside real Harvard health and retirement records. They named it status quo bias: even when switching costs zero, people stick with defaults—and cling harder as options multiply.",
-          "ipre_tags": ["I"],
-          "claim_ids": ["CLM-01"],
+          "narration": "In nineteen eighty-eight, Samuelson and Zeckhauser tested controlled choice puzzles alongside real Harvard health and retirement records. They named it status quo bias: even when switching costs zero, people stick with defaults\u2014and cling harder as options multiply.",
+          "ipre_tags": [
+            "I"
+          ],
+          "claim_ids": [
+            "CLM-01"
+          ],
           "pause_before_sec": 0.0,
-          "pause_after_sec": 0.2
+          "pause_after_sec": 0.2,
+          "plate_file": "sc03_pose_b.jpg"
         },
         {
           "beat_id": "B08",
           "speaker": "narrator",
-          "narration": "Three years later, Kahneman, Knetsch, and Thaler proved why using ordinary coffee mugs. Owners handed a mug demanded roughly twice what buyers would pay—because once an option becomes yours, changing feels like losing something.",
-          "ipre_tags": ["I", "E"],
-          "claim_ids": ["CLM-02"],
+          "narration": "Three years later, Kahneman, Knetsch, and Thaler proved why using ordinary coffee mugs. Owners handed a mug demanded roughly twice what buyers would pay\u2014because once an option becomes yours, changing feels like losing something.",
+          "ipre_tags": [
+            "I",
+            "E"
+          ],
+          "claim_ids": [
+            "CLM-02"
+          ],
           "pause_before_sec": 0.0,
-          "pause_after_sec": 0.0
+          "pause_after_sec": 0.0,
+          "plate_file": "sc03_pose_c.jpg"
         }
       ]
     },
@@ -170,36 +220,59 @@
       "pacing_mode": "standard",
       "target_wpm": 152,
       "music_stem": "curiosity_pulse",
-      "foley_cues": ["chalk_draw"],
+      "foley_cues": [
+        "chalk_draw"
+      ],
       "color_script_frame": 5,
       "visual_direction": "Kinetic data comparison bars rising smoothly on cold-press slate: 37.4% Opt-In vs 85.9% Opt-Out 401(k) participation, then 85% passive default followers across 4M+ Danish tax records.",
       "visual_payload": {
-        "plate_file": "plate_archivist_study.jpg",
+        "plate_file": "plate_3d_mahogany_study.jpg",
         "headline": "THE POWER OF ONE DEFAULT SWITCH",
         "callout_counter": "+48.5 PT JUMP (CLM-03)",
         "subtitle_safe": true,
         "bars": [
-          {"label": "Opt-In 401(k) Enrollment (CLM-03)", "value": 37.4, "display": "37.4%"},
-          {"label": "Automatic Opt-Out 401(k) (CLM-03)", "value": 85.9, "display": "85.9%"},
-          {"label": "Passive Savers in 4M+ Records (CLM-05)", "value": 85.0, "display": "~85%"}
+          {
+            "label": "Opt-In 401(k) Enrollment (CLM-03)",
+            "value": 37.4,
+            "display": "37.4%"
+          },
+          {
+            "label": "Automatic Opt-Out 401(k) (CLM-03)",
+            "value": 85.9,
+            "display": "85.9%"
+          },
+          {
+            "label": "Passive Savers in 4M+ Records (CLM-05)",
+            "value": 85.0,
+            "display": "~85%"
+          }
         ]
       },
       "beats": [
         {
           "beat_id": "B09",
           "speaker": "narrator",
-          "narration": "Early architects didn't build tilted floors to trap anyone. They built them to rescue futures—starting with retirement savings at a major U.S. corporation.",
-          "ipre_tags": ["P"],
-          "claim_ids": ["CLM-03"],
+          "narration": "Early architects didn't build tilted floors to trap anyone. They built them to rescue futures\u2014starting with retirement savings at a major U.S. corporation.",
+          "ipre_tags": [
+            "P"
+          ],
+          "claim_ids": [
+            "CLM-03"
+          ],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.1
         },
         {
           "beat_id": "B10",
           "speaker": "narrator",
-          "narration": "When newer staff had to opt in manually, only 37.4 percent joined the 401(k) plan. Flipping one switch to automatic opt-out enrollment rocketed participation to 85.9 percent—and most employees stayed passively right inside the default 3 percent money market fund.",
-          "ipre_tags": ["I", "P"],
-          "claim_ids": ["CLM-03"],
+          "narration": "When newer staff had to opt in manually, only 37.4 percent joined the 401(k) plan. Flipping one switch to automatic opt-out enrollment rocketed participation to 85.9 percent\u2014and most employees stayed passively right inside the default 3 percent money market fund.",
+          "ipre_tags": [
+            "I",
+            "P"
+          ],
+          "claim_ids": [
+            "CLM-03"
+          ],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.2
         },
@@ -207,8 +280,12 @@
           "beat_id": "B11",
           "speaker": "narrator",
           "narration": "Years later, Raj Chetty's team audited tax and pension records across more than 4 million Danish citizens. Roughly 85 percent behaved as passive savers following employer presets without touching them, while only 15 percent actively adjusted for subsidies.",
-          "ipre_tags": ["I"],
-          "claim_ids": ["CLM-05"],
+          "ipre_tags": [
+            "I"
+          ],
+          "claim_ids": [
+            "CLM-05"
+          ],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.0
         }
@@ -225,30 +302,70 @@
       "pacing_mode": "standard",
       "target_wpm": 150,
       "music_stem": "intimate_piano",
-      "foley_cues": ["map_ping", "switch_click"],
+      "foley_cues": [
+        "map_ping",
+        "switch_click"
+      ],
       "color_script_frame": 6,
       "visual_direction": "Cartographic European map showing stark organ-donation consent divide between opt-in (Denmark 4.25%, Germany 12%) and opt-out (Sweden 85.9%, France 99.91%, Austria 99.98%), with Aldous closing his pocket chronometer.",
       "visual_payload": {
-        "plate_file": "plate_archivist_study.jpg",
+        "plate_file": "plate_3d_mahogany_study.jpg",
         "map_title": "OPT-IN vs. OPT-OUT ORGAN CONSENT (CLM-04)",
         "points": [
-          {"name": "DENMARK", "x": 0.34, "y": 0.28, "value": "4.25% IN", "claim_id": "CLM-04"},
-          {"name": "GERMANY", "x": 0.42, "y": 0.56, "value": "12% IN", "claim_id": "CLM-04"},
-          {"name": "SWEDEN", "x": 0.62, "y": 0.24, "value": "85.9% OUT", "claim_id": "CLM-04"},
-          {"name": "AUSTRIA", "x": 0.68, "y": 0.64, "value": "99.98% OUT", "claim_id": "CLM-04"}
+          {
+            "name": "DENMARK",
+            "x": 0.34,
+            "y": 0.28,
+            "value": "4.25% IN",
+            "claim_id": "CLM-04"
+          },
+          {
+            "name": "GERMANY",
+            "x": 0.42,
+            "y": 0.56,
+            "value": "12% IN",
+            "claim_id": "CLM-04"
+          },
+          {
+            "name": "SWEDEN",
+            "x": 0.62,
+            "y": 0.24,
+            "value": "85.9% OUT",
+            "claim_id": "CLM-04"
+          },
+          {
+            "name": "AUSTRIA",
+            "x": 0.68,
+            "y": 0.64,
+            "value": "99.98% OUT",
+            "claim_id": "CLM-04"
+          }
         ],
         "trajectory_arcs": [
-          {"from": "DENMARK", "to": "SWEDEN", "flow_label": "+81.65 pts under opt-out"},
-          {"from": "GERMANY", "to": "AUSTRIA", "flow_label": "+87.98 pts under opt-out"}
+          {
+            "from": "DENMARK",
+            "to": "SWEDEN",
+            "flow_label": "+81.65 pts under opt-out"
+          },
+          {
+            "from": "GERMANY",
+            "to": "AUSTRIA",
+            "flow_label": "+87.98 pts under opt-out"
+          }
         ]
       },
       "beats": [
         {
           "beat_id": "B12",
           "speaker": "narrator",
-          "narration": "Defaults even saved lives. In Johnson and Goldstein's online experiment across 161 volunteers, shifting organ donation from an opt-in checkbox to an opt-out default jumped consent from 42 percent to 82 percent—nearly matching a 79 percent neutral forced choice.",
-          "ipre_tags": ["I", "E"],
-          "claim_ids": ["CLM-04"],
+          "narration": "Defaults even saved lives. In Johnson and Goldstein's online experiment across 161 volunteers, shifting organ donation from an opt-in checkbox to an opt-out default jumped consent from 42 percent to 82 percent\u2014nearly matching a 79 percent neutral forced choice.",
+          "ipre_tags": [
+            "I",
+            "E"
+          ],
+          "claim_ids": [
+            "CLM-04"
+          ],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.2
         },
@@ -256,8 +373,12 @@
           "beat_id": "B13",
           "speaker": "narrator",
           "narration": "Alongside national family-veto rules, European registries mirrored that split: opt-in Denmark at 4.25 percent and Germany at 12 percent trailed opt-out Sweden at 85.9 percent, France at 99.91 percent, and Austria at 99.98 percent.",
-          "ipre_tags": ["I"],
-          "claim_ids": ["CLM-04"],
+          "ipre_tags": [
+            "I"
+          ],
+          "claim_ids": [
+            "CLM-04"
+          ],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.2
         },
@@ -265,8 +386,14 @@
           "beat_id": "B14",
           "speaker": "aldous",
           "narration": "Every locked door in this wing started life as a shortcut someone cheered for. Now picture what happens the very moment someone flips that benevolent switch completely backward.",
-          "ipre_tags": ["P", "R", "E"],
-          "claim_ids": ["CLM-07"],
+          "ipre_tags": [
+            "P",
+            "R",
+            "E"
+          ],
+          "claim_ids": [
+            "CLM-07"
+          ],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.0
         }
@@ -283,22 +410,48 @@
       "pacing_mode": "decelerated",
       "target_wpm": 135,
       "music_stem": "investigative_tension",
-      "foley_cues": ["stamp_impact", "switch_click"],
+      "foley_cues": [
+        "stamp_impact",
+        "switch_click"
+      ],
       "color_script_frame": 7,
       "visual_direction": "TWIST 1 (~2:50) AFTER 1.5s TOTAL SILENCE: Saturated warm plates drain into cold slate; a bright NUDGE mechanism mechanically flips upside down into a choked SLUDGE spiral displaying gym auto-renewal losses.",
       "visual_payload": {
-        "plate_file": "plate_clockwork_mechanism.jpg",
+        "plate_file": "plate_3d_clockwork_hall.jpg",
         "diagram_title": "TWIST 1: WHEN NUDGE FLIPS TO SLUDGE (CLM-06 / CLM-07)",
         "mechanism_title": "Asymmetric Auto-Renewal Friction Feedback Loop",
-        "host_char": "mira",
+        "host_char": "reynard",
         "nodes": [
-          {"label": "GYM OVERPAY", "metric": ">80% SHARE", "role": "default_capture", "claim_id": "CLM-06"},
-          {"label": "COST PER VISIT", "metric": ">$17 vs $10", "role": "hidden_toll", "claim_id": "CLM-06"},
-          {"label": "CANCEL DELAY", "metric": "2.31 MONTHS", "role": "exit_inertia", "claim_id": "CLM-06"}
+          {
+            "label": "GYM OVERPAY",
+            "metric": ">80% SHARE",
+            "role": "default_capture",
+            "claim_id": "CLM-06"
+          },
+          {
+            "label": "COST PER VISIT",
+            "metric": ">$17 vs $10",
+            "role": "hidden_toll",
+            "claim_id": "CLM-06"
+          },
+          {
+            "label": "CANCEL DELAY",
+            "metric": "2.31 MONTHS",
+            "role": "exit_inertia",
+            "claim_id": "CLM-06"
+          }
         ],
         "causal_edges": [
-          {"from": "GYM OVERPAY", "to": "COST PER VISIT", "flow_label": "4.3 visits/mo avg"},
-          {"from": "COST PER VISIT", "to": "CANCEL DELAY", "flow_label": "exit friction spiral"}
+          {
+            "from": "GYM OVERPAY",
+            "to": "COST PER VISIT",
+            "flow_label": "4.3 visits/mo avg"
+          },
+          {
+            "from": "COST PER VISIT",
+            "to": "CANCEL DELAY",
+            "flow_label": "exit friction spiral"
+          }
         ]
       },
       "beats": [
@@ -306,8 +459,13 @@
           "beat_id": "B15",
           "speaker": "narrator",
           "narration": "In twenty eighteen, Nobel laureate Richard Thaler named that dark twin: sludge.",
-          "ipre_tags": ["I", "R"],
-          "claim_ids": ["CLM-07"],
+          "ipre_tags": [
+            "I",
+            "R"
+          ],
+          "claim_ids": [
+            "CLM-07"
+          ],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.3
         },
@@ -315,17 +473,29 @@
           "beat_id": "B16",
           "speaker": "narrator",
           "narration": "Helpful safety checks protect you; sludge does the exact opposite. While a nudge keeps opt-outs effortless, sludge packs in mail-in rebates, buried clauses, and hard-to-cancel walls purely to discourage exits and tax your time.",
-          "ipre_tags": ["I", "R"],
-          "claim_ids": ["CLM-07", "CLM-08"],
+          "ipre_tags": [
+            "I",
+            "R"
+          ],
+          "claim_ids": [
+            "CLM-07",
+            "CLM-08"
+          ],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.2
         },
         {
           "beat_id": "B17",
           "speaker": "narrator",
-          "narration": "Look at three U.S. health clubs tracked across 7,752 members. Folks locked into auto-renewing plans over 70 dollars monthly averaged 4.3 visits—paying over 17 dollars a workout despite a 10-dollar day pass. Over 80 percent overpaid, and after quitting, waited 2.31 full months to cancel.",
-          "ipre_tags": ["I", "R", "E"],
-          "claim_ids": ["CLM-06"],
+          "narration": "Look at three U.S. health clubs tracked across 7,752 members. Folks locked into auto-renewing plans over 70 dollars monthly averaged 4.3 visits\u2014paying over 17 dollars a workout despite a 10-dollar day pass. Over 80 percent overpaid, and after quitting, waited 2.31 full months to cancel.",
+          "ipre_tags": [
+            "I",
+            "R",
+            "E"
+          ],
+          "claim_ids": [
+            "CLM-06"
+          ],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.0
         }
@@ -342,11 +512,14 @@
       "pacing_mode": "standard",
       "target_wpm": 152,
       "music_stem": "investigative_tension",
-      "foley_cues": ["paper_slide", "stamp_impact"],
+      "foley_cues": [
+        "paper_slide",
+        "stamp_impact"
+      ],
       "color_script_frame": 8,
       "visual_direction": "Deep walnut Evidence Board pinned with three archival cards connected by crimson thread: Gray et al. Roach Motel taxonomy, Mathur et al. 11K-site crawl, and Nouwens et al. cookie asymmetry.",
       "visual_payload": {
-        "plate_file": "plate_dark_archive_maze.jpg",
+        "plate_file": "plate_3d_dark_vault.jpg",
         "board_title": "DARK PATTERN TAXONOMY & CRAWL AUDIT",
         "cards": [
           {
@@ -369,26 +542,44 @@
           }
         ],
         "causal_links": [
-          {"from": "CLM-09", "to": "CLM-10", "label": "Industrialized at scale"},
-          {"from": "CLM-10", "to": "CLM-11", "label": "+22-23pt lift via buried reject"}
+          {
+            "from": "CLM-09",
+            "to": "CLM-10",
+            "label": "Industrialized at scale"
+          },
+          {
+            "from": "CLM-10",
+            "to": "CLM-11",
+            "label": "+22-23pt lift via buried reject"
+          }
         ]
       },
       "beats": [
         {
           "beat_id": "B18",
           "speaker": "narrator",
-          "narration": "Software turned that gym paperwork into industrial clockwork. UX researchers mapped five dark-pattern strategies—like sneaking, forced action, nagging, and obstruction, the infamous Roach Motel where checking in takes one tap and leaving hits concrete.",
-          "ipre_tags": ["I", "R"],
-          "claim_ids": ["CLM-09"],
+          "narration": "Software turned that gym paperwork into industrial clockwork. UX researchers mapped five dark-pattern strategies\u2014like sneaking, forced action, nagging, and obstruction, the infamous Roach Motel where checking in takes one tap and leaving hits concrete.",
+          "ipre_tags": [
+            "I",
+            "R"
+          ],
+          "claim_ids": [
+            "CLM-09"
+          ],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.1
         },
         {
           "beat_id": "B19",
           "speaker": "narrator",
-          "narration": "Crawling 11,000 shopping sites across 53,000 product pages, scientists flagged 1,818 dark patterns on 1,254 stores—about 11.1 percent—including 140 countdown clocks that reset past zero and 234 deceptive scarcity notices, all before post-signup cancellation even starts.",
-          "ipre_tags": ["I", "R"],
-          "claim_ids": ["CLM-10"],
+          "narration": "Crawling 11,000 shopping sites across 53,000 product pages, scientists flagged 1,818 dark patterns on 1,254 stores\u2014about 11.1 percent\u2014including 140 countdown clocks that reset past zero and 234 deceptive scarcity notices, all before post-signup cancellation even starts.",
+          "ipre_tags": [
+            "I",
+            "R"
+          ],
+          "claim_ids": [
+            "CLM-10"
+          ],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.1
         },
@@ -396,8 +587,13 @@
           "beat_id": "B20",
           "speaker": "narrator",
           "narration": "Across 680 UK cookie pop-ups, only 11.8 percent kept accepting and rejecting equal. Simply burying Reject All one click deeper raised consent by 22 to 23 percentage points.",
-          "ipre_tags": ["I", "E"],
-          "claim_ids": ["CLM-11"],
+          "ipre_tags": [
+            "I",
+            "E"
+          ],
+          "claim_ids": [
+            "CLM-11"
+          ],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.0
         }
@@ -414,14 +610,19 @@
       "pacing_mode": "standard",
       "target_wpm": 150,
       "music_stem": "investigative_tension",
-      "foley_cues": ["switch_click"],
+      "foley_cues": [
+        "switch_click"
+      ],
       "color_script_frame": 9,
-      "visual_direction": "The Archon towers in his monolith cloak, rotating his crimson ocular dial while presenting a translucent glass contract to Pip, who is tangled waist-deep in unspooling receipts.",
+      "visual_direction": "Dark steel vault glowing with red caged lanterns: commanding white-suited White Lion Lord Aurelius adjusts his cufflink and extends a translucent glass contract down to receipt-tangled Pip.",
       "visual_payload": {
-        "plate_file": "plate_dark_archive_maze.jpg",
-        "characters": ["archon", "pip"],
+        "plate_file": "sc08_pose_a.jpg",
+        "characters": [
+          "aurelius",
+          "pip"
+        ],
         "emotions": {
-          "archon": "neutral",
+          "aurelius": "neutral",
           "pip": "angry"
         },
         "active_prop": "glass_contract_and_receipt_spool",
@@ -430,30 +631,42 @@
       "beats": [
         {
           "beat_id": "B21",
-          "speaker": "archon",
+          "speaker": "aurelius",
           "narration": "Nobody forced your signature, Pip. We never locked the door; we merely made staying the path of least effort.",
-          "ipre_tags": ["P", "E"],
+          "ipre_tags": [
+            "P",
+            "E"
+          ],
           "claim_ids": [],
           "pause_before_sec": 0.0,
-          "pause_after_sec": 0.2
+          "pause_after_sec": 0.2,
+          "plate_file": "sc08_pose_b.jpg"
         },
         {
           "beat_id": "B22",
           "speaker": "pip",
           "narration": "Worst magician alive! You hide the trapdoor, drain our wallets, and blame us for clapping!",
-          "ipre_tags": ["E", "R"],
+          "ipre_tags": [
+            "E",
+            "R"
+          ],
           "claim_ids": [],
           "pause_before_sec": 0.0,
-          "pause_after_sec": 0.2
+          "pause_after_sec": 0.2,
+          "plate_file": "sc08_pose_a.jpg"
         },
         {
           "beat_id": "B23",
           "speaker": "narrator",
-          "narration": "Here is what stunned investigators: if people despise Roach Motels and fake timers so deeply, why didn't consumers revolt—and why haven't tough global laws wiped them out yet?",
-          "ipre_tags": ["P", "R"],
+          "narration": "Here is what stunned investigators: if people despise Roach Motels and fake timers so deeply, why didn't consumers revolt\u2014and why haven't tough global laws wiped them out yet?",
+          "ipre_tags": [
+            "P",
+            "R"
+          ],
           "claim_ids": [],
           "pause_before_sec": 0.0,
-          "pause_after_sec": 0.0
+          "pause_after_sec": 0.0,
+          "plate_file": "sc08_pose_a.jpg"
         }
       ]
     },
@@ -468,18 +681,33 @@
       "pacing_mode": "standard",
       "target_wpm": 152,
       "music_stem": "curiosity_pulse",
-      "foley_cues": ["chalk_draw", "switch_click"],
+      "foley_cues": [
+        "chalk_draw",
+        "switch_click"
+      ],
       "color_script_frame": 10,
       "visual_direction": "Bold animated bar comparison illustrating Luguri & Strahilevitz (2021) randomized studies: 11.3% clean control vs 25.8% mild dark patterns vs 41.9% aggressive dark patterns.",
       "visual_payload": {
-        "plate_file": "plate_dark_archive_maze.jpg",
+        "plate_file": "plate_3d_dark_vault.jpg",
         "headline": "WHY MILD TRAPS OUTLIVE ANGER (CLM-12)",
         "callout_counter": "2.28x MILD LIFT (CLM-12)",
         "subtitle_safe": true,
         "bars": [
-          {"label": "Clean Choice Control", "value": 11.3, "display": "11.3%"},
-          {"label": "Mild Dark Patterns (Low Anger)", "value": 25.8, "display": "25.8%"},
-          {"label": "Aggressive Obstruction (High Anger)", "value": 41.9, "display": "41.9%"}
+          {
+            "label": "Clean Choice Control",
+            "value": 11.3,
+            "display": "11.3%"
+          },
+          {
+            "label": "Mild Dark Patterns (Low Anger)",
+            "value": 25.8,
+            "display": "25.8%"
+          },
+          {
+            "label": "Aggressive Obstruction (High Anger)",
+            "value": 41.9,
+            "display": "41.9%"
+          }
         ]
       },
       "beats": [
@@ -487,26 +715,41 @@
           "beat_id": "B24",
           "speaker": "narrator",
           "narration": "Legal scholars Jamie Luguri and Lior Strahilevitz tested that across two massive U.S. trials totaling more than five thousand adults.",
-          "ipre_tags": ["I", "P"],
-          "claim_ids": ["CLM-12"],
+          "ipre_tags": [
+            "I",
+            "P"
+          ],
+          "claim_ids": [
+            "CLM-12"
+          ],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.1
         },
         {
           "beat_id": "B25",
           "speaker": "narrator",
-          "narration": "Offered a dubious data-protection plan cleanly, only 11.3 percent signed up. Slipping in mild tricks—pre-checked boxes, subtle framing, and mild confirmshaming—more than doubled acceptance to 25.8 percent. Aggressive traps pushed it to 41.9 percent.",
-          "ipre_tags": ["I", "R"],
-          "claim_ids": ["CLM-12"],
+          "narration": "Offered a dubious data-protection plan cleanly, only 11.3 percent signed up. Slipping in mild tricks\u2014pre-checked boxes, subtle framing, and mild confirmshaming\u2014more than doubled acceptance to 25.8 percent. Aggressive traps pushed it to 41.9 percent.",
+          "ipre_tags": [
+            "I",
+            "R"
+          ],
+          "claim_ids": [
+            "CLM-12"
+          ],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.2
         },
         {
           "beat_id": "B26",
           "speaker": "narrator",
-          "narration": "Now look at the anger meter: aggressive walls triggered fierce consumer outrage, while mild traps caused barely a ripple—disproportionately steering less-educated shoppers without sparking a single complaint.",
-          "ipre_tags": ["I", "E"],
-          "claim_ids": ["CLM-12"],
+          "narration": "Now look at the anger meter: aggressive walls triggered fierce consumer outrage, while mild traps caused barely a ripple\u2014disproportionately steering less-educated shoppers without sparking a single complaint.",
+          "ipre_tags": [
+            "I",
+            "E"
+          ],
+          "claim_ids": [
+            "CLM-12"
+          ],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.0
         }
@@ -523,31 +766,77 @@
       "pacing_mode": "standard",
       "target_wpm": 152,
       "music_stem": "investigative_tension",
-      "foley_cues": ["map_ping", "stamp_impact"],
+      "foley_cues": [
+        "map_ping",
+        "stamp_impact"
+      ],
       "color_script_frame": 11,
       "visual_direction": "Transatlantic regulatory network map pulsing between Washington D.C. (FTC 4 categories), London (UK CMA 21 practices), Paris (OECD 7 categories), and Brussels (EU DSA Art. 25 ban).",
       "visual_payload": {
-        "plate_file": "plate_dark_archive_maze.jpg",
+        "plate_file": "plate_3d_dark_vault.jpg",
         "map_title": "GLOBAL WATCHDOG CRACKDOWN (2022-2024)",
         "points": [
-          {"name": "FTC (US)", "x": 0.22, "y": 0.45, "value": "4 Tactics", "claim_id": "CLM-14"},
-          {"name": "CMA (UK)", "x": 0.46, "y": 0.30, "value": "21 Patterns", "claim_id": "CLM-15"},
-          {"name": "OECD (PARIS)", "x": 0.56, "y": 0.56, "value": "7 Types", "claim_id": "CLM-16"},
-          {"name": "EU DSA A.25", "x": 0.76, "y": 0.36, "value": "2024 Ban", "claim_id": "CLM-17"}
+          {
+            "name": "FTC (US)",
+            "x": 0.22,
+            "y": 0.45,
+            "value": "4 Tactics",
+            "claim_id": "CLM-14"
+          },
+          {
+            "name": "CMA (UK)",
+            "x": 0.46,
+            "y": 0.3,
+            "value": "21 Patterns",
+            "claim_id": "CLM-15"
+          },
+          {
+            "name": "OECD (PARIS)",
+            "x": 0.56,
+            "y": 0.56,
+            "value": "7 Types",
+            "claim_id": "CLM-16"
+          },
+          {
+            "name": "EU DSA A.25",
+            "x": 0.76,
+            "y": 0.36,
+            "value": "2024 Ban",
+            "claim_id": "CLM-17"
+          }
         ],
         "trajectory_arcs": [
-          {"from": "FTC (US)", "to": "CMA (UK)", "flow_label": "2022 Enforcement Playbooks"},
-          {"from": "CMA (UK)", "to": "OECD (PARIS)", "flow_label": "7-Category Consensus"},
-          {"from": "OECD (PARIS)", "to": "EU DSA A.25", "flow_label": "Feb 2024 Platform Ban"}
+          {
+            "from": "FTC (US)",
+            "to": "CMA (UK)",
+            "flow_label": "2022 Enforcement Playbooks"
+          },
+          {
+            "from": "CMA (UK)",
+            "to": "OECD (PARIS)",
+            "flow_label": "7-Category Consensus"
+          },
+          {
+            "from": "OECD (PARIS)",
+            "to": "EU DSA A.25",
+            "flow_label": "Feb 2024 Platform Ban"
+          }
         ]
       },
       "beats": [
         {
           "beat_id": "B27",
           "speaker": "narrator",
-          "narration": "Watchdogs still mobilized worldwide. The FTC's staff report flagged four manipulative playbooks—like drip pricing and forced continuity—enforced under Section 5 and ROSCA. Britain's CMA cataloged 21 choice-architecture tricks across structure, information, and pressure, while the OECD mapped seven.",
-          "ipre_tags": ["I", "P"],
-          "claim_ids": ["CLM-14", "CLM-15", "CLM-16"],
+          "narration": "Watchdogs still mobilized worldwide. The FTC's staff report flagged four manipulative playbooks\u2014like drip pricing and forced continuity\u2014enforced under Section 5 and ROSCA. Britain's CMA cataloged 21 choice-architecture tricks across structure, information, and pressure, while the OECD mapped seven.",
+          "ipre_tags": [
+            "I",
+            "P"
+          ],
+          "claim_ids": [
+            "CLM-14",
+            "CLM-15",
+            "CLM-16"
+          ],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.1
         },
@@ -555,8 +844,13 @@
           "beat_id": "B28",
           "speaker": "narrator",
           "narration": "By February twenty twenty-four, Europe's Digital Services Act Article 25 prohibited online platforms from nagging users, distorting button prominence, or making service cancellation harder than subscribing.",
-          "ipre_tags": ["I", "P"],
-          "claim_ids": ["CLM-17"],
+          "ipre_tags": [
+            "I",
+            "P"
+          ],
+          "claim_ids": [
+            "CLM-17"
+          ],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.0
         }
@@ -573,11 +867,14 @@
       "pacing_mode": "standard",
       "target_wpm": 151,
       "music_stem": "investigative_tension",
-      "foley_cues": ["paper_slide", "stamp_impact"],
+      "foley_cues": [
+        "paper_slide",
+        "stamp_impact"
+      ],
       "color_script_frame": 11,
       "visual_direction": "Evidence board dossier zoomed onto the FTC Click-to-Cancel procedural vacatur stamp alongside EU DSA Art. 25 and FTC Section 5 / ROSCA enforcement pins.",
       "visual_payload": {
-        "plate_file": "plate_dark_archive_maze.jpg",
+        "plate_file": "plate_3d_dark_vault.jpg",
         "board_title": "RULEMAKING VACATUR & ACTIVE STATUTES",
         "cards": [
           {
@@ -600,25 +897,42 @@
           }
         ],
         "causal_links": [
-          {"from": "16 CFR Part 425", "to": "8th Circuit Ruling", "label": "Vacated July 2025"},
-          {"from": "8th Circuit Ruling", "to": "ROSCA + Sec. 5", "label": "Ongoing active enforcement"}
+          {
+            "from": "16 CFR Part 425",
+            "to": "8th Circuit Ruling",
+            "label": "Vacated July 2025"
+          },
+          {
+            "from": "8th Circuit Ruling",
+            "to": "ROSCA + Sec. 5",
+            "label": "Ongoing active enforcement"
+          }
         ]
       },
       "beats": [
         {
           "beat_id": "B29",
           "speaker": "narrator",
-          "narration": "In October twenty twenty-four, after over 16,000 public comments, the FTC finalized its Click-to-Cancel rule. Yet in July twenty twenty-five, the Eighth Circuit vacated it on procedural rulemaking grounds—leaving U.S. enforcement reliant on ROSCA, Section 5, and state auto-renewal laws.",
-          "ipre_tags": ["I", "R"],
-          "claim_ids": ["CLM-18", "CLM-14"],
+          "narration": "In October twenty twenty-four, after over 16,000 public comments, the FTC finalized its Click-to-Cancel rule. Yet in July twenty twenty-five, the Eighth Circuit vacated it on procedural rulemaking grounds\u2014leaving U.S. enforcement reliant on ROSCA, Section 5, and state auto-renewal laws.",
+          "ipre_tags": [
+            "I",
+            "R"
+          ],
+          "claim_ids": [
+            "CLM-18",
+            "CLM-14"
+          ],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.2
         },
         {
           "beat_id": "B30",
           "speaker": "narrator",
-          "narration": "Meanwhile, interfaces quickly pivot into polite gray patterns hovering just inside legal rules—leaving sharp, educated viewers still clicking stay at midnight.",
-          "ipre_tags": ["P", "R"],
+          "narration": "Meanwhile, interfaces slip into polite gray patterns inside legal rules\u2014catching tired minds on the couch clicking Stay just to get some sleep.",
+          "ipre_tags": [
+            "P",
+            "R"
+          ],
           "claim_ids": [],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.0
@@ -636,22 +950,48 @@
       "pacing_mode": "decelerated",
       "target_wpm": 135,
       "music_stem": "investigative_tension",
-      "foley_cues": ["switch_click", "stamp_impact"],
+      "foley_cues": [
+        "switch_click",
+        "stamp_impact"
+      ],
       "color_script_frame": 12,
       "visual_direction": "TWIST 2 (~6:20) AFTER 1.5s TOTAL SILENCE: Deep crisis slate with single crimson vector. Isometric Cognitive Bandwidth Meter draining as 6 jam options (30% buy) split into 24 labyrinth options (3% buy), looping exhausted users back onto AUTO-RENEW.",
       "visual_payload": {
-        "plate_file": "plate_dark_archive_maze.jpg",
+        "plate_file": "plate_3d_dark_vault.jpg",
         "diagram_title": "TWIST 2: COGNITIVE BANDWIDTH TAX (CLM-08 / CLM-13)",
         "mechanism_title": "Choice Overload Drains Executive Exit Bandwidth",
         "host_char": "aldous",
         "nodes": [
-          {"label": "6 OPTIONS", "metric": "30% DECIDED", "role": "manageable_set", "claim_id": "CLM-13"},
-          {"label": "24 OPTIONS", "metric": "3% PARALYSIS", "role": "overload_trap", "claim_id": "CLM-13"},
-          {"label": "FATIGUED EXIT", "metric": "TAP 'STAY'", "role": "sludge_harvest", "claim_id": "CLM-08"}
+          {
+            "label": "6 OPTIONS",
+            "metric": "30% DECIDED",
+            "role": "manageable_set",
+            "claim_id": "CLM-13"
+          },
+          {
+            "label": "24 OPTIONS",
+            "metric": "3% PARALYSIS",
+            "role": "overload_trap",
+            "claim_id": "CLM-13"
+          },
+          {
+            "label": "FATIGUED EXIT",
+            "metric": "TAP 'STAY'",
+            "role": "sludge_harvest",
+            "claim_id": "CLM-08"
+          }
         ],
         "causal_edges": [
-          {"from": "6 OPTIONS", "to": "24 OPTIONS", "flow_label": "4x branching complexity"},
-          {"from": "24 OPTIONS", "to": "FATIGUED EXIT", "flow_label": "cognitive battery flat"}
+          {
+            "from": "6 OPTIONS",
+            "to": "24 OPTIONS",
+            "flow_label": "4x branching complexity"
+          },
+          {
+            "from": "24 OPTIONS",
+            "to": "FATIGUED EXIT",
+            "flow_label": "cognitive battery flat"
+          }
         ]
       },
       "beats": [
@@ -659,26 +999,43 @@
           "beat_id": "B31",
           "speaker": "narrator",
           "narration": "Here is the twist nobody warns you about: awareness isn't infinite willpower when an interface taxes your brain.",
-          "ipre_tags": ["I", "R", "E"],
-          "claim_ids": ["CLM-08"],
+          "ipre_tags": [
+            "I",
+            "R",
+            "E"
+          ],
+          "claim_ids": [
+            "CLM-08"
+          ],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.2
         },
         {
           "beat_id": "B32",
           "speaker": "narrator",
-          "narration": "Psychologists Iyengar and Lepper exposed why at an upscale grocery jam table. Twenty-four flavors pulled 60 percent of passersby—145 of 242 shoppers—versus 40 percent at six jars. Yet 30 percent facing six options bought jam, while only 3 percent bought from twenty-four.",
-          "ipre_tags": ["I", "R"],
-          "claim_ids": ["CLM-13"],
+          "narration": "Psychologists Iyengar and Lepper exposed why at an upscale grocery jam table. Twenty-four flavors pulled 60 percent of passersby\u2014145 of 242 shoppers\u2014versus 40 percent at six jars. Yet 30 percent facing six options bought jam, while only 3 percent bought from twenty-four.",
+          "ipre_tags": [
+            "I",
+            "R"
+          ],
+          "claim_ids": [
+            "CLM-13"
+          ],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.2
         },
         {
           "beat_id": "B33",
           "speaker": "narrator",
-          "narration": "Cass Sunstein calls this hidden toll a cognitive bandwidth tax. Multiply pause plans, discount offers, and confusing menus, and your executive battery drains flat—so you tap Stay just to escape the room.",
-          "ipre_tags": ["P", "E"],
-          "claim_ids": ["CLM-08", "CLM-13"],
+          "narration": "Cass Sunstein calls this hidden toll a cognitive bandwidth tax. Multiply pause plans, discount offers, and confusing menus, and your executive battery drains flat\u2014so you tap Stay just to escape the room.",
+          "ipre_tags": [
+            "P",
+            "E"
+          ],
+          "claim_ids": [
+            "CLM-08",
+            "CLM-13"
+          ],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.0
         }
@@ -695,15 +1052,21 @@
       "pacing_mode": "standard",
       "target_wpm": 150,
       "music_stem": "climactic_bloom",
-      "foley_cues": ["stamp_impact", "paper_slide"],
+      "foley_cues": [
+        "stamp_impact",
+        "paper_slide"
+      ],
       "color_script_frame": 13,
-      "visual_direction": "Chiaroscuro indigo vs molten gold showdown. The Archon adjusts his glowing crimson eye; Mira plants her boots wide and slams open her amber-pinned ledger notebook, cracking his glass contract.",
+      "visual_direction": "High-contrast showdown across the glass clockwork gear table: determined Reynard the Fox leans forward in warm amber light to confront cool ivory-suited Lord Aurelius over his glowing blueprint ledger.",
       "visual_payload": {
-        "plate_file": "plate_clockwork_mechanism.jpg",
-        "characters": ["mira", "archon"],
+        "plate_file": "sc13_pose_a.jpg",
+        "characters": [
+          "reynard",
+          "aurelius"
+        ],
         "emotions": {
-          "mira": "angry",
-          "archon": "neutral"
+          "reynard": "angry",
+          "aurelius": "neutral"
         },
         "active_prop": "amber_ledger_vs_glass_contract",
         "callout_label": "ENGINEERED EXHAUSTION EXPOSED"
@@ -711,30 +1074,44 @@
       "beats": [
         {
           "beat_id": "B34",
-          "speaker": "archon",
-          "narration": "Overwhelmed minds welcome structured friction, Mira. Our layers merely spare indecisive customers from costly, hasty mistakes.",
-          "ipre_tags": ["R", "E"],
+          "speaker": "aurelius",
+          "narration": "Overwhelmed minds welcome structured friction, Reynard. Our layers merely spare indecisive customers from costly, hasty mistakes.",
+          "ipre_tags": [
+            "R",
+            "E"
+          ],
           "claim_ids": [],
           "pause_before_sec": 0.0,
-          "pause_after_sec": 0.1
+          "pause_after_sec": 0.1,
+          "plate_file": "sc13_pose_a.jpg"
         },
         {
           "beat_id": "B35",
-          "speaker": "mira",
-          "narration": "No—you're harvesting the exact fatigue you built! Hide one Reject switch, and consent leaps 22 percentage points while you blame human laziness.",
-          "ipre_tags": ["P", "E"],
-          "claim_ids": ["CLM-11", "CLM-12"],
+          "speaker": "reynard",
+          "narration": "No\u2014you're harvesting the exact fatigue you built! Hide one Reject switch, and consent leaps 22 percentage points while you blame human laziness.",
+          "ipre_tags": [
+            "P",
+            "E"
+          ],
+          "claim_ids": [
+            "CLM-11",
+            "CLM-12"
+          ],
           "pause_before_sec": 0.0,
-          "pause_after_sec": 0.2
+          "pause_after_sec": 0.2,
+          "plate_file": "sc13_pose_b.jpg"
         },
         {
           "beat_id": "B36",
           "speaker": "narrator",
-          "narration": "And that's why Archon's machine only cracks the moment one ordinary shopper translates the blueprint before clicking—turning confusion into instant x-ray vision.",
-          "ipre_tags": ["P"],
+          "narration": "And that's why Aurelius's machine only cracks the moment one ordinary shopper translates the blueprint before clicking\u2014turning confusion into instant x-ray vision.",
+          "ipre_tags": [
+            "P"
+          ],
           "claim_ids": [],
           "pause_before_sec": 0.0,
-          "pause_after_sec": 0.0
+          "pause_after_sec": 0.0,
+          "plate_file": "sc13_pose_a.jpg"
         }
       ]
     },
@@ -749,14 +1126,16 @@
       "pacing_mode": "standard",
       "target_wpm": 150,
       "music_stem": "climactic_bloom",
-      "foley_cues": ["switch_click"],
+      "foley_cues": [
+        "switch_click"
+      ],
       "color_script_frame": 15,
       "visual_direction": "Luminous dawn gold rule wipes cleanly across nocturnal indigo frame: 'ACT III: THE 3-SECOND FRICTION AUDIT'.",
       "visual_payload": {
-        "plate_file": "plate_clockwork_mechanism.jpg",
+        "plate_file": "plate_3d_clockwork_hall.jpg",
         "chapter_number": "03",
-        "act_cue": "7:15 • ACT III TOOLKIT",
-        "chapter_tag": "ACT III • STRUCTURAL X-RAY VISION",
+        "act_cue": "7:15 \u2022 ACT III TOOLKIT",
+        "chapter_tag": "ACT III \u2022 STRUCTURAL X-RAY VISION",
         "card_title": "THE 3-SECOND FRICTION AUDIT",
         "card_subtitle": "Three Instant Checks Before Your Thumb Moves"
       },
@@ -764,8 +1143,11 @@
         {
           "beat_id": "B37",
           "speaker": "narrator",
-          "narration": "You can't rewrite Silicon Valley's menus, and you don't need to wait for courtrooms. You just need three quick checks before your thumb moves—before decision fatigue ever begins.",
-          "ipre_tags": ["P", "E"],
+          "narration": "You can't rewrite Silicon Valley's menus, and you don't need to wait for courtrooms. You just need three quick checks before your thumb moves\u2014before decision fatigue ever begins.",
+          "ipre_tags": [
+            "P",
+            "E"
+          ],
           "claim_ids": [],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.0
@@ -783,40 +1165,78 @@
       "pacing_mode": "standard",
       "target_wpm": 151,
       "music_stem": "curiosity_pulse",
-      "foley_cues": ["chalk_draw", "switch_click"],
+      "foley_cues": [
+        "chalk_draw",
+        "switch_click"
+      ],
       "color_script_frame": 16,
-      "visual_direction": "Crisp dawn-slate isometric toolkit diagram illuminating three interlocking inspection checks with Mira holding her amber ledger in the corner.",
+      "visual_direction": "Crisp dawn-slate isometric toolkit diagram illuminating three interlocking inspection checks with Reynard holding her amber ledger in the corner.",
       "visual_payload": {
-        "plate_file": "plate_dawn_clarity.jpg",
+        "plate_file": "plate_3d_dawn_terrace.jpg",
         "diagram_title": "MIRA'S 3-SECOND FRICTION AUDIT",
         "mechanism_title": "Pre-Click Structural Radar Sequence",
-        "host_char": "mira",
+        "host_char": "reynard",
         "nodes": [
-          {"label": "1. EXIT PARITY", "metric": "SAME CLICKS?", "role": "symmetry_check", "claim_id": "CLM-17"},
-          {"label": "2. ZERO ACTION", "metric": "WHO WINS?", "role": "inertia_audit", "claim_id": "CLM-07"},
-          {"label": "3. TIMER CHECK", "metric": "FAKE TIMER?", "role": "timer_probe", "claim_id": "CLM-10"}
+          {
+            "label": "1. EXIT PARITY",
+            "metric": "SAME CLICKS?",
+            "role": "symmetry_check",
+            "claim_id": "CLM-17"
+          },
+          {
+            "label": "2. ZERO ACTION",
+            "metric": "WHO WINS?",
+            "role": "inertia_audit",
+            "claim_id": "CLM-07"
+          },
+          {
+            "label": "3. TIMER CHECK",
+            "metric": "FAKE TIMER?",
+            "role": "timer_probe",
+            "claim_id": "CLM-10"
+          }
         ],
         "causal_edges": [
-          {"from": "1. EXIT PARITY", "to": "2. ZERO ACTION", "flow_label": "1s check"},
-          {"from": "2. ZERO ACTION", "to": "3. TIMER CHECK", "flow_label": "3s clear"}
+          {
+            "from": "1. EXIT PARITY",
+            "to": "2. ZERO ACTION",
+            "flow_label": "1s check"
+          },
+          {
+            "from": "2. ZERO ACTION",
+            "to": "3. TIMER CHECK",
+            "flow_label": "3s clear"
+          }
         ]
       },
       "beats": [
         {
           "beat_id": "B38",
-          "speaker": "mira",
+          "speaker": "reynard",
           "narration": "Check one: Entry-Exit Symmetry. Before starting any trial, inspect where Cancel lives. If joining takes one tap and leaving hides behind phone queues or nested menus, treat the doorway as a trap.",
-          "ipre_tags": ["I", "P"],
-          "claim_ids": ["CLM-09", "CLM-17"],
+          "ipre_tags": [
+            "I",
+            "P"
+          ],
+          "claim_ids": [
+            "CLM-09",
+            "CLM-17"
+          ],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.1
         },
         {
           "beat_id": "B39",
-          "speaker": "mira",
-          "narration": "Check two: Default Ownership—if I take zero action next month, who collects my money? Check three: Urgency Reset—open a clean private browser tab. If that expiring clock jumps right back to ten minutes, the panic is fake.",
-          "ipre_tags": ["I", "P"],
-          "claim_ids": ["CLM-07", "CLM-10"],
+          "speaker": "reynard",
+          "narration": "Check two: Default Ownership\u2014if I take zero action next month, who collects my money? Check three: Urgency Reset\u2014open a clean private browser tab. If that expiring clock jumps right back to ten minutes, the panic is fake.",
+          "ipre_tags": [
+            "I",
+            "P"
+          ],
+          "claim_ids": [
+            "CLM-07",
+            "CLM-10"
+          ],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.0
         }
@@ -833,14 +1253,19 @@
       "pacing_mode": "decelerated",
       "target_wpm": 136,
       "music_stem": "intimate_piano",
-      "foley_cues": ["switch_click"],
+      "foley_cues": [
+        "switch_click"
+      ],
       "color_script_frame": 17,
-      "visual_direction": "GRAND PAYOFF: Warm morning light sweeps the Clockwork Archive. The padlocked brass Exit gate snaps effortlessly open beside the 1-Click archway as Mira smiles beside a quietly approving Aldous.",
+      "visual_direction": "GRAND PAYOFF & GENTLE INVITE: Golden sunrise bathes the clockwork observatory terrace behind the unlocked brass vault gate. Smiling Reynard and Aldous share the dawn horizon before Reynard turns warmly to the viewer.",
       "visual_payload": {
-        "plate_file": "plate_dawn_clarity.jpg",
-        "characters": ["mira", "aldous"],
+        "plate_file": "sc16_pose_a.jpg",
+        "characters": [
+          "reynard",
+          "aldous"
+        ],
         "emotions": {
-          "mira": "happy",
+          "reynard": "happy",
           "aldous": "happy"
         },
         "active_prop": "open_ledger_and_brass_chronometer",
@@ -850,20 +1275,46 @@
         {
           "beat_id": "B40",
           "speaker": "narrator",
-          "narration": "So the next time one easy click drops you inside an endless exit maze, stop blaming your willpower.",
-          "ipre_tags": ["P", "E"],
+          "narration": "So the next time one easy click drops you inside an endless exit maze, take a breath\u2014and stop blaming your willpower.",
+          "ipre_tags": [
+            "P",
+            "E"
+          ],
           "claim_ids": [],
           "pause_before_sec": 0.4,
-          "pause_after_sec": 0.2
+          "pause_after_sec": 0.2,
+          "plate_file": "sc16_pose_a.jpg"
         },
         {
           "beat_id": "B41",
           "speaker": "narrator",
-          "narration": "Humanity built default switches to rescue retirement savings and human lives—and commerce bolted the exit door shut simply to tax your exhaustion. Once you spot those tilted gears beneath the floor, no room can trap you twice.",
-          "ipre_tags": ["I", "P", "E"],
-          "claim_ids": ["CLM-03", "CLM-07", "CLM-13"],
+          "narration": "Humanity built default switches to rescue retirement savings and human lives\u2014and commerce bolted the exit door shut simply to tax your exhaustion. Once you spot those tilted gears beneath the floor, no room can trap you twice.",
+          "ipre_tags": [
+            "I",
+            "P",
+            "E"
+          ],
+          "claim_ids": [
+            "CLM-03",
+            "CLM-07",
+            "CLM-13"
+          ],
           "pause_before_sec": 0.0,
-          "pause_after_sec": 0.2
+          "pause_after_sec": 0.2,
+          "plate_file": "sc16_pose_c.jpg"
+        },
+        {
+          "beat_id": "B42",
+          "speaker": "reynard",
+          "narration": "If you've ever stared at a midnight charge thinking only you felt exhausted\u2014pull up a chair and subscribe gently here. One hidden machine at a time.",
+          "ipre_tags": [
+            "E",
+            "P"
+          ],
+          "claim_ids": [],
+          "pause_before_sec": 0.25,
+          "pause_after_sec": 0.25,
+          "plate_file": "sc16_pose_b.jpg"
         }
       ]
     },
@@ -878,23 +1329,28 @@
       "pacing_mode": "standard",
       "target_wpm": 152,
       "music_stem": "curiosity_pulse",
-      "foley_cues": ["map_ping"],
+      "foley_cues": [
+        "map_ping"
+      ],
       "color_script_frame": 18,
       "visual_direction": "Zero-friction End-Screen Bridge framing Episode 2 split aircraft cabin graphic (Row 14A vs Row 14B) cleanly above the End-Screen card zone.",
       "visual_payload": {
-        "plate_file": "plate_clockwork_mechanism.jpg",
+        "plate_file": "plate_3d_dawn_terrace.jpg",
         "chapter_number": "EP02",
         "act_cue": "END-SCREEN BRIDGE",
-        "chapter_tag": "NEXT FILE • EPISODE 02",
+        "chapter_tag": "NEXT FILE \u2022 EPISODE 02",
         "card_title": "WHY EVERY SEAT ON THE SAME PLANE COSTS A DIFFERENT PRICE",
         "card_subtitle": "Click right here to enter the Dynamic Pricing Engine."
       },
       "beats": [
         {
-          "beat_id": "B42",
+          "beat_id": "B43",
           "speaker": "narrator",
-          "narration": "Friction only controls what it costs to leave. Wait until you meet the dynamic yield engine deciding what you pay just to sit down—starting with why two strangers sitting elbow-to-elbow in rows fourteen-A and fourteen-B paid wildly different fares, and why that same pricing software is coming straight to your local grocery aisle next. Open that file right here.",
-          "ipre_tags": ["P", "E"],
+          "narration": "Friction only controls what it costs to leave. Wait until you meet the dynamic yield engine deciding what you pay just to sit down\u2014starting with why two strangers sitting elbow-to-elbow in rows fourteen-A and fourteen-B paid wildly different fares, and why that same pricing software is coming straight to your local grocery aisle next. Open that file right here.",
+          "ipre_tags": [
+            "P",
+            "E"
+          ],
           "claim_ids": [],
           "pause_before_sec": 0.0,
           "pause_after_sec": 0.4

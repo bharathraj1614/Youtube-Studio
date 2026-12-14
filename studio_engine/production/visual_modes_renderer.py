@@ -9,7 +9,81 @@ from typing import Any
 import cairo
 import numpy as np
 
-from studio_engine.production.rig_2d_on_twos import CHARCOAL_CONTOUR_HEX, draw_character_pose, hex_to_rgba
+from PIL import Image
+
+from studio_engine.production.rig_2d_on_twos import CHARCOAL_CONTOUR_HEX, hex_to_rgba
+
+_MEDALLION_CACHE: dict[tuple[str, int], cairo.ImageSurface | None] = {}
+_HOST_ALIAS_MAP = {"mira": "reynard", "archon": "aurelius"}
+
+
+def _get_3d_host_medallion_surface(host_id: str, size_px: int = 128) -> cairo.ImageSurface | None:
+    resolved = _HOST_ALIAS_MAP.get(host_id.lower(), host_id.lower())
+    cache_key = (resolved, size_px)
+    if cache_key in _MEDALLION_CACHE:
+        return _MEDALLION_CACHE[cache_key]
+
+    candidates = [
+        Path.cwd() / "episodes" / "ep01_pilot" / "assets" / "characters" / f"char_ref_{resolved}.jpg",
+        Path.cwd() / "studio_bible" / "assets" / f"char_ref_{resolved}.jpg",
+    ]
+    src_path = next((p for p in candidates if p.is_file()), None)
+    if src_path is None:
+        _MEDALLION_CACHE[cache_key] = None
+        return None
+
+    with Image.open(src_path) as im:
+        rgb = im.convert("RGB")
+        w_s, h_s = rgb.size
+        # Tight upper-body/head portrait framing so face reads crystal clear inside medallion
+        cropped = rgb.crop((int(w_s * 0.14), int(h_s * 0.04), int(w_s * 0.86), int(h_s * 0.76)))
+        resized = cropped.resize((size_px, size_px), Image.Resampling.LANCZOS)
+        arr = np.asarray(resized, dtype=np.uint8)
+
+    bgra = np.empty((size_px, size_px, 4), dtype=np.uint8)
+    bgra[:, :, :3] = arr[:, :, ::-1]
+    bgra[:, :, 3] = 255
+    surf = cairo.ImageSurface.create_for_data(bgra.copy(), cairo.FORMAT_ARGB32, size_px, size_px)
+    _MEDALLION_CACHE[cache_key] = surf
+    return surf
+
+
+def _draw_3d_host_medallion(
+    ctx: cairo.Context,
+    host_id: str,
+    cx: float,
+    cy: float,
+    radius: float,
+    rms: float,
+    accent_hex: str,
+) -> None:
+    size_px = int(radius * 2)
+    surf = _get_3d_host_medallion_surface(host_id, size_px=size_px)
+    if surf is None:
+        return
+
+    # Subtle RMS audio pulse aura behind brass medallion ring
+    if rms > 0.06:
+        ctx.arc(cx, cy, radius + 7.0 + rms * 9.0, 0, 2 * math.pi)
+        ctx.set_source_rgba(*hex_to_rgba(accent_hex, min(0.55, 0.18 + rms * 0.45)))
+        ctx.fill()
+
+    ctx.save()
+    ctx.arc(cx, cy, radius, 0, 2 * math.pi)
+    ctx.clip()
+    ctx.set_source_surface(surf, cx - radius, cy - radius)
+    ctx.paint()
+    ctx.restore()
+
+    ctx.arc(cx, cy, radius, 0, 2 * math.pi)
+    ctx.set_source_rgba(*hex_to_rgba(CHARCOAL_CONTOUR_HEX, 1.0))
+    ctx.set_line_width(6.0)
+    ctx.stroke()
+
+    ctx.arc(cx, cy, radius - 3.0, 0, 2 * math.pi)
+    ctx.set_source_rgba(*hex_to_rgba(accent_hex, 0.96))
+    ctx.set_line_width(3.0)
+    ctx.stroke()
 
 
 def _draw_rounded_rect(ctx: cairo.Context, x: float, y: float, w: float, h: float, r: float) -> None:
@@ -52,62 +126,49 @@ def _draw_card_text(ctx: cairo.Context, text: str, x: float, y: float, max_w: fl
 
 
 def _render_character_performance(ctx: cairo.Context, w: int, h: int, scene: dict[str, Any], pose_step: int, scene_t: float, rms: float, accent_hex: str) -> None:
+    """Mode 1: Unified Stylized-3D Character Scene overlay (volumetric bokeh dust motes + sleek callout pill; ZERO 2D flat cutouts)."""
     payload = scene.get("visual_payload", {})
-    cast_ids = payload.get("characters", ["mira"])
-    emotions = payload.get("emotions", {})
-    vertical = h > w
+    t_twos = pose_step / 12.0
 
-    # Subtle architectural stage plinth & volumetric light ray
+    # Gentle atmospheric light-shaft glow harmonized with the 3D scene's natural key light
     ctx.save()
-    ctx.move_to(w * 0.15, 0)
-    ctx.line_to(w * 0.55, 0)
-    ctx.line_to(w * 0.85, h)
-    ctx.line_to(w * 0.05, h)
+    ctx.move_to(w * 0.08, 0)
+    ctx.line_to(w * 0.46, 0)
+    ctx.line_to(w * 0.78, h)
+    ctx.line_to(0, h)
     ctx.close_path()
-    ctx.set_source_rgba(*hex_to_rgba(accent_hex, 0.08))
+    ctx.set_source_rgba(*hex_to_rgba(accent_hex, 0.025 + min(0.02, rms * 0.025)))
     ctx.fill()
     ctx.restore()
 
-    ground_y = h * (0.76 if not vertical else 0.72)
-    if len(cast_ids) == 1:
-        draw_character_pose(
-            ctx,
-            cast_ids[0],
-            w * 0.50,
-            ground_y,
-            scale=(1.35 if not vertical else 1.25),
-            pose_step=pose_step,
-            emotion=emotions.get(cast_ids[0], "neutral"),
-            rms_amp=rms,
-            angle="three_quarter_right",
-        )
-    else:
-        spacing = w * (0.23 if not vertical else 0.25)
-        for idx, cid in enumerate(cast_ids[:2]):
-            cx = w * 0.50 + (-spacing if idx == 0 else spacing)
-            draw_character_pose(
-                ctx,
-                cid,
-                cx,
-                ground_y,
-                scale=(1.22 if not vertical else 1.05),
-                pose_step=pose_step + idx * 7,
-                emotion=emotions.get(cid, "neutral"),
-                rms_amp=rms if idx == 0 else rms * 0.25,
-                angle="three_quarter_right" if idx == 0 else "front",
-            )
+    # Drifting golden cinema dust motes across 3D volumetric rays (alive subtle optical depth)
+    for i in range(26):
+        seed = (i * 1.6180339) % 1.0
+        mx = ((seed * 1.15 + t_twos * (0.012 + (i % 4) * 0.004)) % 1.0) * w
+        my = (((i * 0.29 + math.sin(t_twos * 0.9 + i) * 0.03) % 0.88)) * h
+        rad = 2.0 + (i % 4) * 1.4
+        alpha = 0.05 + 0.07 * (0.5 + 0.5 * math.sin(t_twos * 1.7 + i * 2.1))
+        ctx.arc(mx, my, rad, 0, 2 * math.pi)
+        ctx.set_source_rgba(*hex_to_rgba(accent_hex, alpha))
+        ctx.fill()
 
-    # Diegetic callout banner top-left (never colliding with bottom subtitle zone)
+    # Minimal diegetic chapter/topic pill tucked high top-left (never collides with faces or bottom captions)
     callout = payload.get("callout_label")
     if callout:
-        bx, by = w * 0.05, h * 0.08
-        _draw_rounded_rect(ctx, bx, by, min(w * 0.48, 720), 62, 10)
-        ctx.set_source_rgba(0.06, 0.09, 0.14, 0.82)
+        label_str = str(callout).upper()
+        ctx.select_font_face("DejaVu Sans", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+        fsize = 19 if w > h else 17
+        ctx.set_font_size(fsize)
+        tw = ctx.text_extents(label_str).width
+        bx, by = w * 0.04, h * 0.045
+        pill_w = min(w * 0.56, tw + 38)
+        _draw_rounded_rect(ctx, bx, by, pill_w, 42, 10)
+        ctx.set_source_rgba(0.05, 0.08, 0.13, 0.72)
         ctx.fill_preserve()
-        ctx.set_source_rgba(*hex_to_rgba(accent_hex, 0.9))
-        ctx.set_line_width(3.0)
+        ctx.set_source_rgba(*hex_to_rgba(accent_hex, 0.85))
+        ctx.set_line_width(2.2)
         ctx.stroke()
-        _draw_card_text(ctx, str(callout).upper(), bx + 20, by + 40, 660, 24, bold=True, color=hex_to_rgba(accent_hex, 1.0))
+        _draw_card_text(ctx, label_str, bx + 18, by + 28, pill_w - 32, fsize, bold=True, color=hex_to_rgba(accent_hex, 1.0))
 
 
 def _render_isometric_diagram(ctx: cairo.Context, w: int, h: int, scene: dict[str, Any], pose_step: int, scene_t: float, rms: float, accent_hex: str) -> None:
@@ -200,9 +261,17 @@ def _render_isometric_diagram(ctx: cairo.Context, w: int, h: int, scene: dict[st
         _draw_card_text(ctx, node.get("label", ""), cx - cw / 2 + 20, cy - 16, cw - 40, 22, bold=True)
         _draw_card_text(ctx, node.get("metric", ""), cx - cw / 2 + 20, cy + 28, cw - 40, 26, bold=True, color=hex_to_rgba(accent_hex, 1.0))
 
-    # Mini character host at bottom right corner reacting to diagram
+    # Circular Stylized-3D Character Portrait Medallion at bottom right reacting to diagram speech RMS
     if not vertical:
-        draw_character_pose(ctx, payload.get("host_char", "aldous"), bx + bw - 70, by + bh + 18, scale=0.62, pose_step=pose_step, emotion="surprised", rms_amp=rms)
+        _draw_3d_host_medallion(
+            ctx,
+            payload.get("host_char", "aldous"),
+            bx + bw - 68,
+            by + bh - 8,
+            radius=58.0,
+            rms=rms,
+            accent_hex=accent_hex,
+        )
 
 
 def _render_animated_map(ctx: cairo.Context, w: int, h: int, scene: dict[str, Any], pose_step: int, scene_t: float, rms: float, accent_hex: str) -> None:

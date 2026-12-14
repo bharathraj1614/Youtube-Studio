@@ -21,13 +21,13 @@ Design 4 recurring core cast members using the Blueprint's **Decision Engine** (
 Every cast member requires: `one_sentence_core` (<=15 words), `driving_desire`, `fatal_flaw`, `pressure_response`, and `signature_quote`. Close Tab 2 with a complete **4x4 Relationship Dynamics Matrix** mapping every character's private opinion of every other character.
 
 ### Tab 3: Visual DNA, Shape Language & Studio Model Sheets (`studio_bible/tab3_visual_dna_model_sheets.md`)
-Enforce Disney/Pixar craft standards and export visual proof sheets into `studio_bible/assets/`:
-- **Shape Language Grammar**: Contrast `circle` (warmth), `square` (stubborn stability), `triangle` (ambition/tension/danger).
-- **Pure Black Silhouette & Grayscale Test**: Strip interior detail and verify 100% instant cast differentiation.
-- **Proportion & Line-Weight Blueprint**: Head-to-body ratio, stroke weights, baseline height chart.
-- **Asymmetric Early-Warning Anchor Details**: 1–2 immutable small asymmetric traits per character (e.g., single left hoop, notched spectacle rim, crooked scarf tail, cracked dial monocle) that expose drift immediately.
-- **5-Angle Turnaround**, **6-State Expression + Micro-Expression Matrix**, **3–5 Action Poses**, **5–8 Locked Hex Swatches**, and **Always / Never Rules**.
-- **CRITICAL**: Outer contour MUST be warm charcoal-espresso (`#231F20` or `#2B2523`) — **NEVER `#000000` digital black**.
+Enforce Pixar / Zootopia-caliber **Iconic Stylized-3D Character Craft** and export visual proof sheets into `studio_bible/assets/`:
+- **Unified Stylized-3D Blending Law**: NEVER paste flat 2D geometric shapes onto 3D sets. Lock **Master 3D Character Reference Portraits (`char_ref_<id>.jpg`)** first and render all character scenes conditioned on those references so fur/feathers, tailored cloth, contact shadows, and 50mm lens lighting match the 3D background seamlessly.
+- **Iconic Anthropomorphic Shape Language**: Distinct silhouette charisma (e.g., sly warm Fox Investigator, dignified Horned Owl Archivist, wide-eyed Coral-Scarf Otter, imposing White-Suited Lion Mogul) blending circle warmth, square stability, and triangular/monolith gravitas.
+- **Pure Charcoal Silhouette & Grayscale Test**: Strip interior detail and verify 100% instant cast differentiation.
+- **Asymmetric Early-Warning Anchor Details**: 1–2 immutable small asymmetric traits per character (left-ear tip notch, notched blue left spectacle rim, crooked coral scarf tail, glowing crimson right-eye monocle) that expose drift immediately.
+- **Multi-Angle Turnaround**, **6-State Expression Matrix**, **Action Poses**, **5–8 Locked Hex Swatches**, and **Always / Never Rules**.
+- **CRITICAL**: Shadow contours MUST use warm charcoal-espresso (`#231F20`) — **NEVER `#000000` digital black**.
 
 ### Tab 4: Pixar-Style Color Script & Emotional Lighting Map (`studio_bible/tab4_color_script_lighting_map.md`)
 Document emotional lighting transitions: cool clinical blues/teals for Act 1 curiosity -> warm golden ambers for human stakes -> desaturated background with single high-contrast hazard accent at 3:00/6:00 crises -> expanded luminance for Act 3 Grand Payoff.
@@ -35,8 +35,8 @@ Document emotional lighting transitions: cool clinical blues/teals for Act 1 cur
 ### Tab 5: Cross-Episode Consistency & Hybrid Pipeline Governance (`studio_bible/tab5_consistency_pipeline_governance.md` & `studio_bible/asset_locks.json`)
 Enforce the **Four-Layer Identity Storage Protocol**:
 1. Locked Text Spec & 5–7 token Style Bible (zero synonym drift).
-2. Separated Character Ground Truth Pack vs. Environment Style Boards + Anchor Keyframes.
-3. Hard Identity Lock via human-authored 2D/3D programmatic rigs.
+2. Master Stylized-3D Character Reference Portraits (`char_ref_*.jpg`) + Reference-Conditioned Multi-Pose Keyframes sharing unified 3D environment lighting.
+3. Hard Identity Lock via locked Master References + deterministic medallion/overlay engine.
 4. Sequential Version Locks (`character vX -> location vX -> wardrobe vX -> voice vX`) + **Rejection Log** + **7-Axis Stress-Test Matrix** + **Voice & Persona Compliance Sheet**.
 
 ### Tab 6: Legal IP Vault & Merchandising Readiness (`studio_bible/tab6_legal_ip_vault_merch_readiness.md`)

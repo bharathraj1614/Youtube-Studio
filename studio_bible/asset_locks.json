@@ -1,49 +1,49 @@
 {
   "series_title": "The Clockwork Archive & Decision Engine",
   "style_bible_tokens": [
-    "tactile-2.5d",
-    "editorial-cinema",
+    "stylized-3d-tactile-cinema",
+    "unified-3d-lighting",
+    "iconic-anthropomorphic-cast",
     "charcoal-espresso-contour",
-    "cold-press-paper",
-    "on-twos-animation",
-    "halftone-cel-shadow"
+    "50mm-rack-focus-depth",
+    "cold-press-paper-grade"
   ],
   "outer_contour_hex": "#231F20",
   "characters": [
     {
-      "id": "mira",
-      "name": "Mira Vance",
+      "id": "reynard",
+      "name": "Reynard \"Rey\" Vance",
       "archetype": "relatable_proxy",
       "height_scale": 0.96,
       "prop": "ledger_notebook",
-      "one_sentence_core": "Curious everyday decoder mapping rigged systems into clear rules anyone can use.",
-      "driving_desire": "Strip away confusing jargon and hidden traps so ordinary people stop blaming themselves for engineered exhaustion.",
-      "fatal_flaw": "Compulsive self-blame and over-trust—assumes every messy receipt or jammed exit is her own mistake until the mechanism is exposed.",
-      "pressure_response": "Flips open her amber-pinned ledger notebook, plants her boots wide, and sketches step-by-step mechanical exit paths out loud.",
+      "one_sentence_core": "Street-smart red fox investigator decoding everyday traps into rules anyone can use.",
+      "driving_desire": "Translate opaque corporate interfaces and hidden psychological traps into clear x-ray rules so ordinary people stop blaming themselves.",
+      "fatal_flaw": "Secretly carries everyday self-doubt whenever a system makes him look forgetful—overcompensating by mapping every lever in sight.",
+      "pressure_response": "Flips open his worn amber leather pocket notebook, taps his brass lapel watch pin, and breaks complex mechanisms down over warm coffee warmth.",
       "signature_quote": "Wait—if getting in took one breath, why does leaving feel like climbing a vault?",
-      "shape_language": "Warm circle head (0.96x height) over balanced coat_trapezoid silhouette conveying empathy and analytical momentum.",
+      "shape_language": "Expressive fox muzzle, upright notched ears, fluffy russet tail, and tailored charcoal-navy corduroy vest framing warmth and investigative grit.",
       "asymmetric_anchors": [
-        "left_silver_hoop_and_amber_pin: single left-ear silver hoop and left-lapel #F59E0B amber pin",
-        "Swept asymmetric dark brown bob silhouette"
+        "left_ear_tip_notch_and_lapel_watch_pin: unmistakable notched left-ear silhouette + miniature #F59E0B brass pocket-watch pin on his left lapel",
+        "Swept amber-tipped russet tail curving gently right in resting stance"
       ],
       "locked_hex_palette": {
-        "skin": "#F0C8A4",
-        "skin_shadow": "#D69E74",
-        "hair": "#3B2820",
-        "primary": "#264653",
-        "primary_shadow": "#182D36",
+        "skin": "#D96B27",
+        "skin_shadow": "#A84A15",
+        "hair": "#EAE2D3",
+        "primary": "#2B3A4A",
+        "primary_shadow": "#182430",
         "accent": "#F59E0B",
         "contour": "#231F20"
       },
       "always_never_rules": [
-        "Always draw contours, facial lines, and ledger outlines in #231F20 charcoal-espresso; never #000000.",
-        "Always keep the single ear hoop and #F59E0B lapel pin strictly on her left side; never mirror horizontally.",
-        "Always step poses on twos (12 FPS) with single-plane upper-right cel shadow."
+        "Always render Reynard conditioned directly on studio_bible/assets/char_ref_reynard.jpg inside native 3D set lighting and contact shadows.",
+        "Always keep the ear notch and brass pocket-watch lapel pin strictly asymmetric on his left side; never paste flat 2D vectors over 3D scenes.",
+        "Always retain #231F20 warm charcoal-espresso contours for editorial cards and diagrams; never #000000."
       ],
       "stress_test_7axis_passed": true,
       "plushie_shelf_gate_passed": true,
       "voice_compliance": {
-        "voice_id": "en-US-AriaNeural",
+        "voice_id": "en-US-EricNeural",
         "engine": "edge_tts",
         "consent_documented": true,
         "impersonates_real_expert": false,
@@ -62,30 +62,30 @@
       "archetype": "seasoned_guide",
       "height_scale": 1.05,
       "prop": "brass_chronometer",
-      "one_sentence_core": "Veteran keeper of historical ledgers who guards primary evidence against lazy myths.",
-      "driving_desire": "Preserve intact historical mechanisms and empirical baselines so society remembers how neutral tools get inverted.",
-      "fatal_flaw": "Paralysis by precedent—prefers cataloging every dusty footnoted exception rather than pulling the alarm lever early.",
-      "pressure_response": "Adjusts his notched left brass spectacle, checks his brass chronometer, and cites exact historical dates and study denominators.",
+      "one_sentence_core": "Dignified Great Horned Owl archivist guarding primary historical ledgers against myths.",
+      "driving_desire": "Preserve intact empirical baselines and historical institutional records so society remembers how neutral conveniences become weaponized.",
+      "fatal_flaw": "Paralysis by precedent—prefers verifying every dusty archival footnote and denominator rather than pulling the alarm early.",
+      "pressure_response": "Adjusts his sky-blue-rimmed left brass spectacle, flips open his engraved antique chronometer, and cites exact institutional studies.",
       "signature_quote": "Every locked door in this wing started life as a shortcut someone cheered for.",
-      "primary_friction_with_proxy": "Clashes with Mira's urgency to compress complex evidence into a 3-second rule until she proves clarity protects accuracy.",
-      "shape_language": "Solid rounded_square head (1.05x height) over structured square_vest conveying stubborn institutional stability.",
+      "primary_friction_with_proxy": "Clashes with Reynard's drive to compress messy peer-reviewed research into a 3-second rule until Rey proves clarity preserves truth.",
+      "shape_language": "Sculpted rounded-square Great Horned Owl silhouette with plumed ear tufts and structured brown herringbone tweed vest projecting archival weight.",
       "asymmetric_anchors": [
-        "notched_left_brass_spectacle: bright #38BDF8 left spectacle lens rim contrasting against right #231F20 rim",
-        "Right-hand brass_chronometer pocket gauge"
+        "notched_left_brass_spectacle: luminous #38BDF8 left spectacle lens rim paired cleanly against classic bronze right rim",
+        "Antique engraved brass chronometer pocket timepiece"
       ],
       "locked_hex_palette": {
-        "skin": "#E6BE9A",
-        "skin_shadow": "#C59772",
-        "hair": "#94A3B8",
+        "skin": "#8C6F52",
+        "skin_shadow": "#5A4432",
+        "hair": "#E8DFD1",
         "primary": "#4A3B32",
         "primary_shadow": "#2E241E",
         "accent": "#38BDF8",
         "contour": "#231F20"
       },
       "always_never_rules": [
-        "Always render outer contours in #231F20 charcoal-espresso; never #000000.",
-        "Always highlight exclusively the left spectacle rim in #38BDF8 sky accent; never symmetrize both lenses.",
-        "Always preserve square vest corners and rounded-square jaw stability across all 5 turnaround angles."
+        "Always render Aldous using char_ref_aldous.jpg integrated naturally into 3D mahogany desks, velvet armchairs, and studio contact shadows.",
+        "Always lock the #38BDF8 spectacle accent exclusively on the viewer's right / Aldous's left notched frame rim; never symmetrize.",
+        "Always pair institutional citations cleanly with #231F20 charcoal editorial callouts; never #000000."
       ],
       "stress_test_7axis_passed": true,
       "plushie_shelf_gate_passed": true,
@@ -109,30 +109,30 @@
       "archetype": "chaotic_catalyst",
       "height_scale": 0.84,
       "prop": "receipt_spool",
-      "one_sentence_core": "Impulsive gadget tinkerer whose curiosity trips hidden levers before anyone reads warnings.",
-      "driving_desire": "Poke, stress-test, and break shiny consumer promises in real time just to see what rattles behind the facade.",
-      "fatal_flaw": "Zero impulse brake—clicks every glowing 1-CLICK portal and pulls unmarked switches before checking the exit corridor.",
-      "pressure_response": "Yanks out an endlessly unspooling receipt tape, ducks behind his crooked coral scarf, and improvises mechanical bypasses mid-crisis.",
-      "signature_quote": "It literally said free trial—how was I supposed to know the floor drops out?!",
-      "physical_signature": "Spring-loaded heel bounce at 0.84x compact scale, forward-leaning turtleneck_triangle torso, and trailing left coral scarf catching his receipt_spool.",
-      "shape_language": "Wide bouncy circle_wide head (0.84x height) with double hair cowlick spikes over dynamic inverted turtleneck_triangle torso.",
+      "one_sentence_core": "Spring-loaded river otter tinkerer whose curiosity trips every hidden switch instantly.",
+      "driving_desire": "Click, stress-test, and poke shiny promises firsthand to expose what rattles behind polite promises.",
+      "fatal_flaw": "Zero impulse brake—trusts cheerful 'Free Trial' buttons long before inspecting the locked corridor out.",
+      "pressure_response": "Stumbles off tilting floorboards while tangled in an endlessly unspooling paper receipt trail, bundling his coral knit scarf tighter.",
+      "signature_quote": "It literally promised a harmless free trial—how was I supposed to know the floor drops out?",
+      "physical_signature": "Compact 0.84x animated crouch with expressive webbed paws, slate denim jacket, and trailing left coral scarf.",
+      "shape_language": "Compact buoyant river otter proportions paired with oversized expressive eyes and chunky ribbed knit coral scarf for instant silhouette read.",
       "asymmetric_anchors": [
-        "left_crooked_coral_scarf: long crooked #F97316 coral scarf trailing strictly off his left shoulder",
-        "Asymmetric spiky double cowlick crown"
+        "left_crooked_coral_scarf: chunky ribbed #F97316 coral wool scarf trailing strictly over his left shoulder",
+        "Endlessly unspooling white thermal receipt roll"
       ],
       "locked_hex_palette": {
-        "skin": "#F4D1B6",
-        "skin_shadow": "#D8AA88",
-        "hair": "#7C2D12",
+        "skin": "#8D6B52",
+        "skin_shadow": "#5E4331",
+        "hair": "#ECE6DA",
         "primary": "#334155",
         "primary_shadow": "#1E293B",
         "accent": "#F97316",
         "contour": "#231F20"
       },
       "always_never_rules": [
-        "Always render outer contours in #231F20 charcoal-espresso; never #000000.",
-        "Always trail the crooked #F97316 coral scarf off his left shoulder only; never move it to the right or center.",
-        "Always preserve his shortest 0.84x cast height and spiky cowlick silhouette at 160x90 thumbnail scale."
+        "Always integrate Pip natively at 0.84x scale onto parquet floors and iron vaults with accurate contact lighting from char_ref_pip.jpg.",
+        "Always trail the ribbed #F97316 coral knit scarf asymmetrically off his left shoulder; never remove it.",
+        "Always render supporting ink/diagrams in #231F20 warm charcoal; never #000000."
       ],
       "stress_test_7axis_passed": true,
       "plushie_shelf_gate_passed": true,
@@ -151,35 +151,35 @@
       }
     },
     {
-      "id": "archon",
-      "name": "The Archon",
+      "id": "aurelius",
+      "name": "Lord Aurelius",
       "archetype": "systemic_antagonist",
-      "height_scale": 1.15,
+      "height_scale": 1.18,
       "prop": "glass_contract",
-      "one_sentence_core": "Cold chief optimization architect who turns human hesitation into predictable recurring yield.",
-      "driving_desire": "Maximize friction-adjusted compliance and predictable behavioral revenue without ever issuing an overt command.",
-      "fatal_flaw": "Blindness to human dignity and collective backlash—treats frustration thresholds purely as optimization curves until law or outrage breaks the glass.",
-      "pressure_response": "Draws his monolith cloak tighter, rotates his glowing crimson right ocular dial, and extends a translucent glass contract citing consent.",
+      "one_sentence_core": "Charismatic ivory-maned white lion mogul turning hesitation into smooth predictable yield.",
+      "driving_desire": "Architect effortless luxury entrances paired with quiet retention friction that harvests compliant revenue without harsh commands.",
+      "fatal_flaw": "Confuses tidy mathematical extraction with legitimate consent—blind to quiet public fatigue until transparency breaks the glass.",
+      "pressure_response": "Adjusts a gleaming gold cufflink under his sculpted ivory lion mane, tilts his crimson-rimmed right monocle, and offers a glowing glass contract.",
       "signature_quote": "We never locked the door; we merely made staying the path of least effort.",
-      "moral_self_justification": "Believes humans suffer from choice paralysis, so engineering sticky defaults and tedious exits is structured mercy for indecisive minds.",
-      "shape_language": "Sharp angular_diamond head (1.15x tallest scale) and pointed dark cowl over towering monolith_cloak silhouette.",
+      "moral_self_justification": "Believes distracted modern consumers secretly prefer structured defaults—framing friction as polished concierge care.",
+      "shape_language": "Towering Sheru-Bhai-inspired white-suited White Lion physique combining broad tailored cream lapels, gold embroidery, and commanding mane flow.",
       "asymmetric_anchors": [
-        "right_glowing_ocular_dial: glowing #DC2626 crimson ocular ring locked exclusively over his right eye",
-        "High pointed angular cowl over sweeping trapezoid monolith cloak"
+        "right_crimson_monocle_and_gold_chain: #DC2626 crimson-rimmed monocle with gold chain locked exclusively over his right eye",
+        "Tailored ivory-cream double-breasted three-piece suit with gold-embroidered cuffs"
       ],
       "locked_hex_palette": {
-        "skin": "#CBD5E1",
-        "skin_shadow": "#94A3B8",
-        "hair": "#1E293B",
-        "primary": "#1E1B2E",
-        "primary_shadow": "#12101D",
+        "skin": "#EDEAE2",
+        "skin_shadow": "#C9C2B2",
+        "hair": "#D9D2C5",
+        "primary": "#B58E4A",
+        "primary_shadow": "#1E1B2E",
         "accent": "#DC2626",
         "contour": "#231F20"
       },
       "always_never_rules": [
-        "Always render contours in #231F20 charcoal-espresso; never #000000.",
-        "Always lock the glowing #DC2626 ocular ring strictly over his right eye; never apply glowing crimson across the full cloak.",
-        "Always keep him the tallest cast silhouette (1.15x) towering above Mira, Aldous, and Pip."
+        "Always condition Lord Aurelius on studio_bible/assets/char_ref_aurelius.jpg in signature ivory-and-gold double-breasted suit and majestic white mane.",
+        "Always lock the #DC2626 crimson-rimmed monocle strictly to his right eye; never turn the entire suit crimson.",
+        "Always preserve his commanding 1.18x scale above Reynard, Aldous, and Pip with warm #231F20 frame contours."
       ],
       "stress_test_7axis_passed": true,
       "plushie_shelf_gate_passed": true,
@@ -199,36 +199,37 @@
     }
   ],
   "relationship_matrix": {
-    "mira": {
-      "aldous": "Brilliant walking library, even if he takes ten minutes to clear his throat before pulling a warning lever.",
-      "pip": "Infuriatingly reckless, yet his impulse clicks expose every hidden trapdoor five minutes faster than theory.",
-      "archon": "Polite, bloodless, and terrifyingly good at making an exit-proof cage feel like concierge convenience."
+    "reynard": {
+      "aldous": "Brilliant walking library—even if he insists on checking four footnotes before pulling an alarm lever.",
+      "pip": "Reckless enough to sprint straight into every trapdoor, which honestly saves us twenty minutes of guessing.",
+      "aurelius": "Smooth tailored manners covering the sharpest retention trap in the city—impossible to hate on charm alone, vital to expose."
     },
     "aldous": {
-      "mira": "Sharpest investigative instinct in the Archive—if only she checked footnote four before sketching bold rules.",
-      "pip": "An unguided cannonball inside a fragile archive wing, though undeniably invaluable as a live test specimen.",
-      "archon": "My oldest cautionary tale: what happens when optimization mathematics outlives ethical accountability."
+      "reynard": "Relentlessly practical fox—just when I think he simplifies too boldly, ordinary people actually remember the rule.",
+      "pip": "A compact whirlwind inside a delicate archive wing, yet indispensable as a live field tester.",
+      "aurelius": "An old adversary wearing silk wool instead of steel: what happens when persuasive math replaces fiduciary trust."
     },
     "pip": {
-      "mira": "The only person here who remembers real humans actually have to live inside these miserable menus.",
-      "aldous": "Love the guy, zero chill—recites sample sizes like a museum plaque while the floor is actively tilting.",
-      "archon": "Worst magician alive: hides the trapdoor, drains your wallet, and blames you for clapping."
+      "reynard": "Only person here who remembers real people hit Cancel tired at midnight just wanting to get back to sleep.",
+      "aldous": "Deepest wisdom in glasses—though quoting NBER denominators while my floor tilts isn't soothing.",
+      "aurelius": "Smiles like a hotel lobby king while locking your exit inside fourteen polite sub-menus!"
     },
-    "archon": {
-      "mira": "An irritatingly persistent anomaly—the moment she translates one mechanism, unwanted retention drops 18%.",
-      "aldous": "Harmless antiquarian; he catalogs yesterday's switches while I deploy three silent layers overhead.",
-      "pip": "My highest-converting demographic—impulsive 1-click entry paired with predictable exhaustion."
+    "aurelius": {
+      "reynard": "A persistently charming nuisance—the moment that fox translates one mechanism, involuntary retention drops sharply.",
+      "aldous": "A charming museum owl documenting yesterday's bolts while we upgrade three silent flows above him.",
+      "pip": "Every retention engine's dream guest—eager one-click arrival paired with delightful hesitation on the way out."
     }
   },
   "episode_locks": {
-    "ep01_pilot": "character v1 -> location v1 -> wardrobe v1 -> voice v1",
-    "ep02_dynamic_pricing": "character v1 -> location v2 -> wardrobe v1 -> voice v1"
+    "ep01_pilot": "character v2 -> location v2 -> wardrobe v2 -> voice v2",
+    "ep02_dynamic_pricing": "character v2 -> location v3 -> wardrobe v2 -> voice v2"
   },
   "rejection_log": [
-    "REJ-001 (v0.1 Global Contours): Discarded #000000 pure digital black outer contours and shadows; failed tactile cold-press warmth on 1080p living-room screens. Locked #231F20 charcoal-espresso permanently.",
-    "REJ-002 (v0.2 Aldous Eyewear): Discarded symmetric round dark spectacles; failed Asymmetric Early-Warning Test when flips escaped review. Locked #38BDF8 left-notched brass lens highlight.",
-    "REJ-003 (v0.3 Background Plates): Discarded raster background plates with AI-generated background silhouettes; collided with 12-FPS vector cast rigs. Enforced strict Layer 2 character-free 1.14x overscan plates.",
-    "REJ-004 (v0.4 Pip Silhouette): Discarded flat-hair centered-scarf sketch; merged with Mira silhouette at 160x90 mobile test. Added spiky double cowlick and left-trailing #F97316 coral scarf.",
-    "REJ-005 (v0.5 Archon Cloak): Discarded saturated #DC2626 full-body crimson cloak; broke 60/30/10 frame hierarchy and clashed with evidence-board pins. Locked #1E1B2E monolith cloak with single right-eye #DC2626 ocular ring."
+    "REJ-001 (v0.1 Global Contours): Discarded #000000 pure digital black outer contours and shadows; locked warm charcoal-espresso #231F20.",
+    "REJ-002 (v0.2 Aldous Eyewear): Discarded symmetric dark spectacles; locked #38BDF8 left-notched brass lens highlight.",
+    "REJ-003 (v0.3 Double Silhouettes): Discarded background plates baked separately from v1 vector cutouts.",
+    "REJ-004 (v0.4 Pip Silhouette): Added unmistakable ribbed #F97316 coral knit scarf strictly off left shoulder + continuous receipt spool.",
+    "REJ-005 (v0.5 Antagonist Suit): Discarded full-body bright red costume; locked tailored cream-ivory & gold three-piece lion suit with crimson #DC2626 right monocle.",
+    "REJ-006 (v1.0 Flat 2D Vector Overlays on 3D Plates — User Screenshot Feedback): Permanently rejected pasting flat geometric PyCairo vector characters over 3D painted rooms. Enforced Unified Stylized-3D Reference-Conditioned Cinema where iconic anthropomorphic leads (Reynard Fox, Aldous Owl, Pip Otter, Lord Aurelius White Lion) share 100% unified lighting, perspective, contact shadows, and 50mm rack-focus backgrounds across all 6 modes."
   ]
 }

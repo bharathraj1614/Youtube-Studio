@@ -33,8 +33,15 @@ def _hex_to_rgb_vec(hx: str) -> np.ndarray:
     return np.array([int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16)], dtype=np.float32)
 
 
-def _prepare_overscan_plate(plate_path: Path | None, target_w: int, target_h: int, dominant_hex: str, secondary_hex: str) -> np.ndarray:
-    """Load and overscan (1.14x) an editorial background plate for smooth 24 FPS camera drift/zoom."""
+def _prepare_overscan_plate(
+    plate_path: Path | None,
+    target_w: int,
+    target_h: int,
+    dominant_hex: str,
+    secondary_hex: str,
+    brightness: float = 0.74,
+) -> np.ndarray:
+    """Load and overscan (1.14x) an editorial or Stylized-3D plate for smooth 24 FPS camera drift/zoom."""
     ow, oh = int(target_w * 1.14), int(target_h * 1.14)
     if plate_path and plate_path.is_file():
         with Image.open(plate_path) as im:
@@ -46,7 +53,7 @@ def _prepare_overscan_plate(plate_path: Path | None, target_w: int, target_h: in
             left = max(0, (nw - ow) // 2)
             top = max(0, (nh - oh) // 2)
             cropped = resized.crop((left, top, left + ow, top + oh))
-            arr = np.asarray(cropped, dtype=np.float32) * 0.72  # Rich living-room headroom behind vectors
+            arr = np.asarray(cropped, dtype=np.float32) * brightness
             return arr
     # Procedural gradient fallback matching Color Script
     c1 = _hex_to_rgb_vec(dominant_hex)
@@ -59,15 +66,15 @@ def _prepare_overscan_plate(plate_path: Path | None, target_w: int, target_h: in
 def _build_paper_grain_and_vignette(w: int, h: int) -> tuple[np.ndarray, np.ndarray]:
     """Precompute tactile cold-press paper grain (-6..+6) and cinema dark vignette mask."""
     rng = np.random.default_rng(1234)
-    grain = rng.normal(0.0, 4.2, (h, w, 1)).astype(np.float32)
+    grain = rng.normal(0.0, 3.6, (h, w, 1)).astype(np.float32)
     yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
     nx = (xx / w - 0.5) * 2.0
     ny = (yy / h - 0.5) * 2.0
     r2 = nx * nx + ny * ny
-    vig = np.clip(1.0 - 0.28 * r2, 0.58, 1.0)[..., None]
+    vig = np.clip(1.0 - 0.22 * r2, 0.64, 1.0)[..., None]
     # Subtly darken bottom 18% subtitle-safe negative space
-    bot_mask = np.clip((yy / h - 0.78) / 0.22, 0.0, 1.0)
-    vig *= (1.0 - 0.25 * bot_mask)[..., None]
+    bot_mask = np.clip((yy / h - 0.80) / 0.20, 0.0, 1.0)
+    vig *= (1.0 - 0.22 * bot_mask)[..., None]
     return grain, vig
 
 
@@ -220,6 +227,11 @@ def render_video(
 
     scene_idx = 0
     last_pose_key = None
+    last_cache_key: str | None = None
+    prev_plate_surf: cairo.ImageSurface | None = None
+    prev_dx, prev_dy = 0, 0
+    xfade_total = 8
+    xfade_left = 0
 
     try:
         for f_idx in range(total_frames):
@@ -230,20 +242,39 @@ def render_video(
             sc_start = float(sc["start_sec"])
             sc_dur = max(0.5, float(sc.get("duration_sec", 5.0)))
             sc_u = min(1.0, max(0.0, (t_sec - sc_start) / sc_dur))
+            mode = sc.get("visual_mode", "character_performance")
 
             # Color script grade for this scene
             cs_id = int(sc.get("color_script_frame", 1))
             cs = frames_lut.get(cs_id, frames_lut[1])
             accent_hex = cs["accent_hex"]
-            tint_rgb = _hex_to_rgb_vec(cs["dominant_hex"]) * 0.16
+            is_char_mode = mode == "character_performance"
+            tint_rgb = _hex_to_rgb_vec(cs["dominant_hex"]) * (0.035 if is_char_mode else 0.12)
+            brightness = 1.0 if is_char_mode else 0.78
 
-            # Background plate overscanned for 24 FPS telephoto camera parallax drift
-            plate_name = sc.get("visual_payload", {}).get("plate_file", "")
-            cache_key = f"{plate_name}_{cs_id}"
+            # Active beat & RMS amplitude resolved first so multi-pose per-beat 3D plates can switch cleanly
+            rms_val = 0.0
+            active_beat = None
+            active_beat_idx = 0
+            for b_i, b in enumerate(sc["beats"]):
+                bs = float(b["start_sec"])
+                be = float(b["end_sec"])
+                if bs <= t_sec <= be:
+                    active_beat = b
+                    active_beat_idx = b_i
+                    rms_arr = b.get("rms_24fps", [])
+                    rel_f = int((t_sec - bs) * fps)
+                    if 0 <= rel_f < len(rms_arr):
+                        rms_val = float(rms_arr[rel_f])
+                    break
+
+            # Per-beat plate override if specified, otherwise scene-level visual_payload.plate_file
+            plate_name = (active_beat.get("plate_file") if active_beat else None) or sc.get("visual_payload", {}).get("plate_file", "")
+            cache_key = f"{plate_name}_{cs_id}_{mode}"
             if cache_key not in plate_cache:
                 plate_path = (plates_dir / plate_name) if plate_name else None
                 plate_rgb = _prepare_overscan_plate(
-                    plate_path, w, h, cs["dominant_hex"], cs["secondary_hex"]
+                    plate_path, w, h, cs["dominant_hex"], cs["secondary_hex"], brightness=brightness
                 )
                 oh, ow = plate_rgb.shape[:2]
                 plate_bgrx = np.empty((oh, ow, 4), dtype=np.uint8)
@@ -251,30 +282,22 @@ def render_video(
                 plate_bgrx[:, :, 3] = 255
                 p_surf = cairo.ImageSurface.create_for_data(plate_bgrx, cairo.FORMAT_RGB24, ow, oh)
                 plate_cache[cache_key] = (plate_bgrx, p_surf, ow, oh)
+
             _, plate_surf, ow, oh = plate_cache[cache_key]
+            if last_cache_key is not None and cache_key != last_cache_key:
+                prev_plate_surf = plate_cache[last_cache_key][1]
+                xfade_left = xfade_total
+            last_cache_key = cache_key
+
             max_dx = ow - w
             max_dy = oh - h
-            pan_dir = 1 if (scene_idx % 2 == 0) else -1
+            pan_dir = 1 if ((scene_idx + active_beat_idx) % 2 == 0) else -1
             dx = int((0.5 + pan_dir * (sc_u - 0.5) * 0.85) * max_dx)
-            dy = int((0.5 + 0.35 * math.sin(sc_u * math.pi)) * max_dy)
+            dy = int((0.5 + 0.35 * math.sin((sc_u + active_beat_idx * 0.2) * math.pi)) * max_dy)
             dx = max(0, min(max_dx, dx))
             dy = max(0, min(max_dy, dy))
 
-            # Active beat & RMS amplitude for 12-FPS lip-sync
-            rms_val = 0.0
-            active_beat = None
-            for b in sc["beats"]:
-                bs = float(b["start_sec"])
-                be = float(b["end_sec"])
-                if bs <= t_sec <= be:
-                    active_beat = b
-                    rms_arr = b.get("rms_24fps", [])
-                    rel_f = int((t_sec - bs) * fps)
-                    if 0 <= rel_f < len(rms_arr):
-                        rms_val = float(rms_arr[rel_f])
-                    break
-
-            # Stepped 12-FPS ("on twos") vector character & diagram rendering directly onto reusable fg_ctx
+            # Stepped 12-FPS ("on twos") diagram/overlay rendering onto reusable fg_ctx
             pose_step = f_idx // 2
             pose_key = (scene_idx, pose_step)
             if pose_key != last_pose_key:
@@ -282,22 +305,34 @@ def render_video(
                 fg_ctx.set_operator(cairo.OPERATOR_CLEAR)
                 fg_ctx.paint()
                 fg_ctx.restore()
-                mode = sc.get("visual_mode", "character_performance")
                 fn = MODE_RENDERERS.get(mode, MODE_RENDERERS["character_performance"])
                 fn(fg_ctx, w, h, sc, pose_step, t_sec - sc_start, rms_val, accent_hex)
                 last_pose_key = pose_key
 
-            # Hardware-friendly Cairo C composite: 24 FPS plate + 12 FPS vector + vignette + paper grain
+            # Hardware-friendly Cairo C composite with optional 8-frame cinema cross-dissolve across pose/scene cuts
             dst_ctx.set_operator(cairo.OPERATOR_SOURCE)
-            dst_ctx.set_source_surface(plate_surf, -dx, -dy)
-            dst_ctx.paint()
+            if xfade_left > 0 and prev_plate_surf is not None:
+                alpha_new = 1.0 - (xfade_left / float(xfade_total + 1))
+                dst_ctx.set_source_surface(prev_plate_surf, -prev_dx, -prev_dy)
+                dst_ctx.paint()
+                dst_ctx.set_operator(cairo.OPERATOR_OVER)
+                dst_ctx.set_source_surface(plate_surf, -dx, -dy)
+                dst_ctx.paint_with_alpha(alpha_new)
+                xfade_left -= 1
+            else:
+                dst_ctx.set_source_surface(plate_surf, -dx, -dy)
+                dst_ctx.paint()
+            prev_dx, prev_dy = dx, dy
 
             dst_ctx.set_operator(cairo.OPERATOR_OVER)
             dst_ctx.set_source_surface(fg_surf, 0, 0)
             dst_ctx.paint()
 
             dst_ctx.set_source_surface(vig_surf, 0, 0)
-            dst_ctx.paint()
+            if is_char_mode:
+                dst_ctx.paint_with_alpha(0.75)
+            else:
+                dst_ctx.paint()
 
             dst_ctx.set_operator(cairo.OPERATOR_ADD)
             dst_ctx.set_source_surface(grain_surf, 0, 0)
